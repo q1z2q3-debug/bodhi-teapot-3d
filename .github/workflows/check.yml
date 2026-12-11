@@ -1,0 +1,36 @@
+name: Repo check
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Python syntax
+        run: python3 -m compileall -q src/
+      - name: JS syntax (extract inline script)
+        run: |
+          python3 - <<'PY'
+          t=open('index.html',encoding='utf-8').read()
+          i=t.index('<script>');j=t.rindex('</script>')
+          open('_check.js','w',encoding='utf-8').write(t[i+8:j])
+          assert 'http://' not in t and 'https://' not in t.replace('https://github.com',''), 'external link found'
+          print('inline script extracted, zero external links')
+          PY
+          node --check _check.js
+      - name: Assets integrity
+        run: |
+          python3 - <<'PY'
+          import os,glob,json,zipfile
+          root='.'
+          html=os.path.join(root,'index.html')
+          assert os.path.getsize(html)>2_000_000, 'index.html too small'
+          for f in glob.glob(root+'/**/*.zip',recursive=True):
+              assert zipfile.ZipFile(f).testzip() is None, f
+          n=len([p for p in glob.glob(root+'/**/*',recursive=True) if os.path.isfile(p)])
+          print('files:',n,'| index.html bytes:',os.path.getsize(html))
+          assert n>=60, 'repo incomplete'
+          PY

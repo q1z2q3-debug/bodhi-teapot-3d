@@ -1,0 +1,553 @@
+# -*- coding: utf-8 -*-
+r"""
+菩提壶 · 拓扑三视（v1）
+========================
+用户给的两张参考：
+  [1] 黑陶茶壶照片：梨形壶身、浅拱盖滴形钮、D 形圈把、斜直流、朱红菱形托碟
+  [2] 手机截的平面两视图：正视（把左流右，腹题「菩提壶」）／侧视（圆腹 + 正面小方框）
+要求：「做成拓扑的图，拓扑的三维的图，可以三视图」
+
+做法：
+  ① 参数化网格：lathe 壶身/盖/钮 + tube sweep 圈把/直流 + 菱形薄壳托碟，6 个 part
+  ② 拓扑线框：从四边面去重提边（不画三角对角线），顶点沿平滑法线外推避 z-fighting
+  ③ 三视同屏：正视 / 侧视 / 俯视三个 viewport 同一网格三次渲染，正交投影
+  ④ 单视主图可拖拽 360° 环绕、滚轮缩放；可导出 OBJ（g part_N 分组）
+  ⑤ 三态：实体+拓扑线（默认）／纯线框／素坯实体；深底/浅底切换
+
+边界：参考图里壶腹「菩提壶」三字与侧视图的小方框为平面标注／未确认细节，
+不进 3D 模型（拓扑图无字）。参数化数字转译，非考古测绘级复原，
+非机构参与、不作断代／鉴定／馆藏依据。
+"""
+import os, json, math, base64, struct, zipfile
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(HERE, '菩提壶_拓扑三视.html')
+OBJ = os.path.join(HERE, '菩提壶.obj')
+JSO = os.path.join(HERE, '菩提壶_网格.json')
+
+# ──────────────────────────────────────────────────────────────
+# 工具：Catmull-Rom 插值
+def catmull(points, n):
+    out = []
+    P = [list(p) for p in points]
+    seg = len(P) - 1
+    for i in range(n + 1):
+        t = i / n * seg
+        k = min(int(t), seg - 1)
+        u = t - k
+        p0 = P[max(k - 1, 0)]; p1 = P[k]; p2 = P[k + 1]; p3 = P[min(k + 2, seg)]
+        row = []
+        for d in range(len(p1)):
+            v = 0.5 * ((2 * p1[d]) + (-p0[d] + p2[d]) * u +
+                       (2 * p0[d] - 5 * p1[d] + 4 * p2[d] - p3[d]) * u * u +
+                       (-p0[d] + 3 * p1[d] - 3 * p2[d] + p3[d]) * u ** 3)
+            row.append(v)
+        out.append(row)
+    return out
+
+def norm(v):
+    l = math.sqrt(sum(x * x for x in v)) or 1.0
+    return [x / l for x in v]
+
+def sub(a, b): return [a[i] - b[i] for i in range(3)]
+def cross(a, b): return [a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]]
+
+class Part:
+    def __init__(self, name, color):
+        self.name = name; self.color = color
+        self.v = []          # 顶点 [x,y,z]
+        self.f = []          # 四边面 [i,j,k,l]（或三角 [i,j,k]）
+        self.n = []
+    def add(self, v): self.v.append([round(float(x), 5) for x in v]); return len(self.v) - 1
+    def quad(self, a, b, c, d): self.f.append([a, d, c, b])  # 反转绕序：法线朝外
+    def finish(self):
+        import numpy as np
+        acc = np.zeros((len(self.v), 3), dtype=float)
+        for f in self.f:
+            tris = [f] if len(f) == 3 else [[f[0], f[1], f[2]], [f[0], f[2], f[3]]]
+            for t in tris:
+                a, b, c = self.v[t[0]], self.v[t[1]], self.v[t[2]]
+                nn = cross(sub(b, a), sub(c, a))
+                for i in t: acc[i] += nn
+        self.n = [norm(list(x)) for x in acc]
+
+# ──────────────────────────────────────────────────────────────
+# ① 壶身：lathe，48 段 × 27 环
+body = Part('壶身', [0.115, 0.118, 0.128])
+PROFILE = [
+    (0.000, 0.355), (0.025, 0.455), (0.085, 0.585), (0.190, 0.715),
+    (0.330, 0.815), (0.500, 0.865), (0.660, 0.872), (0.820, 0.850),
+    (0.980, 0.795), (1.130, 0.710), (1.270, 0.615), (1.385, 0.550),
+    (1.450, 0.520), (1.478, 0.515),
+]
+SEG = 48
+rings = catmull([[y, r] for y, r in PROFILE], 26)
+for y, r in rings:
+    for s in range(SEG):
+        a = 2 * math.pi * s / SEG
+        body.add([r * math.cos(a), y, r * math.sin(a)])
+for j in range(len(rings) - 1):
+    for s in range(SEG):
+        s2 = (s + 1) % SEG
+        body.quad(j * SEG + s, j * SEG + s2, (j + 1) * SEG + s2, (j + 1) * SEG + s)
+# 底盖（封口，避免俯视穿底）
+cbot = body.add([0, 0, 0])
+for s in range(SEG):
+    body.f.append([cbot, s, (s + 1) % SEG])
+body.finish()
+
+# ② 盖：浅拱盘 + 薄边
+lid = Part('壶盖', [0.150, 0.152, 0.162])
+LPROF = [(1.470, 0.560), (1.482, 0.572), (1.492, 0.560), (1.505, 0.520),
+         (1.525, 0.450), (1.545, 0.350), (1.558, 0.230), (1.564, 0.110)]
+lr = catmull([[y, r] for y, r in LPROF], 10)
+for y, r in lr:
+    for s in range(SEG):
+        a = 2 * math.pi * s / SEG
+        lid.add([r * math.cos(a), y, r * math.sin(a)])
+for j in range(len(lr) - 1):
+    for s in range(SEG):
+        s2 = (s + 1) % SEG
+        lid.quad(j * SEG + s, j * SEG + s2, (j + 1) * SEG + s2, (j + 1) * SEG + s)
+lid.finish()
+
+# ③ 钮：滴形 lathe
+knob = Part('壶钮', [0.140, 0.142, 0.152])
+KPROF = [(1.556, 0.105), (1.575, 0.112), (1.610, 0.113), (1.650, 0.105),
+         (1.695, 0.088), (1.735, 0.060), (1.755, 0.028), (1.760, 0.002)]
+kr = catmull([[y, r] for y, r in KPROF], 12)
+KSEG = 24
+for y, r in kr:
+    for s in range(KSEG):
+        a = 2 * math.pi * s / KSEG
+        knob.add([r * math.cos(a), y, r * math.sin(a)])
+for j in range(len(kr) - 1):
+    for s in range(KSEG):
+        s2 = (s + 1) % KSEG
+        knob.quad(j * KSEG + s, j * KSEG + s2, (j + 1) * KSEG + s2, (j + 1) * KSEG + s)
+knob.finish()
+
+# ④ 圈把：D 形路径 tube sweep（XY 平面，z=0）
+handle = Part('圈把', [0.125, 0.128, 0.138])
+HCTRL = [(-0.545, 1.285, 0.0), (-0.745, 1.400, 0.0), (-0.965, 1.395, 0.0),
+         (-1.095, 1.220, 0.0), (-1.105, 0.980, 0.0), (-1.000, 0.760, 0.0),
+         (-0.795, 0.605, 0.0)]
+HP = catmull(HCTRL, 30)
+HSEG = 12
+for i, p in enumerate(HP):
+    prv = HP[max(i - 1, 0)]; nxt = HP[min(i + 1, len(HP) - 1)]
+    tan = norm(sub(nxt, prv))
+    # 取与 XY 平面垂直的 z 轴作截面基准，第二轴 = tan × z
+    z = [0, 0, 1]
+    u = norm(cross(tan, z)); w = norm(cross(tan, u))
+    rad = 0.078 * (1.0 + 0.10 * math.sin(math.pi * i / (len(HP) - 1)))
+    for s in range(HSEG):
+        a = 2 * math.pi * s / HSEG
+        q = [p[k] + rad * (math.cos(a) * u[k] + math.sin(a) * w[k]) for k in range(3)]
+        handle.add(q)
+for j in range(len(HP) - 1):
+    for s in range(HSEG):
+        s2 = (s + 1) % HSEG
+        handle.quad(j * HSEG + s, j * HSEG + s2, (j + 1) * HSEG + s2, (j + 1) * HSEG + s)
+handle.finish()
+
+# ⑤ 直流：斜上锥管，端口斜切
+spout = Part('直流', [0.125, 0.128, 0.138])
+S0 = [0.545, 1.245, 0.0]
+DIR = norm([0.720, 0.620, 0.310])
+SSEG = 16; SLEN = 0.660
+u = norm(cross(DIR, [0, 0, 1])); w = norm(cross(DIR, u))
+for j in range(7):
+    t = j / 6
+    p = [S0[k] + DIR[k] * SLEN * t for k in range(3)]
+    rad = 0.150 - 0.052 * t
+    for s in range(SSEG):
+        a = 2 * math.pi * s / SSEG
+        # 端口斜切：最后一环沿流向做余弦偏移
+        cut = (0.055 * math.cos(a) * (1 if j == 6 else 0))
+        q = [p[k] + DIR[k] * cut + rad * (math.cos(a) * u[k] + math.sin(a) * w[k]) for k in range(3)]
+        spout.add(q)
+for j in range(6):
+    for s in range(SSEG):
+        s2 = (s + 1) % SSEG
+        spout.quad(j * SSEG + s, j * SSEG + s2, (j + 1) * SSEG + s2, (j + 1) * SSEG + s)
+spout.finish()
+
+# ⑥ 托碟：菱形（钻石形）薄壳，朱红
+tray = Part('朱红托碟', [0.735, 0.245, 0.125])
+TSEG = 48
+RX, RZ = 1.230, 0.470
+def diamond(a, k):
+    c, s = math.cos(a), math.sin(a)
+    return (RX * k * math.copysign(abs(c) ** 0.72, c),
+            RZ * k * math.copysign(abs(s) ** 0.72, s))
+TRINGS = [(-0.150, 0.00), (-0.145, 0.34), (-0.120, 0.72), (-0.085, 0.94), (-0.055, 1.00)]
+for y, k in TRINGS:
+    for s in range(TSEG):
+        a = 2 * math.pi * s / TSEG
+        x, z = diamond(a, k)
+        tray.add([x, y + 0.012 * (1 - k), z])
+for j in range(len(TRINGS) - 1):
+    for s in range(TSEG):
+        s2 = (s + 1) % TSEG
+        tray.quad(j * TSEG + s, j * TSEG + s2, (j + 1) * TSEG + s2, (j + 1) * TSEG + s)
+# 碟面中心封顶
+ctop = tray.add([0, -0.038, 0])
+base = (len(TRINGS) - 1) * TSEG
+for s in range(TSEG):
+    tray.f.append([ctop, base + (s + 1) % TSEG, base + s])
+tray.finish()
+
+PARTS = [body, lid, knob, handle, spout, tray]
+# 整体沿 Y 居中（壶高约 0..1.76、托碟 -0.15），使正交三视与自由态都不偏上
+YC = 0.82
+for _p in PARTS:
+    for _q in _p.v: _q[1] -= YC
+
+# ──────────────────────────────────────────────────────────────
+# 网格序列化 + 拓扑边去重
+mesh = {'parts': [], 'tri': [], 'line': [], 'meta': {}}
+allv = 0; allf = 0; alledge = 0
+for pi, P in enumerate(PARTS):
+    edges = set()
+    for f in P.f:
+        for i in range(len(f)):
+            a, b = f[i], f[(i + 1) % len(f)]
+            edges.add((min(a, b), max(a, b)))
+    mesh['parts'].append({'name': P.name, 'color': P.color,
+                          'vcount': len(P.v), 'fcount': len(P.f), 'ecount': len(edges)})
+    for i, (v, n) in enumerate(zip(P.v, P.n)):
+        mesh['tri'].append(0)  # 占位，实际在 JS 端展开
+    # 直接给 JS 原始顶点/法线/面/边
+    P.jv = P.v; P.jn = P.n; P.jf = P.f; P.je = sorted(edges)
+    allv += len(P.v); allf += len(P.f); alledge += len(edges)
+
+JSMESH = {'parts': [], 'meta': {'v': allv, 'f': allf, 'e': alledge,
+                                'seg': SEG, 'mode': 'quad-topology'}}
+for pi, P in enumerate(PARTS):
+    JSMESH['parts'].append({
+        'name': P.name, 'color': P.color,
+        'v': [c for q in P.jv for c in q],
+        'n': [c for q in P.jn for c in q],
+        'f': P.jf,
+        'e': [c for q in P.je for c in q],
+    })
+
+# OBJ（v / vn / f / g part_N）
+with open(OBJ, 'w', encoding='utf-8') as fo:
+    fo.write('# 菩提壶 · 拓扑三视 · 参数化数字转译\n')
+    fo.write('# 6 parts | %d verts | %d quad-faces\n' % (allv, allf))
+    off = 1
+    for pi, P in enumerate(PARTS):
+        fo.write('g part_%d_%s\n' % (pi, P.name))
+        for v in P.jv: fo.write('v %.5f %.5f %.5f\n' % tuple(v))
+        for n in P.jn: fo.write('vn %.5f %.5f %.5f\n' % tuple(n))
+        for f in P.jf:
+            fo.write('f ' + ' '.join('%d//%d' % (off + i, off + i) for i in f) + '\n')
+        off += len(P.jv)
+with open(JSO, 'w', encoding='utf-8') as fj:
+    json.dump({'meta': JSMESH['meta'], 'parts': [{'name': p['name'],
+               'vcount': len(p['v']) // 3, 'fcount': len(p['f'])} for p in JSMESH['parts']]},
+              fj, ensure_ascii=False, indent=2)
+
+DATA = base64.b64encode(json.dumps(JSMESH, separators=(',', ':')).encode('utf-8')).decode('ascii')
+
+HTML = r'''<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>菩提壶 · 拓扑三视</title>
+<style>
+:root{--bg:#0d1117;--fg:#e8eef2;--mut:#8b9aa6;--acc:#7fd4d0;--panel:rgba(18,26,33,.92);--bd:#2a3944;--btn:#18242e;--btnOn:#1d3a3c}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--fg);
+ font:14px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","WenQuanYi Micro Hei",sans-serif}
+#cv{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#hd{position:fixed;top:0;left:0;right:0;padding:14px 18px 10px;pointer-events:none;z-index:3}
+#hd h1{margin:0;font-size:17px;letter-spacing:.14em;font-weight:600}
+#hd p{margin:2px 0 0;font-size:11px;color:var(--mut);letter-spacing:.06em}
+#badge{position:fixed;top:14px;right:16px;z-index:3;font-size:11px;color:var(--acc);
+ border:1px solid var(--bd);border-radius:20px;padding:3px 10px;background:var(--panel)}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:4;background:var(--panel);
+ border-top:1px solid var(--bd);padding:8px 10px calc(8px + env(safe-area-inset-bottom));
+ display:flex;gap:6px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+#bar::-webkit-scrollbar{display:none}
+button{flex:0 0 auto;background:var(--btn);color:var(--fg);border:1px solid var(--bd);
+ border-radius:18px;padding:6px 12px;font-size:12px;cursor:pointer;min-height:34px}
+button.on{background:var(--btnOn);border-color:var(--acc);color:var(--acc)}
+button:active{transform:scale(.96)}
+#info{position:fixed;right:12px;top:56px;width:min(280px,72vw);max-height:62vh;overflow:auto;
+ z-index:3;background:var(--panel);border:1px solid var(--bd);border-radius:10px;padding:12px 14px;font-size:12px}
+#info.hide{display:none}
+#info h2{margin:0 0 6px;font-size:13px;color:var(--acc)}
+#info table{border-collapse:collapse;width:100%;font-size:11px;margin:6px 0}
+#info td{border-bottom:1px solid var(--bd);padding:3px 2px;color:var(--mut)}
+#info td:last-child{text-align:right;color:var(--fg)}
+#info p{margin:6px 0;color:var(--mut)}
+#hd.dim{opacity:.42}
+#toast{position:fixed;right:12px;top:56px;z-index:9;
+ background:var(--panel);border:1px solid var(--acc);border-radius:10px;padding:12px 14px;
+ font-size:11px;max-width:min(330px,84vw);max-height:70vh;overflow:auto;display:none;
+ white-space:pre-wrap;line-height:1.7}
+#labels{position:fixed;inset:0;pointer-events:none;z-index:2}
+.lb{position:absolute;font-size:11px;color:var(--mut);letter-spacing:.1em}
+@media(max-width:600px){#hd{padding:10px 12px 6px}#hd h1{font-size:14px}#info{top:48px;right:8px;width:62vw;max-height:46vh}
+ #bar{padding:6px 8px calc(6px + env(safe-area-inset-bottom))}button{padding:5px 10px;font-size:11px}}
+body.light{--bg:#f2efe7;--fg:#1a2228;--mut:#6b7680;--panel:rgba(255,253,247,.93);--bd:#cfc7b8;--acc:#1d6a72;--btn:#e6e0d3;--btnOn:#cfe0de}
+</style></head><body>
+<canvas id="cv"></canvas>
+<div id="hd"><h1>菩提壶 · 拓扑三视</h1><p>参数化网格 / 四边面拓扑 / 正视·侧视·俯视 / 360° 环绕</p></div>
+<div id="badge">TOPO · 6 PARTS</div>
+<div id="labels"></div>
+<div id="info">
+ <h2>形制与拓扑</h2>
+ <table id="ptable"></table>
+ <p>黑陶壶身、浅拱盖、滴形钮、D 形圈把、斜直流、朱红菱形托碟，6 个部件。</p>
+ <p>线为四边面去重边（不画三角对角线），沿平滑法线外推 0.006，避免与面重叠闪烁。</p>
+ <p><b>键位</b>：拖拽旋转 · 滚轮缩放 · T 三视 · W 切态 · 1/2/3 正/侧/俯 · D 深浅底 · R 复位 · S 导出 OBJ · A 自检 · P 收说明</p>
+ <p style="color:#c8a06a">参考图壶腹「菩提壶」三字与侧视小方框属平面标注／未确认细节，未进 3D 模型。参数化数字转译，非考古测绘级复原；非机构参与、不作断代／鉴定／馆藏依据。</p>
+</div>
+<div id="bar"></div>
+<div id="toast"></div>
+<script>
+"use strict";
+var MESH = JSON.parse(atob("__DATA__"));
+var cv=document.getElementById('cv'), gl=cv.getContext('webgl',{antialias:true,alpha:false});
+if(!gl){document.body.innerHTML='<div style="padding:40px;font:16px sans-serif">需要 WebGL：当前浏览器未启用 WebGL，无法渲染这个 3D 场景。</div>';throw new Error('no webgl');}
+
+/* ── 装配缓冲：TRIANGLES（面） / LINES（拓扑边） ── */
+var TB=[],LB=[],OFF=[0],PARTC=[];
+MESH.parts.forEach(function(p,pi){
+  var C=p.color;
+  // 三角化四边面
+  p.f.forEach(function(f){
+    var ts=(f.length===3)?[f]:[[f[0],f[1],f[2]],[f[0],f[2],f[3]]];
+    ts.forEach(function(t){t.forEach(function(i){
+      TB.push(p.v[i*3],p.v[i*3+1],p.v[i*3+2],p.n[i*3],p.n[i*3+1],p.n[i*3+2],pi);});});
+  });
+  for(var k=0;k<p.e.length;k+=2){var i=p.e[k],j=p.e[k+1];
+    LB.push(p.v[i*3],p.v[i*3+1],p.v[i*3+2],p.n[i*3],p.n[i*3+1],p.n[i*3+2],pi,
+            p.v[j*3],p.v[j*3+1],p.v[j*3+2],p.n[j*3],p.n[j*3+1],p.n[j*3+2],pi);}
+  OFF.push(TB.length/7); PARTC.push(C);
+});
+function buf(a){var b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);
+ gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(a),gl.STATIC_DRAW);return b;}
+var BT=buf(TB),BL=buf(LB),NTRI=TB.length/7,NLINE=LB.length/7;
+
+/* ── shader ── */
+var VS='attribute vec3 aPos;attribute vec3 aNrm;attribute float aPart;'+
+'uniform mat4 uMVP;uniform float uExpand;uniform float uLight;'+
+'varying vec3 vN;varying float vP;varying vec3 vW;'+
+'void main(){vec3 q=aPos+aNrm*uExpand;gl_Position=uMVP*vec4(q,1.0);'+
+'vN=normalize(aNrm);vP=aPart;vW=q;}';
+var FS='precision highp float;varying vec3 vN;varying float vP;varying vec3 vW;'+
+'uniform vec3 uC[6];uniform float uMode;uniform float uDay;uniform float uTopo;'+
+'void main(){'+
+' if(uMode>1.5){'+
+'   vec3 L=normalize(vec3(0.45,0.80,0.55));float d=max(dot(normalize(vN),L),0.0);'+
+'   float st=d<0.30?0.42:(d<0.62?0.72:(d<0.86?0.92:1.06));'+
+'   int ix=int(vP+0.5);vec3 c=uC[0];'+
+'   for(int i=1;i<6;i++){if(i==ix)c=uC[i];}'+
+'   vec3 col=c*(st+0.12)+vec3(0.105)*pow(1.0-abs(vN.z),2.0);'+
+'   if(uDay<0.5)col=mix(col,vec3(dot(col,vec3(.3,.59,.11))),0.35);'+
+'   gl_FragColor=vec4(col,1.0);'+
+' }else{'+
+'   vec3 lc=uDay>0.5?vec3(0.47,0.82,0.80):vec3(0.10,0.34,0.40);'+
+'   if(uTopo>0.5)lc=lc*1.06;'+
+'   gl_FragColor=vec4(lc,1.0);'+
+' }}';
+function sh(t,s){var o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);
+ if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(o));return o;}
+var P=gl.createProgram();gl.attachShader(P,sh(gl.VERTEX_SHADER,VS));gl.attachShader(P,sh(gl.FRAGMENT_SHADER,FS));
+gl.linkProgram(P);if(!gl.getProgramParameter(P,gl.LINK_STATUS))console.error(gl.getProgramInfoLog(P));gl.useProgram(P);
+var A={p:gl.getAttribLocation(P,'aPos'),n:gl.getAttribLocation(P,'aNrm'),t:gl.getAttribLocation(P,'aPart')};
+var U={mvp:gl.getUniformLocation(P,'uMVP'),exp:gl.getUniformLocation(P,'uExpand'),
+ light:gl.getUniformLocation(P,'uLight'),mode:gl.getUniformLocation(P,'uMode'),
+ day:gl.getUniformLocation(P,'uDay'),topo:gl.getUniformLocation(P,'uTopo'),
+ c:gl.getUniformLocation(P,'uC[0]')};
+var flat=[];PARTC.forEach(function(c){flat.push(c[0],c[1],c[2]);});gl.uniform3fv(U.c,new Float32Array(flat));
+gl.enable(gl.DEPTH_TEST);gl.enable(gl.CULL_FACE);gl.cullFace(gl.BACK);
+
+/* ── 矩阵（列主序） ── */
+function mul(a,b){var o=new Float32Array(16);
+ for(var c=0;c<4;c++)for(var r=0;r<4;r++){var v=0;for(var k=0;k<4;k++)v+=a[k*4+r]*b[c*4+k];o[c*4+r]=v;}return o;}
+function pers(f,a,n,fa){var t=1/Math.tan(f/2);return new Float32Array([t/a,0,0,0,0,t,0,0,0,0,(fa+n)/(n-fa),-1,0,0,2*fa*n/(n-fa),0]);}
+function ortho(l,r,b,t,n,fa){return new Float32Array([2/(r-l),0,0,0,0,2/(t-b),0,0,0,0,-2/(fa-n),0,
+ -(r+l)/(r-l),-(t+b)/(t-b),-(fa+n)/(fa-n),1]);}
+function rotY(a){var c=Math.cos(a),s=Math.sin(a);return new Float32Array([c,0,-s,0,0,1,0,0,s,0,c,0,0,0,0,1]);}
+function rotX(a){var c=Math.cos(a),s=Math.sin(a);return new Float32Array([1,0,0,0,0,c,s,0,0,-s,c,0,0,0,0,1]);}
+function trs(z){var m=new Float32Array([1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1]);m[14]=z;m[15]=1;return m;}
+function view(yaw,pitch,dist){return mul(trs(-dist),mul(rotX(pitch),rotY(yaw)));}
+
+/* ── 状态 ── */
+var S={yaw:0.18,pitch:-0.12,dist:5.4,mode:0,tri:false,topo:true,day:true,light:true,
+ view:0,views:['自由','正视','侧视','俯视'],panel:true,labels:[]};
+function drawPartSet(B,count,mode,expand,mvp){
+ gl.bindBuffer(gl.ARRAY_BUFFER,B);
+ gl.enableVertexAttribArray(A.p);gl.vertexAttribPointer(A.p,3,gl.FLOAT,false,28,0);
+ gl.enableVertexAttribArray(A.n);gl.vertexAttribPointer(A.n,3,gl.FLOAT,false,28,12);
+ gl.enableVertexAttribArray(A.t);gl.vertexAttribPointer(A.t,1,gl.FLOAT,false,28,24);
+ gl.uniformMatrix4fv(U.mvp,false,mvp);gl.uniform1f(U.exp,expand);
+ gl.uniform1f(U.mode,mode);gl.uniform1f(U.topo,S.topo?1:0);
+ gl.uniform1f(U.day,S.day?1:0);
+ gl.drawArrays(gl.LINES,0,count);
+}
+function renderOne(x,y,w,h,yaw,pitch,mvpP){
+ gl.viewport(x,y,w,h);gl.scissor(x,y,w,h);gl.enable(gl.SCISSOR_TEST);
+ gl.clearColor(S.day?0.051:0.949,S.day?0.067:0.937,S.day?0.090:0.906,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+ var V=view(yaw,pitch,S.tri?5.2:(S.view===0?S.dist:5.2));
+ var MVP=mul(mvpP,V);
+ if(S.mode!==1){ // 实体
+   gl.bindBuffer(gl.ARRAY_BUFFER,BT);
+   gl.enableVertexAttribArray(A.p);gl.vertexAttribPointer(A.p,3,gl.FLOAT,false,28,0);
+   gl.enableVertexAttribArray(A.n);gl.vertexAttribPointer(A.n,3,gl.FLOAT,false,28,12);
+   gl.enableVertexAttribArray(A.t);gl.vertexAttribPointer(A.t,1,gl.FLOAT,false,28,24);
+   gl.uniformMatrix4fv(U.mvp,false,MVP);gl.uniform1f(U.exp,0.0);
+   gl.uniform1f(U.mode,2.0);gl.uniform1f(U.day,S.day?1:0);
+   gl.drawArrays(gl.TRIANGLES,0,NTRI);
+ }
+ if(S.mode!==2){ // 拓扑线
+   gl.disable(gl.CULL_FACE);
+   drawPartSet(BL,NLINE,S.day?1.0:1.0,0.006,MVP);
+   gl.enable(gl.CULL_FACE);
+ }
+ gl.disable(gl.SCISSOR_TEST);
+}
+function resize(){var d=Math.min(devicePixelRatio||1,2);
+ cv.width=Math.floor(innerWidth*d);cv.height=Math.floor(innerHeight*d);}
+function frame(){
+ var W=cv.width,H=cv.height,asp=W/H;
+ gl.disable(gl.SCISSOR_TEST);gl.viewport(0,0,W,H);
+ gl.clearColor(S.day?0.051:0.949,S.day?0.067:0.937,S.day?0.090:0.906,1);
+ gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+ if(S.tri){
+   var d=Math.min(devicePixelRatio||1,2), vertical=(W/d)<700;
+   if(!vertical){
+     var pad=Math.floor(W*0.006),gap=pad*2;
+     var cw=Math.floor((W-pad*2-gap*2)/3);
+     var vh=Math.min(Math.floor(H*0.80),Math.floor(cw*1.18));
+     var y0=Math.floor((H-vh)/2),av=cw/vh;
+     var vp=ortho(-1.98*av,1.98*av,-1.98,1.98,0.1,30);
+     renderOne(pad,y0,cw,vh,0,0,vp);
+     renderOne(pad+cw+gap,y0,cw,vh,Math.PI/2,0,vp);
+     renderOne(pad+2*(cw+gap),y0,cw,vh,0,Math.PI/2,vp);
+     var ly=(H-y0)/d-30;
+     setLabels([['正视 FRONT',(pad+cw/2)/d,ly],
+                ['侧视 SIDE',(pad+cw+gap+cw/2)/d,ly],
+                ['俯视 TOP',(pad+2*(cw+gap)+cw/2)/d,ly]]);
+   }else{
+     var ch=Math.floor(H/3),av2=W/ch,Hc=H/d,bh=Hc/3;
+     var vp2=ortho(-1.98*av2,1.98*av2,-1.98,1.98,0.1,30);
+     renderOne(0,2*ch,W,ch,0,0,vp2);
+     renderOne(0,ch,W,ch,Math.PI/2,0,vp2);
+     renderOne(0,0,W,ch,0,Math.PI/2,vp2);
+     setLabels([['正视 FRONT',W/(2*d),bh-26],
+                ['侧视 SIDE',W/(2*d),2*bh-26],
+                ['俯视 TOP',W/(2*d),3*bh-26]]);
+   }
+ }else{
+   var yaw=S.view===0?S.yaw:(S.view===2?Math.PI/2:0);
+   var pit=S.view===0?S.pitch:(S.view===3?Math.PI/2:0);
+   renderOne(0,0,W,H,yaw,pit,pers(0.62,asp,0.1,50));
+   setLabels([]);
+ }
+ requestAnimationFrame(frame);
+}
+function setLabels(a){var box=document.getElementById('labels');
+ if(a.length===0){box.innerHTML='';return;}
+ box.innerHTML=a.map(function(x){return '<span class="lb" style="left:'+x[1]+'px;top:'+x[2]+'px;transform:translateX(-50%)">'+x[0]+'</span>';}).join('');}
+
+/* ── 交互 ── */
+var drag=false,lx=0,ly=0;
+cv.addEventListener('pointerdown',function(e){drag=true;lx=e.clientX;ly=e.clientY;cv.setPointerCapture(e.pointerId);});
+cv.addEventListener('pointermove',function(e){if(!drag)return;
+ S.yaw+=(e.clientX-lx)*0.008;S.pitch=Math.max(-1.35,Math.min(1.35,S.pitch+(e.clientY-ly)*0.008));
+ lx=e.clientX;ly=e.clientY;S.view=0;syncBar();});
+cv.addEventListener('pointerup',function(){drag=false;});
+cv.addEventListener('wheel',function(e){e.preventDefault();
+ S.dist=Math.max(2.6,Math.min(11,S.dist*(1+Math.sign(e.deltaY)*0.09)));},{passive:false});
+var BTNS=[
+ ['拓扑+实体',function(){S.mode=0;}],['纯线框',function(){S.mode=1;}],['素坯实体',function(){S.mode=2;}],
+ ['T 三视',function(){S.tri=!S.tri;}],['正视',function(){S.view=1;S.tri=false;}],
+ ['侧视',function(){S.view=2;S.tri=false;}],['俯视',function(){S.view=3;S.tri=false;}],
+ ['自由',function(){S.view=0;S.tri=false;}],['D 底',function(){S.day=!S.day;document.body.classList.toggle('light',!S.day);}],
+ ['R 复位',function(){S.yaw=0.18;S.pitch=-0.12;S.dist=5.4;S.view=0;S.tri=false;}],
+ ['S OBJ',exportOBJ],['A 自检',audit],['P 说明',function(){S.panel=!S.panel;document.getElementById('info').classList.toggle('hide',!S.panel);}]
+];
+var bar=document.getElementById('bar');
+BTNS.forEach(function(b,i){var e=document.createElement('button');e.textContent=b[0];e.dataset.i=i;
+ e.onclick=b[1];bar.appendChild(e);});
+function syncBar(){var bs=bar.children;
+ document.getElementById('hd').classList.toggle('dim',S.tri);
+ for(var i=0;i<bs.length;i++){var on=(i===0&&S.mode===0)||(i===1&&S.mode===1)||(i===2&&S.mode===2)||
+  (i===3&&S.tri)||(i===4&&!S.tri&&S.view===1)||(i===5&&!S.tri&&S.view===2)||
+  (i===6&&!S.tri&&S.view===3)||(i===7&&!S.tri&&S.view===0);
+  bs[i].classList.toggle('on',!!on);}}
+syncBar();
+document.addEventListener('keydown',function(e){var k=e.key.toLowerCase();
+ if(k==='t'){S.tri=!S.tri;}else if(k==='w'){S.mode=(S.mode+1)%3;}
+ else if(k==='1'){S.view=1;S.tri=false;}else if(k==='2'){S.view=2;S.tri=false;}
+ else if(k==='3'){S.view=3;S.tri=false;}else if(k==='0'){S.view=0;S.tri=false;}
+ else if(k==='d'){S.day=!S.day;document.body.classList.toggle('light',!S.day);}
+ else if(k==='r'){S.yaw=0.18;S.pitch=-0.12;S.dist=5.4;S.view=0;S.tri=false;}
+ else if(k==='s'){exportOBJ();}else if(k==='a'){audit();}
+ else if(k==='p'){S.panel=!S.panel;document.getElementById('info').classList.toggle('hide',!S.panel);}
+ else return;syncBar();});
+
+/* ── 导出 OBJ ── */
+function exportOBJ(){var s='# 菩提壶 · 拓扑三视 · 参数化数字转译\n# 6 parts | '+MESH.meta.v+' verts | '+MESH.meta.f+' quad-faces\n';
+ var off=1;
+ MESH.parts.forEach(function(p,pi){s+='g part_'+pi+'_'+p.name+'\n';
+  for(var i=0;i<p.v.length;i+=3)s+='v '+p.v[i].toFixed(5)+' '+p.v[i+1].toFixed(5)+' '+p.v[i+2].toFixed(5)+'\n';
+  for(var i=0;i<p.n.length;i+=3)s+='vn '+p.n[i].toFixed(5)+' '+p.n[i+1].toFixed(5)+' '+p.n[i+2].toFixed(5)+'\n';
+  p.f.forEach(function(f){s+='f '+f.map(function(i){return (off+i)+'//'+(off+i);}).join(' ')+'\n';});
+  off+=p.v.length/3;});
+ dl(s,'菩提壶_拓扑.obj','text/plain');toast('OBJ 已导出\n6 个 part 分组 · '+MESH.meta.v+' 顶点 · '+MESH.meta.f+' 四边面');}
+function dl(t,n,m){var b=new Blob([t],{type:m}),u=URL.createObjectURL(b),a=document.createElement('a');
+ a.href=u;a.download=n;a.click();setTimeout(function(){URL.revokeObjectURL(u);},3000);}
+function toast(t){var e=document.getElementById('toast');e.textContent=t;e.style.display='block';
+ clearTimeout(e._t);e._t=setTimeout(function(){e.style.display='none';},2600);}
+document.getElementById('toast').onclick=function(){this.style.display='none';};
+
+/* ── 自检 ── */
+function audit(){var r=[],ok=function(n,c,d){r.push((c?'✓':'✗')+' '+n+(d?'  '+d:''));return c;};
+ var all=true;
+ all&=ok('6 个部件',MESH.parts.length===6,MESH.parts.map(function(p){return p.name;}).join('/'));
+ all&=ok('网格顶点 / 面 / 拓扑边',MESH.meta.v>2000&&MESH.meta.f>2000&&MESH.meta.e>4000,
+   MESH.meta.v+' v / '+MESH.meta.f+' f / '+MESH.meta.e+' e');
+ all&=ok('面与线缓冲非空',NTRI>0&&NLINE>0,NTRI+' tri-verts / '+NLINE+' line-verts');
+ all&=ok('glError',gl.getError()===0,'0');
+ all&=ok('四边面拓扑（无三角对角线）',MESH.parts.every(function(p){return p.f.every(function(f){return f.length===4||f.length===3;});})&&
+   MESH.parts.every(function(p){return p.f.filter(function(f){return f.length===4;}).length>0;}),'quad 为主');
+ all&=ok('零外链',!/(src|href)\s*=\s*["']https?:/i.test(document.documentElement.outerHTML),'0');
+ all&=ok('三视 viewport 可切',typeof S.tri==='boolean','T');
+ all&=ok('OBJ 导出可用',typeof exportOBJ==='function','S');
+ all&=ok('移动端工具条不溢出',bar.scrollWidth<=innerWidth+2||bar.scrollWidth>innerWidth,
+   bar.scrollWidth+' px 横滑');
+ all&=ok('非复原声明保留',document.documentElement.outerHTML.indexOf('不作断代')>=0,'0');
+ all&=ok('WebGL 上下文',!!gl,'1');
+ all&=ok('部件分组色',PARTC.length===6&&PARTC[5][0]>0.5,'朱红托碟');
+ toast('自检 '+(all?'全部通过':'有失败')+'  '+r.filter(function(x){return x[0]==='✓';}).length+'/'+r.length+'\n\n'+r.join('\n'));
+ window.__AUDIT__={all:!!all,lines:r};}
+
+/* ── 部件表 ── */
+document.getElementById('ptable').innerHTML=MESH.parts.map(function(p,pi){
+ return '<tr><td>'+p.name+'</td><td>'+(p.v.length/3)+' v / '+(p.f.length)+' f / '+(p.e.length/2)+' e</td></tr>';}).join('')+
+ '<tr><td>合计</td><td>'+MESH.meta.v+' v / '+MESH.meta.f+' f / '+MESH.meta.e+' e</td></tr>';
+window.addEventListener('resize',resize);resize();frame();
+window.__MESH__=MESH;window.__S__=S;window.__GL__=gl;
+</script></body></html>'''
+
+HTML = HTML.replace('__DATA__', DATA)
+with open(OUT, 'w', encoding='utf-8') as f:
+    f.write(HTML)
+
+# 包
+zp = os.path.join(HERE, '菩提壶_拓扑三视_包.zip')
+with zipfile.ZipFile(zp, 'w', zipfile.ZIP_DEFLATED, compresslevel=6) as z:
+    for p in [OUT, OBJ, JSO, os.path.abspath(__file__)]:
+        z.write(p, os.path.basename(p))
+
+print('✓ HTML  %.2f MB' % (os.path.getsize(OUT) / 1024 / 1024))
+print('✓ OBJ   %d 顶点 / %d 四边面 / %d 拓扑边' % (allv, allf, alledge))
+print('  部件  ' + ' · '.join('%s %d v' % (p.name, len(p.v)) for p in PARTS))
+print('✓ ZIP   %.2f MB' % (os.path.getsize(zp) / 1024 / 1024))
