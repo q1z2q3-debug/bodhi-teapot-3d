@@ -59,6 +59,14 @@ git push -u origin main
 
 `.nojekyll` 已備，`index.html` 在 root，Pages 直接可開。CI 只做語法／資產／md5 對帳，不跑瀏覽器。
 
+## 許可
+
+分層授權，詳見 `LICENSE.md`：**代碼 MIT**（`src/`、頁內腳本）·**圖文與三維網格 CC BY-NC-SA 4.0**
+（`docs/` `playbook/` `prompts/` `screenshots/` `assets/mesh/`）·**字體 SIL OFL 1.1** ·
+**`assets/reference/` 的原稿與 AI 現刻稿不隨許可授出**。
+代碼可自由復用；圖文與模型可轉載改作但不得商用、須署名、須以同許可分享。
+全部為當代 AI 數字轉譯，非考古復原，不作斷代／鑑定／館藏依據。
+
 ## 目錄
 
 `docs/` 13 份報告 · `src/` 全鏈腳本與版本補丁 · `demos/` 12 個歷史成品 ·
