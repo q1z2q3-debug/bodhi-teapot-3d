@@ -1,0 +1,18 @@
+{
+ "threshold": 9999,
+ "weights": {
+  "chamfer": 0.26,
+  "row": 0.16,
+  "col": 0.16,
+  "dft": 0.14,
+  "grad": 0.14,
+  "dens": 0.14
+ },
+ "weightsUnchanged": true,
+ "totalRounds": 36,
+ "bestC": 9830,
+ "passRounds": 0,
+ "selfCompareAny": false,
+ "nextPhase": "closed",
+ "distinctGuides": 1
+}

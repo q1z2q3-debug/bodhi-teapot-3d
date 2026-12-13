@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "v": 2862,
+    "f": 2760,
+    "e": 5620,
+    "seg": 48,
+    "mode": "quad-topology"
+  },
+  "parts": [
+    {
+      "name": "壶身",
+      "vcount": 1297,
+      "fcount": 1296
+    },
+    {
+      "name": "壶盖",
+      "vcount": 528,
+      "fcount": 480
+    },
+    {
+      "name": "壶钮",
+      "vcount": 312,
+      "fcount": 288
+    },
+    {
+      "name": "圈把",
+      "vcount": 372,
+      "fcount": 360
+    },
+    {
+      "name": "直流",
+      "vcount": 112,
+      "fcount": 96
+    },
+    {
+      "name": "朱红托碟",
+      "vcount": 241,
+      "fcount": 240
+    }
+  ]
+}

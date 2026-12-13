@@ -1,0 +1,632 @@
+[
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "round": 1,
+  "params": {
+   "th": 140,
+   "close": 1,
+   "widen": 1,
+   "step": 13,
+   "gw": 1.6,
+   "gAmp": 0.55,
+   "angW": 0.0,
+   "ink": 45,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 13,
+   "theta": 0.0,
+   "gray": 222.0541534423828,
+   "ink": 45
+  },
+  "C": 9534,
+  "pass": false,
+  "gap": 465,
+  "parts": {
+   "chamfer": 0.976199,
+   "row": 0.99916,
+   "col": 0.999122,
+   "dft": 0.999762,
+   "grad": 0.999615,
+   "dens": 0.713857
+  },
+  "md5": [
+   "f013744a6ab0",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D1_正视壶嘴楔面_R1.png",
+  "ref": "基准_D1_正视壶嘴楔面.png",
+  "group": "B"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "round": 2,
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 40,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 40
+  },
+  "C": 9802,
+  "pass": false,
+  "gap": 197,
+  "parts": {
+   "chamfer": 0.998563,
+   "row": 0.999751,
+   "col": 0.99988,
+   "dft": 0.999964,
+   "grad": 0.999202,
+   "dens": 0.86283
+  },
+  "md5": [
+   "275cbb02c45c",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D1_正视壶嘴楔面_R2.png",
+  "ref": "基准_D1_正视壶嘴楔面.png",
+  "group": "B"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "round": 3,
+  "params": {
+   "th": 155,
+   "close": 2,
+   "widen": 1,
+   "step": 9,
+   "gw": 2.0,
+   "gAmp": 0.85,
+   "angW": 0.6,
+   "ink": 35,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 9,
+   "theta": 0.23561944901923448,
+   "gray": 222.0541534423828,
+   "ink": 35
+  },
+  "C": 9534,
+  "pass": false,
+  "gap": 465,
+  "parts": {
+   "chamfer": 0.919255,
+   "row": 0.997952,
+   "col": 0.988841,
+   "dft": 0.999013,
+   "grad": 0.996888,
+   "dens": 0.836451
+  },
+  "md5": [
+   "bcc75c3acb20",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D1_正视壶嘴楔面_R3.png",
+  "ref": "基准_D1_正视壶嘴楔面.png",
+  "group": "B"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "round": 4,
+  "params": {
+   "th": 158,
+   "close": 2,
+   "widen": 2,
+   "step": 8,
+   "gw": 2.2,
+   "gAmp": 0.95,
+   "angW": 0.8,
+   "ink": 32,
+   "doAlign": true
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1,
+   "gridStep": 8,
+   "theta": 0.3141592653589793,
+   "gray": 222.0541534423828,
+   "ink": 32
+  },
+  "C": 8822,
+  "pass": false,
+  "gap": 1177,
+  "parts": {
+   "chamfer": 0.730585,
+   "row": 0.992063,
+   "col": 0.928356,
+   "dft": 0.992748,
+   "grad": 0.967832,
+   "dens": 0.788992
+  },
+  "md5": [
+   "8e965102d342",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D1_正视壶嘴楔面_R4.png",
+  "ref": "基准_D1_正视壶嘴楔面.png",
+  "group": "B"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "round": 5,
+  "params": {
+   "th": 160,
+   "close": 2,
+   "widen": 2,
+   "step": 7.5,
+   "gw": 2.4,
+   "gAmp": 1.0,
+   "angW": 1.0,
+   "ink": 30,
+   "doAlign": true
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1,
+   "gridStep": 7.5,
+   "theta": 0.39269908169872414,
+   "gray": 222.0541534423828,
+   "ink": 30
+  },
+  "C": 8690,
+  "pass": false,
+  "gap": 1309,
+  "parts": {
+   "chamfer": 0.699313,
+   "row": 0.991686,
+   "col": 0.913714,
+   "dft": 0.991461,
+   "grad": 0.958412,
+   "dens": 0.78114
+  },
+  "md5": [
+   "077283677925",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D1_正视壶嘴楔面_R5.png",
+  "ref": "基准_D1_正视壶嘴楔面.png",
+  "group": "B"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "round": 1,
+  "params": {
+   "th": 140,
+   "close": 1,
+   "widen": 1,
+   "step": 13,
+   "gw": 1.6,
+   "gAmp": 0.55,
+   "angW": 0.0,
+   "ink": 45,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 13,
+   "theta": 0.0,
+   "gray": 220.59300231933594,
+   "ink": 45
+  },
+  "C": 9761,
+  "pass": false,
+  "gap": 238,
+  "parts": {
+   "chamfer": 0.988987,
+   "row": 0.997442,
+   "col": 0.997768,
+   "dft": 0.998664,
+   "grad": 0.994325,
+   "dens": 0.862342
+  },
+  "md5": [
+   "8f78ff9220b5",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D2_俯视端口缠绕带_R1.png",
+  "ref": "基准_D2_俯视端口缠绕带.png",
+  "group": "B"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "round": 2,
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 40,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 40
+  },
+  "C": 9773,
+  "pass": false,
+  "gap": 226,
+  "parts": {
+   "chamfer": 0.994149,
+   "row": 0.998024,
+   "col": 0.998864,
+   "dft": 0.998623,
+   "grad": 0.99562,
+   "dens": 0.858308
+  },
+  "md5": [
+   "14f34ce7ae07",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D2_俯视端口缠绕带_R2.png",
+  "ref": "基准_D2_俯视端口缠绕带.png",
+  "group": "B"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "round": 3,
+  "params": {
+   "th": 155,
+   "close": 2,
+   "widen": 1,
+   "step": 9,
+   "gw": 2.0,
+   "gAmp": 0.85,
+   "angW": 0.6,
+   "ink": 35,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 9,
+   "theta": 0.026179938779914914,
+   "gray": 220.59300231933594,
+   "ink": 35
+  },
+  "C": 9555,
+  "pass": false,
+  "gap": 444,
+  "parts": {
+   "chamfer": 0.984593,
+   "row": 0.994247,
+   "col": 0.997084,
+   "dft": 0.99651,
+   "grad": 0.988589,
+   "dens": 0.735597
+  },
+  "md5": [
+   "ebfe83686176",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D2_俯视端口缠绕带_R3.png",
+  "ref": "基准_D2_俯视端口缠绕带.png",
+  "group": "B"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "round": 4,
+  "params": {
+   "th": 158,
+   "close": 2,
+   "widen": 2,
+   "step": 8,
+   "gw": 2.2,
+   "gAmp": 0.95,
+   "angW": 0.8,
+   "ink": 32,
+   "doAlign": true
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1,
+   "gridStep": 8,
+   "theta": 0.03490658503988655,
+   "gray": 220.59300231933594,
+   "ink": 32
+  },
+  "C": 9307,
+  "pass": false,
+  "gap": 692,
+  "parts": {
+   "chamfer": 0.954126,
+   "row": 0.985684,
+   "col": 0.976165,
+   "dft": 0.995718,
+   "grad": 0.992424,
+   "dens": 0.645984
+  },
+  "md5": [
+   "5c538838d713",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D2_俯视端口缠绕带_R4.png",
+  "ref": "基准_D2_俯视端口缠绕带.png",
+  "group": "B"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "round": 5,
+  "params": {
+   "th": 160,
+   "close": 2,
+   "widen": 2,
+   "step": 7.5,
+   "gw": 2.4,
+   "gAmp": 1.0,
+   "angW": 1.0,
+   "ink": 30,
+   "doAlign": true
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1,
+   "gridStep": 7.5,
+   "theta": 0.04363323129985819,
+   "gray": 220.59300231933594,
+   "ink": 30
+  },
+  "C": 9330,
+  "pass": false,
+  "gap": 669,
+  "parts": {
+   "chamfer": 0.950384,
+   "row": 0.984485,
+   "col": 0.975799,
+   "dft": 0.994982,
+   "grad": 0.992645,
+   "dens": 0.671016
+  },
+  "md5": [
+   "8b9879e2dab6",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D2_俯视端口缠绕带_R5.png",
+  "ref": "基准_D2_俯视端口缠绕带.png",
+  "group": "B"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "round": 1,
+  "params": {
+   "th": 140,
+   "close": 1,
+   "widen": 1,
+   "step": 13,
+   "gw": 1.6,
+   "gAmp": 0.55,
+   "angW": 0.0,
+   "ink": 45,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 13,
+   "theta": 0.0,
+   "gray": 227.87936401367188,
+   "ink": 45
+  },
+  "C": 9835,
+  "pass": false,
+  "gap": 164,
+  "parts": {
+   "chamfer": 0.984363,
+   "row": 0.997638,
+   "col": 0.980285,
+   "dft": 0.996084,
+   "grad": 0.992662,
+   "dens": 0.947742
+  },
+  "md5": [
+   "a63b5ac62e37",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D3_提梁拱顶缠绕_R1.png",
+  "ref": "基准_D3_提梁拱顶缠绕.png",
+  "group": "B"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "round": 2,
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 40,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 40
+  },
+  "C": 9801,
+  "pass": false,
+  "gap": 198,
+  "parts": {
+   "chamfer": 0.985537,
+   "row": 0.998322,
+   "col": 0.977231,
+   "dft": 0.996011,
+   "grad": 0.989437,
+   "dens": 0.927502
+  },
+  "md5": [
+   "ae34caf62edd",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D3_提梁拱顶缠绕_R2.png",
+  "ref": "基准_D3_提梁拱顶缠绕.png",
+  "group": "B"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "round": 3,
+  "params": {
+   "th": 155,
+   "close": 2,
+   "widen": 1,
+   "step": 9,
+   "gw": 2.0,
+   "gAmp": 0.85,
+   "angW": 0.6,
+   "ink": 35,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 9,
+   "theta": 0.916297857297023,
+   "gray": 227.87936401367188,
+   "ink": 35
+  },
+  "C": 8995,
+  "pass": false,
+  "gap": 1004,
+  "parts": {
+   "chamfer": 0.92443,
+   "row": 0.991948,
+   "col": 0.831061,
+   "dft": 0.972992,
+   "grad": 0.905935,
+   "dens": 0.745689
+  },
+  "md5": [
+   "df3be38a5636",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D3_提梁拱顶缠绕_R3.png",
+  "ref": "基准_D3_提梁拱顶缠绕.png",
+  "group": "B"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "round": 4,
+  "params": {
+   "th": 158,
+   "close": 2,
+   "widen": 2,
+   "step": 8,
+   "gw": 2.2,
+   "gAmp": 0.95,
+   "angW": 0.8,
+   "ink": 32,
+   "doAlign": true
+  },
+  "align": {
+   "dx": -1,
+   "scale": 1,
+   "gridStep": 8,
+   "theta": 1.2217304763960308,
+   "gray": 227.87936401367188,
+   "ink": 32
+  },
+  "C": 8917,
+  "pass": false,
+  "gap": 1082,
+  "parts": {
+   "chamfer": 0.911038,
+   "row": 0.991779,
+   "col": 0.789224,
+   "dft": 0.979361,
+   "grad": 0.944304,
+   "dens": 0.717909
+  },
+  "md5": [
+   "58a496339115",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D3_提梁拱顶缠绕_R4.png",
+  "ref": "基准_D3_提梁拱顶缠绕.png",
+  "group": "B"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "round": 5,
+  "params": {
+   "th": 160,
+   "close": 2,
+   "widen": 2,
+   "step": 7.5,
+   "gw": 2.4,
+   "gAmp": 1.0,
+   "angW": 1.0,
+   "ink": 30,
+   "doAlign": true
+  },
+  "align": {
+   "dx": -0.5,
+   "scale": 1.01,
+   "gridStep": 7.5,
+   "theta": 1.5271630954950384,
+   "gray": 227.87936401367188,
+   "ink": 30
+  },
+  "C": 8886,
+  "pass": false,
+  "gap": 1113,
+  "parts": {
+   "chamfer": 0.905001,
+   "row": 0.991813,
+   "col": 0.787314,
+   "dft": 0.980549,
+   "grad": 0.942909,
+   "dens": 0.709602
+  },
+  "md5": [
+   "219e87242705",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D3_提梁拱顶缠绕_R5.png",
+  "ref": "基准_D3_提梁拱顶缠绕.png",
+  "group": "B"
+ }
+]

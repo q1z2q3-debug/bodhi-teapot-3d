@@ -1,0 +1,197 @@
+[
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "round": 1,
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图/D1_正视壶嘴楔面_R1.png",
+  "params": {
+   "th": 118,
+   "close": 0,
+   "widen": 1,
+   "angle": 0.0,
+   "jitter": 1.2,
+   "smooth": 0.0
+  }
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "round": 2,
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图/D1_正视壶嘴楔面_R2.png",
+  "params": {
+   "th": 135,
+   "close": 1,
+   "widen": 1,
+   "angle": 0.15,
+   "jitter": 0.7,
+   "smooth": 0.2
+  }
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "round": 3,
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图/D1_正视壶嘴楔面_R3.png",
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1,
+   "angle": 0.3,
+   "jitter": 0.3,
+   "smooth": 0.3
+  }
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "round": 4,
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图/D1_正视壶嘴楔面_R4.png",
+  "params": {
+   "th": 150,
+   "close": 2,
+   "widen": 1,
+   "angle": 0.45,
+   "jitter": 0.1,
+   "smooth": 0.4
+  }
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "round": 5,
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图/D1_正视壶嘴楔面_R5.png",
+  "params": {
+   "th": 158,
+   "close": 2,
+   "widen": 2,
+   "angle": 0.6,
+   "jitter": 0.0,
+   "smooth": 0.5
+  }
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "round": 1,
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图/D2_俯视端口缠绕带_R1.png",
+  "params": {
+   "th": 118,
+   "close": 0,
+   "widen": 1,
+   "angle": 0.0,
+   "jitter": 1.2,
+   "smooth": 0.0
+  }
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "round": 2,
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图/D2_俯视端口缠绕带_R2.png",
+  "params": {
+   "th": 135,
+   "close": 1,
+   "widen": 1,
+   "angle": 0.15,
+   "jitter": 0.7,
+   "smooth": 0.2
+  }
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "round": 3,
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图/D2_俯视端口缠绕带_R3.png",
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1,
+   "angle": 0.3,
+   "jitter": 0.3,
+   "smooth": 0.3
+  }
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "round": 4,
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图/D2_俯视端口缠绕带_R4.png",
+  "params": {
+   "th": 150,
+   "close": 2,
+   "widen": 1,
+   "angle": 0.45,
+   "jitter": 0.1,
+   "smooth": 0.4
+  }
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "round": 5,
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图/D2_俯视端口缠绕带_R5.png",
+  "params": {
+   "th": 158,
+   "close": 2,
+   "widen": 2,
+   "angle": 0.6,
+   "jitter": 0.0,
+   "smooth": 0.5
+  }
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "round": 1,
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图/D3_提梁拱顶缠绕_R1.png",
+  "params": {
+   "th": 118,
+   "close": 0,
+   "widen": 1,
+   "angle": 0.0,
+   "jitter": 1.2,
+   "smooth": 0.0
+  }
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "round": 2,
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图/D3_提梁拱顶缠绕_R2.png",
+  "params": {
+   "th": 135,
+   "close": 1,
+   "widen": 1,
+   "angle": 0.15,
+   "jitter": 0.7,
+   "smooth": 0.2
+  }
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "round": 3,
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图/D3_提梁拱顶缠绕_R3.png",
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1,
+   "angle": 0.3,
+   "jitter": 0.3,
+   "smooth": 0.3
+  }
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "round": 4,
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图/D3_提梁拱顶缠绕_R4.png",
+  "params": {
+   "th": 150,
+   "close": 2,
+   "widen": 1,
+   "angle": 0.45,
+   "jitter": 0.1,
+   "smooth": 0.4
+  }
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "round": 5,
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图/D3_提梁拱顶缠绕_R5.png",
+  "params": {
+   "th": 158,
+   "close": 2,
+   "widen": 2,
+   "angle": 0.6,
+   "jitter": 0.0,
+   "smooth": 0.5
+  }
+ }
+]
