@@ -1,0 +1,189 @@
+{
+  "version": "v9.2",
+  "edges": 8,
+  "affected_total": 17,
+  "affected_registered": 6,
+  "coverage": 0.3529,
+  "nodes": [
+    "TEA-01 俯視 180° 對穿",
+    "口沿壁厚均勻度",
+    "器高 mm 換算",
+    "壺鈕收頸與外撇足",
+    "根部圓弧過渡（結合處非方形）",
+    "母線嚴格直線",
+    "母線嚴格直線殘差",
+    "法條層就位",
+    "渲染器 LINK_STATUS",
+    "無菱尖外推（不創作）",
+    "端口 x 口徑",
+    "端口外框與內孔同為圓角方",
+    "貼合偏差",
+    "貼合裙前三環",
+    "躬身憑證與閘門",
+    "銳棱斜率異號"
+  ],
+  "registered_source": "ruler_guard.py CRITERIA",
+  "registered_count": 12,
+  "evidence_ok": 8,
+  "checks": 4,
+  "checks_total": 4,
+  "coverage_note": "註冊表僅 12 條代表項，血緣補充節點如實標未註冊",
+  "D6": "已實現（本輪）",
+  "selfCertified": false,
+  "Q5": "恆紅",
+  "hash": "dfcc22a871f1",
+  "edge_rows": [
+    {
+      "idx": 1,
+      "v": "v6.6",
+      "change": "貼合裙由投影補丁升級為根部開口落在壺身曲面",
+      "affected": [
+        "根部圓弧過渡（結合處非方形）"
+      ],
+      "action": "貼合判據改寫標已過時",
+      "evidence": "貼合判據改寫標已過時",
+      "evidence_ok": true,
+      "registered": [
+        false
+      ]
+    },
+    {
+      "idx": 2,
+      "v": "v6.8",
+      "change": "換生成範式：旋轉掃掠管 → 四邊形直紋放樣",
+      "affected": [
+        "母線嚴格直線",
+        "端口 x 口徑",
+        "貼合裙前三環"
+      ],
+      "action": "三條舊判據改寫並標已過時，不放寬閾值",
+      "evidence": "模式 K",
+      "evidence_ok": true,
+      "registered": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "idx": 3,
+      "v": "v6.9",
+      "change": "外圓內方：撤回菱尖外推、外壁回圓截面",
+      "affected": [
+        "無菱尖外推（不創作）",
+        "端口外框與內孔同為圓角方"
+      ],
+      "action": "portalOuterRound 遷移為根部圓邊界貼合",
+      "evidence": "FORM_LAW",
+      "evidence_ok": true,
+      "registered": [
+        false,
+        false
+      ]
+    },
+    {
+      "idx": 4,
+      "v": "v7.0",
+      "change": "端口壁厚均勻化 + 壺鈕剖面重建",
+      "affected": [
+        "口沿壁厚均勻度",
+        "壺鈕收頸與外撇足"
+      ],
+      "action": "新增 5 個頂點實算函式，A 56→62",
+      "evidence": "收頸",
+      "evidence_ok": true,
+      "registered": [
+        true,
+        true
+      ]
+    },
+    {
+      "idx": 5,
+      "v": "v7.4",
+      "change": "水洗改为逐行 50 点实测剖面（圆滑鼓棱）",
+      "affected": [
+        "母線嚴格直線殘差",
+        "銳棱斜率異號",
+        "器高 mm 換算"
+      ],
+      "action": "三條 v7.3 判據改寫標已過時",
+      "evidence": "改寫並標已過時",
+      "evidence_ok": true,
+      "registered": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "idx": 6,
+      "v": "v8.5",
+      "change": "第三類幾何 HTML 上線，渲染器 link 失敗但頂點判據全綠",
+      "affected": [
+        "渲染器 LINK_STATUS"
+      ],
+      "action": "新增第 17 條 A 斷言",
+      "evidence": "模式 J",
+      "evidence_ok": true,
+      "registered": [
+        true
+      ]
+    },
+    {
+      "idx": 7,
+      "v": "v8.6",
+      "change": "壺嘴楔形收斂直紋 + 端口硬錨",
+      "affected": [
+        "端口 x 口徑",
+        "貼合偏差",
+        "TEA-01 俯視 180° 對穿"
+      ],
+      "action": "投影換算烘 alignPx、寫死常數改讀 2.000",
+      "evidence": "判據遷移",
+      "evidence_ok": true,
+      "registered": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "idx": 8,
+      "v": "v9.1",
+      "change": "D1 插件落地，candidates_status 語義改變",
+      "affected": [
+        "法條層就位",
+        "躬身憑證與閘門"
+      ],
+      "action": "改寫為更嚴條件 + guard 憑證在場，標已過時",
+      "evidence": "candidates_status",
+      "evidence_ok": true,
+      "registered": [
+        true,
+        true
+      ]
+    }
+  ],
+  "checks_detail": [
+    {
+      "name": "漏邊必報",
+      "injected": "刪去 v9.1 遷移邊",
+      "blocked": true
+    },
+    {
+      "name": "偽造遷移邊必報",
+      "injected": "證據錨 __FORGED_EVIDENCE_XYZ__",
+      "blocked": true
+    },
+    {
+      "name": "註冊表為血緣唯一源",
+      "injected": "清空 CRITERIA",
+      "blocked": true
+    },
+    {
+      "name": "誠實綠放行",
+      "injected": "完整 8 條真實邊",
+      "blocked": true
+    }
+  ]
+}

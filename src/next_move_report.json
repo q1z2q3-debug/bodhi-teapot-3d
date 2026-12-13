@@ -1,0 +1,148 @@
+{
+  "version": "v9.2",
+  "ledger_rows": 84,
+  "candidates": 7,
+  "delivered": [
+    "D1"
+  ],
+  "drift_count": 0,
+  "drift_detected": false,
+  "pool_eligible": 10,
+  "top_auto": "D2 觀測器可插拔",
+  "top_auto_pr": "P1",
+  "human_s22": "P1 · D2 觀測器可插拔",
+  "agree_with_human": true,
+  "checks": 4,
+  "checks_total": 4,
+  "D5": "已實現（本輪）",
+  "D6": "由 src/lineage.py 承接",
+  "selfCertified": false,
+  "Q5": "恆紅",
+  "hash": "0bc4b746656a",
+  "drifts": [],
+  "checks_detail": [
+    {
+      "name": "優先級 P0–P4 單調",
+      "injected": "合成 P3／影響面 99 塞池首",
+      "blocked": true,
+      "note": "S1 優先級寫死，不得因影響面代理大而越級；合成樣本排到第 10 位"
+    },
+    {
+      "name": "狀態漂移治理（模式 P）",
+      "injected": "治理前 #12／能力圖譜 D1 共 2 處漂移",
+      "blocked": true,
+      "note": "修檔後 0 漂移，且 #12／D1 狀態確為 closed／已實現；若回寫字串再靜默失配此條必紅"
+    },
+    {
+      "name": "如實不修不進最痛項",
+      "injected": "把 **如實不修** 混入候選",
+      "blocked": true,
+      "note": "P3/P4 如實不修項只在被要求 100% 復刻時處理"
+    },
+    {
+      "name": "誠實綠放行（與 S1 人工一致率）",
+      "injected": "P1 · D2 觀測器可插拔（v9.1 S22 人工輸出）",
+      "blocked": true,
+      "note": "推薦器 top 自主項 = D2，與人工 S22 輸出同級"
+    }
+  ],
+  "pool": [
+    {
+      "id": "D2",
+      "name": "觀測器可插拔",
+      "pr": "P1",
+      "status": "open",
+      "impact": 1,
+      "kind": "candidate",
+      "needs_external": false
+    },
+    {
+      "id": "D7",
+      "name": "自指導執行器",
+      "pr": "P1",
+      "status": "open",
+      "impact": 1,
+      "kind": "candidate",
+      "needs_external": false
+    },
+    {
+      "id": "#16",
+      "name": "S0–S9 尚無人以外的執行器",
+      "pr": "P1",
+      "status": "projected",
+      "impact": 0,
+      "kind": "ledger",
+      "needs_external": false
+    },
+    {
+      "id": "D3",
+      "name": "形制詞解析器",
+      "pr": "P2",
+      "status": "open",
+      "impact": 1,
+      "kind": "candidate",
+      "needs_external": false
+    },
+    {
+      "id": "D4",
+      "name": "三視一致性校驗器",
+      "pr": "P2",
+      "status": "open",
+      "impact": 1,
+      "kind": "candidate",
+      "needs_external": false
+    },
+    {
+      "id": "#13",
+      "name": "三視座標系混用無自動告警",
+      "pr": "P2",
+      "status": "projected",
+      "impact": 0,
+      "kind": "ledger",
+      "needs_external": false
+    },
+    {
+      "id": "#14",
+      "name": "未修改項台帳靠手更新、無下一輪推薦器",
+      "pr": "P2",
+      "status": "projected",
+      "impact": 0,
+      "kind": "ledger",
+      "needs_external": false
+    },
+    {
+      "id": "#15",
+      "name": "形制詞→判據仍靠人拆",
+      "pr": "P2",
+      "status": "projected",
+      "impact": 0,
+      "kind": "ledger",
+      "needs_external": false
+    },
+    {
+      "id": "#21",
+      "name": "B3 已觸發、D3 形制詞解析器仍未實現",
+      "pr": "P2",
+      "status": "projected",
+      "impact": 0,
+      "kind": "ledger",
+      "needs_external": false
+    },
+    {
+      "id": "#3",
+      "name": "托碟三視幾何衝突（俯視近方、正/側扁長）",
+      "pr": "P4",
+      "status": "projected",
+      "impact": 0,
+      "kind": "ledger",
+      "needs_external": false
+    }
+  ],
+  "ledger_status": {
+    "closed": 14,
+    "projected": 6,
+    "waived": 63,
+    "open": 0,
+    "unknown": 1
+  }
+}
