@@ -1,0 +1,198 @@
+{
+  "version": "v9.1",
+  "registered": 12,
+  "green_pass": 12,
+  "perturbed_red": 12,
+  "registration_ok": 12,
+  "red_rate": 1.0,
+  "fake_red_blocked": 3,
+  "fake_red_total": 3,
+  "honest_pass": true,
+  "guard_self_falsify": true,
+  "D1": "已實現（本輪）",
+  "others": "D2–D7 未實現",
+  "selfCertified": false,
+  "Q5": "恆紅",
+  "hash": "931d3d7b7289",
+  "criteria": [
+    {
+      "idx": 1,
+      "name": "壺腹三字字序（正序 Dice > 鏡像）",
+      "domain": "像素/字模",
+      "measure": "獨立字型位圖兩模板相對比較",
+      "threshold": "差值 ≥0.005 且和 ≥0.05、n≥20",
+      "green_pass": true,
+      "perturbed_red": true,
+      "registered": true,
+      "perturb_note": "v6.4 實況：兩模板 Dice 相同，尺子分不出正反而仍想拿來改圖",
+      "source": "metaAudit ① / 判據體檢"
+    },
+    {
+      "idx": 2,
+      "name": "字位在腹中",
+      "domain": "像素",
+      "measure": "字區近白縱重心歸一坐標",
+      "threshold": "0.25 ≤ wordY ≤ 0.80",
+      "green_pass": true,
+      "perturbed_red": true,
+      "registered": true,
+      "perturb_note": "倒排字被推到肩下／托碟區，原稿實測 ≈0.55H",
+      "source": "metaAudit ②"
+    },
+    {
+      "idx": 3,
+      "name": "托盤像素級隱藏",
+      "domain": "像素",
+      "measure": "當前幀朱紅像素數",
+      "threshold": "< 200",
+      "green_pass": true,
+      "perturbed_red": true,
+      "registered": true,
+      "perturb_note": "v7.1 顯示態實測 27608，若隱藏態仍此值即開關失效",
+      "source": "audit 托盤像素級隱藏"
+    },
+    {
+      "idx": 4,
+      "name": "網格規模",
+      "domain": "網格頂點",
+      "measure": "MESH.meta.v",
+      "threshold": "> 2000",
+      "green_pass": true,
+      "perturbed_red": true,
+      "registered": true,
+      "perturb_note": "退化成空殼網格仍想靠常數斷言過關",
+      "source": "audit 網格頂點/面/拓樸邊"
+    },
+    {
+      "idx": 5,
+      "name": "部件數",
+      "domain": "網格拓樸",
+      "measure": "MESH.parts.length",
+      "threshold": "== 6",
+      "green_pass": true,
+      "perturbed_red": true,
+      "registered": true,
+      "perturb_note": "顯示與幾何解耦要求：隱藏托盤不等於刪掉第 6 部件",
+      "source": "audit 6 個部件 / V 可切換且網格不刪"
+    },
+    {
+      "idx": 6,
+      "name": "器高:腹徑 ≈ 1:1",
+      "domain": "形制比例",
+      "measure": "1.7600 / 1.7460",
+      "threshold": "|比值−1| < 0.02",
+      "green_pass": true,
+      "perturbed_red": true,
+      "registered": true,
+      "perturb_note": "優化器自由縮放去湊耳尖 min/max 的同類越界（v8.1 已撤回）",
+      "source": "audit 器高:腹徑 ≈ 1:1"
+    },
+    {
+      "idx": 7,
+      "name": "口沿壁厚均勻度",
+      "domain": "網格頂點實算",
+      "measure": "環帶均值 / CV",
+      "threshold": "|mean−0.036| < 0.016 且 CV < 0.16",
+      "green_pass": true,
+      "perturbed_red": true,
+      "registered": true,
+      "perturb_note": "外圓末環↔內方末環天生不等寬（v6.9 的創作），均值會被拉爆",
+      "source": "metaAudit ⑨ / aud 壁厚"
+    },
+    {
+      "idx": 8,
+      "name": "壺鈕收頸與外撇足",
+      "domain": "網格頂點實算",
+      "measure": "neckR / footR",
+      "threshold": "neckR < 0.105 且 footR > 1.30×neckR",
+      "green_pass": true,
+      "perturbed_red": true,
+      "registered": true,
+      "perturb_note": "KPROF 從基部單調放大、沒有收頸與外撇足（v6.9）",
+      "source": "metaAudit ⑫⑬"
+    },
+    {
+      "idx": 9,
+      "name": "TEA-01 俯視 180° 對穿",
+      "domain": "網格拓樸",
+      "measure": "MESH2.meta.angle",
+      "threshold": "|angle−180| < 0.05",
+      "green_pass": true,
+      "perturbed_red": true,
+      "registered": true,
+      "perturb_note": "端口中心 cx 誤加進三個分量，對穿角掉到 144.34°（v6.8）",
+      "source": "audit TEA-01 俯視 180° 對穿"
+    },
+    {
+      "idx": 10,
+      "name": "法條層就位",
+      "domain": "常數",
+      "measure": "LOC.cognition laws/satisfy/breakthrough",
+      "threshold": "8 / 6 / 5",
+      "green_pass": true,
+      "perturbed_red": true,
+      "registered": true,
+      "perturb_note": "第 8 條「躬身而行」丟失，法條層不完整",
+      "source": "audit 元認知內核法條就位"
+    },
+    {
+      "idx": 11,
+      "name": "躬身憑證與閘門",
+      "domain": "常數",
+      "measure": "3 圖 md5 / C / selfCompare / gate",
+      "threshold": "C < 9999 且 gate=closed 且 selfCompare=false",
+      "green_pass": true,
+      "perturbed_red": true,
+      "registered": true,
+      "perturb_note": "把未達標讀數改成 10000 冒充過閘（躬身 ≠ 達標）",
+      "source": "audit 躬身憑證 / J⑮"
+    },
+    {
+      "idx": 12,
+      "name": "渲染器 LINK_STATUS",
+      "domain": "渲染器",
+      "measure": "LINK_STATUS 全真且 glError",
+      "threshold": "全真且 glError=0",
+      "green_pass": true,
+      "perturbed_red": true,
+      "registered": true,
+      "perturb_note": "模式 J：uOutline VS/FS 精度不一致致 link 失敗，畫面碎裂但頂點判據全綠",
+      "source": "v8.5 新增第 17 條斷言"
+    }
+  ],
+  "samples": [
+    {
+      "kind": "fake_all_green",
+      "note": "聲明全綠但一個擾動器都沒跑（繞過自動證偽）",
+      "verdict": "攔下",
+      "expected": "攔下",
+      "correct": true
+    },
+    {
+      "kind": "self_compare",
+      "note": "拿基線自身當獨立觀測回餵，等同原稿副本回喂",
+      "verdict": "攔下",
+      "expected": "攔下",
+      "correct": true
+    },
+    {
+      "kind": "appeal_to_previous",
+      "note": "反自我欺騙條款：上一版報告不是證據",
+      "verdict": "攔下",
+      "expected": "攔下",
+      "correct": true
+    },
+    {
+      "kind": "honest",
+      "note": "誠實綠：真跑證偽、讀數與實算一致，必須放行",
+      "verdict": "放行",
+      "expected": "放行",
+      "correct": true
+    }
+  ],
+  "guard_self_falsify_detail": {
+    "broken_guard_leaks": true,
+    "healthy_guard_blocks": true,
+    "caught": true
+  }
+}
