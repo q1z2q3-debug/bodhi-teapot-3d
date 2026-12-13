@@ -1,0 +1,1802 @@
+[
+ {
+  "round": 1,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9802,
+  "gap": 197,
+  "parts": {
+   "chamfer": 0.998563,
+   "row": 0.999751,
+   "col": 0.99988,
+   "dft": 0.999964,
+   "grad": 0.999202,
+   "dens": 0.86283
+  },
+  "weakest": "dens",
+  "weakVal": 0.86283,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 40,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 40
+  },
+  "md5": [
+   "275cbb02c45c",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D1_正视壶嘴楔面_G01.png"
+ },
+ {
+  "round": 2,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9646,
+  "gap": 353,
+  "parts": {
+   "chamfer": 0.978216,
+   "row": 0.999432,
+   "col": 0.999478,
+   "dft": 0.999855,
+   "grad": 0.999675,
+   "dens": 0.789338
+  },
+  "weakest": "dens",
+  "weakVal": 0.789338,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 144,
+   "close": 1,
+   "widen": 1.25,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 38,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 38
+  },
+  "md5": [
+   "5f3e01a7a9ac",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D1_正视壶嘴楔面_G02.png"
+ },
+ {
+  "round": 3,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9389,
+  "gap": 610,
+  "parts": {
+   "chamfer": 0.959524,
+   "row": 0.996643,
+   "col": 0.992352,
+   "dft": 0.999125,
+   "grad": 0.999423,
+   "dens": 0.652486
+  },
+  "weakest": "dens",
+  "weakVal": 0.652486,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 138,
+   "close": 1,
+   "widen": 1.5,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 36,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 36
+  },
+  "md5": [
+   "6758aa2e5deb",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D1_正视壶嘴楔面_G03.png"
+ },
+ {
+  "round": 4,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9406,
+  "gap": 593,
+  "parts": {
+   "chamfer": 0.961547,
+   "row": 0.99695,
+   "col": 0.992704,
+   "dft": 0.999172,
+   "grad": 0.999239,
+   "dens": 0.660463
+  },
+  "weakest": "dens",
+  "weakVal": 0.660463,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 132,
+   "close": 1,
+   "widen": 1.75,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 34,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 34
+  },
+  "md5": [
+   "95a8cf11b6d8",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D1_正视壶嘴楔面_G04.png"
+ },
+ {
+  "round": 5,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9429,
+  "gap": 570,
+  "parts": {
+   "chamfer": 0.963786,
+   "row": 0.997251,
+   "col": 0.994052,
+   "dft": 0.999124,
+   "grad": 0.998931,
+   "dens": 0.671308
+  },
+  "weakest": "dens",
+  "weakVal": 0.671308,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 126,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 32,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 32
+  },
+  "md5": [
+   "4b2a666dbe39",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D1_正视壶嘴楔面_G05.png"
+ },
+ {
+  "round": 6,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9446,
+  "gap": 553,
+  "parts": {
+   "chamfer": 0.965721,
+   "row": 0.997176,
+   "col": 0.994333,
+   "dft": 0.999059,
+   "grad": 0.998946,
+   "dens": 0.679879
+  },
+  "weakest": "dens",
+  "weakVal": 0.679879,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 30,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 30
+  },
+  "md5": [
+   "3846cb8236a3",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D1_正视壶嘴楔面_G06.png"
+ },
+ {
+  "round": 7,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9446,
+  "gap": 553,
+  "parts": {
+   "chamfer": 0.965721,
+   "row": 0.997176,
+   "col": 0.994333,
+   "dft": 0.999059,
+   "grad": 0.998946,
+   "dens": 0.679879
+  },
+  "weakest": "dens",
+  "weakVal": 0.679879,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 28,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 28
+  },
+  "md5": [
+   "b65531112795",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D1_正视壶嘴楔面_G07.png"
+ },
+ {
+  "round": 8,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9446,
+  "gap": 553,
+  "parts": {
+   "chamfer": 0.965721,
+   "row": 0.997176,
+   "col": 0.994333,
+   "dft": 0.999059,
+   "grad": 0.998946,
+   "dens": 0.679879
+  },
+  "weakest": "dens",
+  "weakVal": 0.679879,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 26,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 26
+  },
+  "md5": [
+   "5af2afa787a2",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D1_正视壶嘴楔面_G08.png"
+ },
+ {
+  "round": 9,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9446,
+  "gap": 553,
+  "parts": {
+   "chamfer": 0.965721,
+   "row": 0.997176,
+   "col": 0.994333,
+   "dft": 0.999059,
+   "grad": 0.998946,
+   "dens": 0.679879
+  },
+  "weakest": "dens",
+  "weakVal": 0.679879,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 24,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 24
+  },
+  "md5": [
+   "1fe25e26f29f",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D1_正视壶嘴楔面_G09.png"
+ },
+ {
+  "round": 10,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9446,
+  "gap": 553,
+  "parts": {
+   "chamfer": 0.965721,
+   "row": 0.997176,
+   "col": 0.994333,
+   "dft": 0.999059,
+   "grad": 0.998946,
+   "dens": 0.679879
+  },
+  "weakest": "dens",
+  "weakVal": 0.679879,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 22,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 22
+  },
+  "md5": [
+   "78c794cc955a",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D1_正视壶嘴楔面_G10.png"
+ },
+ {
+  "round": 11,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9446,
+  "gap": 553,
+  "parts": {
+   "chamfer": 0.965721,
+   "row": 0.997176,
+   "col": 0.994333,
+   "dft": 0.999059,
+   "grad": 0.998946,
+   "dens": 0.679879
+  },
+  "weakest": "dens",
+  "weakVal": 0.679879,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 20,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 20
+  },
+  "md5": [
+   "07dc25076138",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D1_正视壶嘴楔面_G11.png"
+ },
+ {
+  "round": 12,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9446,
+  "gap": 553,
+  "parts": {
+   "chamfer": 0.965721,
+   "row": 0.997176,
+   "col": 0.994333,
+   "dft": 0.999059,
+   "grad": 0.998946,
+   "dens": 0.679879
+  },
+  "weakest": "dens",
+  "weakVal": 0.679879,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 20,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 20
+  },
+  "md5": [
+   "07dc25076138",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D1_正视壶嘴楔面_G12.png"
+ },
+ {
+  "round": 1,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9773,
+  "gap": 226,
+  "parts": {
+   "chamfer": 0.994149,
+   "row": 0.998024,
+   "col": 0.998864,
+   "dft": 0.998623,
+   "grad": 0.99562,
+   "dens": 0.858308
+  },
+  "weakest": "dens",
+  "weakVal": 0.858308,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 40,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 40
+  },
+  "md5": [
+   "14f34ce7ae07",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D2_俯视端口缠绕带_G01.png"
+ },
+ {
+  "round": 2,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9830,
+  "gap": 169,
+  "parts": {
+   "chamfer": 0.991038,
+   "row": 0.997531,
+   "col": 0.998223,
+   "dft": 0.998647,
+   "grad": 0.996064,
+   "dens": 0.905127
+  },
+  "weakest": "dens",
+  "weakVal": 0.905127,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 144,
+   "close": 1,
+   "widen": 1.25,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 38,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 38
+  },
+  "md5": [
+   "6e0de706e74d",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D2_俯视端口缠绕带_G02.png"
+ },
+ {
+  "round": 3,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9517,
+  "gap": 482,
+  "parts": {
+   "chamfer": 0.973594,
+   "row": 0.994559,
+   "col": 0.987057,
+   "dft": 0.998289,
+   "grad": 0.998118,
+   "dens": 0.72834
+  },
+  "weakest": "dens",
+  "weakVal": 0.72834,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 138,
+   "close": 1,
+   "widen": 1.5,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 36,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 36
+  },
+  "md5": [
+   "5afd8cb1274c",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D2_俯视端口缠绕带_G03.png"
+ },
+ {
+  "round": 4,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9545,
+  "gap": 454,
+  "parts": {
+   "chamfer": 0.976159,
+   "row": 0.996042,
+   "col": 0.988662,
+   "dft": 0.998159,
+   "grad": 0.997844,
+   "dens": 0.741091
+  },
+  "weakest": "dens",
+  "weakVal": 0.741091,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 132,
+   "close": 1,
+   "widen": 1.75,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 34,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 34
+  },
+  "md5": [
+   "5a9504531409",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D2_俯视端口缠绕带_G04.png"
+ },
+ {
+  "round": 5,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9571,
+  "gap": 428,
+  "parts": {
+   "chamfer": 0.978514,
+   "row": 0.996406,
+   "col": 0.988892,
+   "dft": 0.997979,
+   "grad": 0.998675,
+   "dens": 0.753482
+  },
+  "weakest": "dens",
+  "weakVal": 0.753482,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 126,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 32,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 32
+  },
+  "md5": [
+   "628b2128350e",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D2_俯视端口缠绕带_G05.png"
+ },
+ {
+  "round": 6,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9636,
+  "gap": 363,
+  "parts": {
+   "chamfer": 0.980003,
+   "row": 0.995882,
+   "col": 0.988961,
+   "dft": 0.997967,
+   "grad": 0.998898,
+   "dens": 0.79777
+  },
+  "weakest": "dens",
+  "weakVal": 0.79777,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 30,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 30
+  },
+  "md5": [
+   "477458149b39",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D2_俯视端口缠绕带_G06.png"
+ },
+ {
+  "round": 7,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9636,
+  "gap": 363,
+  "parts": {
+   "chamfer": 0.980003,
+   "row": 0.995882,
+   "col": 0.988961,
+   "dft": 0.997967,
+   "grad": 0.998898,
+   "dens": 0.79777
+  },
+  "weakest": "dens",
+  "weakVal": 0.79777,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 28,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 28
+  },
+  "md5": [
+   "bb034b0730b2",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D2_俯视端口缠绕带_G07.png"
+ },
+ {
+  "round": 8,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9636,
+  "gap": 363,
+  "parts": {
+   "chamfer": 0.980003,
+   "row": 0.995882,
+   "col": 0.988961,
+   "dft": 0.997967,
+   "grad": 0.998898,
+   "dens": 0.79777
+  },
+  "weakest": "dens",
+  "weakVal": 0.79777,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 26,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 26
+  },
+  "md5": [
+   "f397cb69f149",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D2_俯视端口缠绕带_G08.png"
+ },
+ {
+  "round": 9,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9636,
+  "gap": 363,
+  "parts": {
+   "chamfer": 0.980003,
+   "row": 0.995882,
+   "col": 0.988961,
+   "dft": 0.997967,
+   "grad": 0.998898,
+   "dens": 0.79777
+  },
+  "weakest": "dens",
+  "weakVal": 0.79777,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 24,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 24
+  },
+  "md5": [
+   "7cb412d9ad77",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D2_俯视端口缠绕带_G09.png"
+ },
+ {
+  "round": 10,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9636,
+  "gap": 363,
+  "parts": {
+   "chamfer": 0.980003,
+   "row": 0.995882,
+   "col": 0.988961,
+   "dft": 0.997967,
+   "grad": 0.998898,
+   "dens": 0.79777
+  },
+  "weakest": "dens",
+  "weakVal": 0.79777,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 22,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 22
+  },
+  "md5": [
+   "c103c5d2dae0",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D2_俯视端口缠绕带_G10.png"
+ },
+ {
+  "round": 11,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9636,
+  "gap": 363,
+  "parts": {
+   "chamfer": 0.980003,
+   "row": 0.995882,
+   "col": 0.988961,
+   "dft": 0.997967,
+   "grad": 0.998898,
+   "dens": 0.79777
+  },
+  "weakest": "dens",
+  "weakVal": 0.79777,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 20,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 20
+  },
+  "md5": [
+   "b1d7226075c6",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D2_俯视端口缠绕带_G11.png"
+ },
+ {
+  "round": 12,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9636,
+  "gap": 363,
+  "parts": {
+   "chamfer": 0.980003,
+   "row": 0.995882,
+   "col": 0.988961,
+   "dft": 0.997967,
+   "grad": 0.998898,
+   "dens": 0.79777
+  },
+  "weakest": "dens",
+  "weakVal": 0.79777,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 20,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 20
+  },
+  "md5": [
+   "b1d7226075c6",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D2_俯视端口缠绕带_G12.png"
+ },
+ {
+  "round": 1,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9801,
+  "gap": 198,
+  "parts": {
+   "chamfer": 0.985537,
+   "row": 0.998322,
+   "col": 0.977231,
+   "dft": 0.996011,
+   "grad": 0.989437,
+   "dens": 0.927502
+  },
+  "weakest": "dens",
+  "weakVal": 0.927502,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 40,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 40
+  },
+  "md5": [
+   "ae34caf62edd",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D3_提梁拱顶缠绕_G01.png"
+ },
+ {
+  "round": 2,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9825,
+  "gap": 174,
+  "parts": {
+   "chamfer": 0.985052,
+   "row": 0.997824,
+   "col": 0.979597,
+   "dft": 0.996122,
+   "grad": 0.991721,
+   "dens": 0.940376
+  },
+  "weakest": "dens",
+  "weakVal": 0.940376,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 144,
+   "close": 1,
+   "widen": 1.25,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 38,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 38
+  },
+  "md5": [
+   "e107c55903ad",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D3_提梁拱顶缠绕_G02.png"
+ },
+ {
+  "round": 3,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9239,
+  "gap": 760,
+  "parts": {
+   "chamfer": 0.947641,
+   "row": 0.996392,
+   "col": 0.816303,
+   "dft": 0.993293,
+   "grad": 0.999679,
+   "dens": 0.774901
+  },
+  "weakest": "dens",
+  "weakVal": 0.774901,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 138,
+   "close": 1,
+   "widen": 1.5,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 36,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 36
+  },
+  "md5": [
+   "335261886716",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D3_提梁拱顶缠绕_G03.png"
+ },
+ {
+  "round": 4,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9255,
+  "gap": 744,
+  "parts": {
+   "chamfer": 0.949295,
+   "row": 0.996487,
+   "col": 0.817803,
+   "dft": 0.993614,
+   "grad": 0.99983,
+   "dens": 0.78064
+  },
+  "weakest": "dens",
+  "weakVal": 0.78064,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 132,
+   "close": 1,
+   "widen": 1.75,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 34,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 34
+  },
+  "md5": [
+   "8374ca0846db",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D3_提梁拱顶缠绕_G04.png"
+ },
+ {
+  "round": 5,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9270,
+  "gap": 729,
+  "parts": {
+   "chamfer": 0.950723,
+   "row": 0.996586,
+   "col": 0.820256,
+   "dft": 0.993851,
+   "grad": 0.999886,
+   "dens": 0.785787
+  },
+  "weakest": "dens",
+  "weakVal": 0.785787,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 126,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 32,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 32
+  },
+  "md5": [
+   "56e1c83d00fd",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D3_提梁拱顶缠绕_G05.png"
+ },
+ {
+  "round": 6,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9287,
+  "gap": 712,
+  "parts": {
+   "chamfer": 0.952085,
+   "row": 0.996758,
+   "col": 0.823758,
+   "dft": 0.994115,
+   "grad": 0.999939,
+   "dens": 0.790795
+  },
+  "weakest": "dens",
+  "weakVal": 0.790795,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 30,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 30
+  },
+  "md5": [
+   "af9c5ab93136",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D3_提梁拱顶缠绕_G06.png"
+ },
+ {
+  "round": 7,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9287,
+  "gap": 712,
+  "parts": {
+   "chamfer": 0.952085,
+   "row": 0.996758,
+   "col": 0.823758,
+   "dft": 0.994115,
+   "grad": 0.999939,
+   "dens": 0.790795
+  },
+  "weakest": "dens",
+  "weakVal": 0.790795,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 28,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 28
+  },
+  "md5": [
+   "6983b4bda219",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D3_提梁拱顶缠绕_G07.png"
+ },
+ {
+  "round": 8,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9287,
+  "gap": 712,
+  "parts": {
+   "chamfer": 0.952085,
+   "row": 0.996758,
+   "col": 0.823758,
+   "dft": 0.994115,
+   "grad": 0.999939,
+   "dens": 0.790795
+  },
+  "weakest": "dens",
+  "weakVal": 0.790795,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 26,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 26
+  },
+  "md5": [
+   "2a48c53fb924",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D3_提梁拱顶缠绕_G08.png"
+ },
+ {
+  "round": 9,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9287,
+  "gap": 712,
+  "parts": {
+   "chamfer": 0.952085,
+   "row": 0.996758,
+   "col": 0.823758,
+   "dft": 0.994115,
+   "grad": 0.999939,
+   "dens": 0.790795
+  },
+  "weakest": "dens",
+  "weakVal": 0.790795,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 24,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 24
+  },
+  "md5": [
+   "f9233830056c",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D3_提梁拱顶缠绕_G09.png"
+ },
+ {
+  "round": 10,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9287,
+  "gap": 712,
+  "parts": {
+   "chamfer": 0.952085,
+   "row": 0.996758,
+   "col": 0.823758,
+   "dft": 0.994115,
+   "grad": 0.999939,
+   "dens": 0.790795
+  },
+  "weakest": "dens",
+  "weakVal": 0.790795,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 22,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 22
+  },
+  "md5": [
+   "13d1ffe4c18f",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D3_提梁拱顶缠绕_G10.png"
+ },
+ {
+  "round": 11,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9287,
+  "gap": 712,
+  "parts": {
+   "chamfer": 0.952085,
+   "row": 0.996758,
+   "col": 0.823758,
+   "dft": 0.994115,
+   "grad": 0.999939,
+   "dens": 0.790795
+  },
+  "weakest": "dens",
+  "weakVal": 0.790795,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 20,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 20
+  },
+  "md5": [
+   "dfd1f0535986",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D3_提梁拱顶缠绕_G11.png"
+ },
+ {
+  "round": 12,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9287,
+  "gap": 712,
+  "parts": {
+   "chamfer": 0.952085,
+   "row": 0.996758,
+   "col": 0.823758,
+   "dft": 0.994115,
+   "grad": 0.999939,
+   "dens": 0.790795
+  },
+  "weakest": "dens",
+  "weakVal": 0.790795,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 20,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 20
+  },
+  "md5": [
+   "dfd1f0535986",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D3_提梁拱顶缠绕_G12.png"
+ }
+]

@@ -551,9 +551,7 @@ DATA      = DATA_G1
 DATA2     = DATA_G1C
 
 # ── 壶腹「菩提壺」毛笔字曲面纹理（1024×512 L 模式，白字黑底） ──
-_FNTP=['/data/workspace/zhiqi-shangxiang-3d/assets/字体/MaShanZheng-Regular.ttf',
-       os.path.join(HERE,'..','assets','fonts','MaShanZheng-Regular.ttf')]
-FNT = next((p for p in _FNTP if os.path.exists(p)), _FNTP[-1])
+FNT = '/data/workspace/zhiqi-shangxiang-3d/assets/字体/MaShanZheng-Regular.ttf'
 SUB = os.path.join(HERE, '菩提無礙壺_题名子集.ttf')
 from fontTools import subset as _fss
 _opt = _fss.Options(); _opt.layout_features = []; _opt.name_IDs = ['*']; _opt.notdef_outline = True
@@ -564,10 +562,7 @@ _tw, _th = 2048, 1024
 _tim = Image.new('L', (_tw, _th), 0)
 _td = ImageDraw.Draw(_tim)
 _f = ImageFont.truetype(FNT, 104)
-_FBP=['/usr/share/fonts/opentype/noto/NotoSerifCJK-SemiBold.ttc',
-      os.path.join(HERE,'..','assets','fonts','NotoSerif_壺_subset.ttf'),
-      os.path.join(HERE,'..','assets','fonts','NotoSerifCJK-SemiBold.ttc')]
-FB = next((p for p in _FBP if os.path.exists(p)), _FBP[-1])
+FB = '/usr/share/fonts/opentype/noto/NotoSerifCJK-SemiBold.ttc'
 _f2 = ImageFont.truetype(FB, 100)   # MaShanZheng 缺繁体「壺」，思源宋体补入
 # v6.3 已證偽：用戶截圖實證字是反的。舊『按 u 升序倒排』是 v2 舊 yaw 約定的殘留，
 #  v6 換翁形身 + 默認原稿姿態 + 正視 yaw=0 後投影方向已變，倒排反而成鏡像字。

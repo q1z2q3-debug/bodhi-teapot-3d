@@ -1,0 +1,8984 @@
+[
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "round": 1,
+  "params": {
+   "th": 118,
+   "close": 0,
+   "widen": 1,
+   "angle": 0.0,
+   "jitter": 1.2,
+   "smooth": 0.0
+  },
+  "C": 9354,
+  "pass": false,
+  "gap": 645,
+  "parts": {
+   "chamfer": 0.952023,
+   "row": 0.993621,
+   "col": 0.987575,
+   "dft": 0.996551,
+   "grad": 0.998509,
+   "dens": 0.654188
+  },
+  "chamferPx": 13.0421,
+  "dark": [
+   0.93092,
+   0.10905
+  ],
+  "cc": [
+   6,
+   6
+  ],
+  "md5": [
+   "39a03291bdf8",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图/D1_正视壶嘴楔面_R1.png",
+  "ref": "基准_D1_正视壶嘴楔面.png",
+  "group": "A 双层前"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "round": 2,
+  "params": {
+   "th": 135,
+   "close": 1,
+   "widen": 1,
+   "angle": 0.15,
+   "jitter": 0.7,
+   "smooth": 0.2
+  },
+  "C": 9322,
+  "pass": false,
+  "gap": 677,
+  "parts": {
+   "chamfer": 0.94984,
+   "row": 0.993227,
+   "col": 0.992037,
+   "dft": 0.997718,
+   "grad": 0.999311,
+   "dens": 0.62885
+  },
+  "chamferPx": 13.2366,
+  "dark": [
+   0.92439,
+   0.10905
+  ],
+  "cc": [
+   6,
+   6
+  ],
+  "md5": [
+   "70f7cdbc69ee",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图/D1_正视壶嘴楔面_R2.png",
+  "ref": "基准_D1_正视壶嘴楔面.png",
+  "group": "A 双层前"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "round": 3,
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1,
+   "angle": 0.3,
+   "jitter": 0.3,
+   "smooth": 0.3
+  },
+  "C": 9383,
+  "pass": false,
+  "gap": 616,
+  "parts": {
+   "chamfer": 0.957312,
+   "row": 0.994865,
+   "col": 0.982179,
+   "dft": 0.996637,
+   "grad": 0.999596,
+   "dens": 0.668809
+  },
+  "chamferPx": 13.3638,
+  "dark": [
+   0.91995,
+   0.10905
+  ],
+  "cc": [
+   6,
+   6
+  ],
+  "md5": [
+   "97734454a59e",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图/D1_正视壶嘴楔面_R3.png",
+  "ref": "基准_D1_正视壶嘴楔面.png",
+  "group": "A 双层前"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "round": 4,
+  "params": {
+   "th": 150,
+   "close": 2,
+   "widen": 1,
+   "angle": 0.45,
+   "jitter": 0.1,
+   "smooth": 0.4
+  },
+  "C": 9465,
+  "pass": false,
+  "gap": 534,
+  "parts": {
+   "chamfer": 0.96957,
+   "row": 0.99512,
+   "col": 0.99019,
+   "dft": 0.998412,
+   "grad": 0.998873,
+   "dens": 0.693521
+  },
+  "chamferPx": 13.6647,
+  "dark": [
+   0.91061,
+   0.10905
+  ],
+  "cc": [
+   6,
+   6
+  ],
+  "md5": [
+   "2883b1e1e0c0",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图/D1_正视壶嘴楔面_R4.png",
+  "ref": "基准_D1_正视壶嘴楔面.png",
+  "group": "A 双层前"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "round": 5,
+  "params": {
+   "th": 158,
+   "close": 2,
+   "widen": 2,
+   "angle": 0.6,
+   "jitter": 0.0,
+   "smooth": 0.5
+  },
+  "C": 8576,
+  "pass": false,
+  "gap": 1423,
+  "parts": {
+   "chamfer": 0.673309,
+   "row": 0.986311,
+   "col": 0.916112,
+   "dft": 0.987484,
+   "grad": 0.974302,
+   "dens": 0.739413
+  },
+  "chamferPx": 13.3306,
+  "dark": [
+   0.92114,
+   0.10905
+  ],
+  "cc": [
+   6,
+   6
+  ],
+  "md5": [
+   "7c7a0d6aad17",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图/D1_正视壶嘴楔面_R5.png",
+  "ref": "基准_D1_正视壶嘴楔面.png",
+  "group": "A 双层前"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "round": 1,
+  "params": {
+   "th": 118,
+   "close": 0,
+   "widen": 1,
+   "angle": 0.0,
+   "jitter": 1.2,
+   "smooth": 0.0
+  },
+  "C": 9492,
+  "pass": false,
+  "gap": 507,
+  "parts": {
+   "chamfer": 0.962644,
+   "row": 0.990842,
+   "col": 0.981482,
+   "dft": 0.994351,
+   "grad": 0.999709,
+   "dens": 0.744232
+  },
+  "chamferPx": 12.9483,
+  "dark": [
+   0.91545,
+   0.1463
+  ],
+  "cc": [
+   7,
+   13
+  ],
+  "md5": [
+   "04215447389f",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图/D2_俯视端口缠绕带_R1.png",
+  "ref": "基准_D2_俯视端口缠绕带.png",
+  "group": "A 双层前"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "round": 2,
+  "params": {
+   "th": 135,
+   "close": 1,
+   "widen": 1,
+   "angle": 0.15,
+   "jitter": 0.7,
+   "smooth": 0.2
+  },
+  "C": 9459,
+  "pass": false,
+  "gap": 540,
+  "parts": {
+   "chamfer": 0.964838,
+   "row": 0.990441,
+   "col": 0.987608,
+   "dft": 0.997039,
+   "grad": 0.998995,
+   "dens": 0.70775
+  },
+  "chamferPx": 13.3504,
+  "dark": [
+   0.89995,
+   0.1463
+  ],
+  "cc": [
+   9,
+   13
+  ],
+  "md5": [
+   "77544e71d8c7",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图/D2_俯视端口缠绕带_R2.png",
+  "ref": "基准_D2_俯视端口缠绕带.png",
+  "group": "A 双层前"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "round": 3,
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1,
+   "angle": 0.3,
+   "jitter": 0.3,
+   "smooth": 0.3
+  },
+  "C": 9409,
+  "pass": false,
+  "gap": 590,
+  "parts": {
+   "chamfer": 0.956112,
+   "row": 0.98959,
+   "col": 0.971584,
+   "dft": 0.995667,
+   "grad": 0.999264,
+   "dens": 0.708895
+  },
+  "chamferPx": 13.6648,
+  "dark": [
+   0.88831,
+   0.1463
+  ],
+  "cc": [
+   10,
+   13
+  ],
+  "md5": [
+   "97898ec7c18c",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图/D2_俯视端口缠绕带_R3.png",
+  "ref": "基准_D2_俯视端口缠绕带.png",
+  "group": "A 双层前"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "round": 4,
+  "params": {
+   "th": 150,
+   "close": 2,
+   "widen": 1,
+   "angle": 0.45,
+   "jitter": 0.1,
+   "smooth": 0.4
+  },
+  "C": 9430,
+  "pass": false,
+  "gap": 569,
+  "parts": {
+   "chamfer": 0.96529,
+   "row": 0.989551,
+   "col": 0.981403,
+   "dft": 0.997218,
+   "grad": 0.99691,
+   "dens": 0.69667
+  },
+  "chamferPx": 14.1959,
+  "dark": [
+   0.87195,
+   0.1463
+  ],
+  "cc": [
+   7,
+   13
+  ],
+  "md5": [
+   "78c94ce30040",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图/D2_俯视端口缠绕带_R4.png",
+  "ref": "基准_D2_俯视端口缠绕带.png",
+  "group": "A 双层前"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "round": 5,
+  "params": {
+   "th": 158,
+   "close": 2,
+   "widen": 2,
+   "angle": 0.6,
+   "jitter": 0.0,
+   "smooth": 0.5
+  },
+  "C": 9156,
+  "pass": false,
+  "gap": 843,
+  "parts": {
+   "chamfer": 0.928732,
+   "row": 0.977315,
+   "col": 0.967196,
+   "dft": 0.992789,
+   "grad": 0.995434,
+   "dens": 0.604804
+  },
+  "chamferPx": 13.8592,
+  "dark": [
+   0.88341,
+   0.1463
+  ],
+  "cc": [
+   6,
+   13
+  ],
+  "md5": [
+   "7cbd321e8c19",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图/D2_俯视端口缠绕带_R5.png",
+  "ref": "基准_D2_俯视端口缠绕带.png",
+  "group": "A 双层前"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "round": 1,
+  "params": {
+   "th": 118,
+   "close": 0,
+   "widen": 1,
+   "angle": 0.0,
+   "jitter": 1.2,
+   "smooth": 0.0
+  },
+  "C": 9158,
+  "pass": false,
+  "gap": 841,
+  "parts": {
+   "chamfer": 0.924495,
+   "row": 0.996932,
+   "col": 0.800463,
+   "dft": 0.99274,
+   "grad": 0.999936,
+   "dens": 0.777838
+  },
+  "chamferPx": 9.0186,
+  "dark": [
+   0.9473,
+   0.17148
+  ],
+  "cc": [
+   5,
+   12
+  ],
+  "md5": [
+   "223a3f1b9e39",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图/D3_提梁拱顶缠绕_R1.png",
+  "ref": "基准_D3_提梁拱顶缠绕.png",
+  "group": "A 双层前"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "round": 2,
+  "params": {
+   "th": 135,
+   "close": 1,
+   "widen": 1,
+   "angle": 0.15,
+   "jitter": 0.7,
+   "smooth": 0.2
+  },
+  "C": 9194,
+  "pass": false,
+  "gap": 805,
+  "parts": {
+   "chamfer": 0.941193,
+   "row": 0.996505,
+   "col": 0.811743,
+   "dft": 0.993711,
+   "grad": 0.999055,
+   "dens": 0.760154
+  },
+  "chamferPx": 9.4507,
+  "dark": [
+   0.92004,
+   0.17148
+  ],
+  "cc": [
+   6,
+   12
+  ],
+  "md5": [
+   "ee94e85e4b7b",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图/D3_提梁拱顶缠绕_R2.png",
+  "ref": "基准_D3_提梁拱顶缠绕.png",
+  "group": "A 双层前"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "round": 3,
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1,
+   "angle": 0.3,
+   "jitter": 0.3,
+   "smooth": 0.3
+  },
+  "C": 8893,
+  "pass": false,
+  "gap": 1106,
+  "parts": {
+   "chamfer": 0.919253,
+   "row": 0.993415,
+   "col": 0.73755,
+   "dft": 0.985497,
+   "grad": 0.960168,
+   "dens": 0.72101
+  },
+  "chamferPx": 9.464,
+  "dark": [
+   0.92264,
+   0.17148
+  ],
+  "cc": [
+   4,
+   12
+  ],
+  "md5": [
+   "36a8bfa14e08",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图/D3_提梁拱顶缠绕_R3.png",
+  "ref": "基准_D3_提梁拱顶缠绕.png",
+  "group": "A 双层前"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "round": 4,
+  "params": {
+   "th": 150,
+   "close": 2,
+   "widen": 1,
+   "angle": 0.45,
+   "jitter": 0.1,
+   "smooth": 0.4
+  },
+  "C": 8884,
+  "pass": false,
+  "gap": 1115,
+  "parts": {
+   "chamfer": 0.918416,
+   "row": 0.993056,
+   "col": 0.757021,
+   "dft": 0.9811,
+   "grad": 0.939682,
+   "dens": 0.719324
+  },
+  "chamferPx": 15.6184,
+  "dark": [
+   0.74875,
+   0.17148
+  ],
+  "cc": [
+   4,
+   12
+  ],
+  "md5": [
+   "24dcbd9f6932",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图/D3_提梁拱顶缠绕_R4.png",
+  "ref": "基准_D3_提梁拱顶缠绕.png",
+  "group": "A 双层前"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "round": 5,
+  "params": {
+   "th": 158,
+   "close": 2,
+   "widen": 2,
+   "angle": 0.6,
+   "jitter": 0.0,
+   "smooth": 0.5
+  },
+  "C": 8731,
+  "pass": false,
+  "gap": 1268,
+  "parts": {
+   "chamfer": 0.908044,
+   "row": 0.993579,
+   "col": 0.689931,
+   "dft": 0.984114,
+   "grad": 0.940674,
+   "dens": 0.701596
+  },
+  "chamferPx": 15.2282,
+  "dark": [
+   0.7587,
+   0.17148
+  ],
+  "cc": [
+   2,
+   12
+  ],
+  "md5": [
+   "865803be5573",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图/D3_提梁拱顶缠绕_R5.png",
+  "ref": "基准_D3_提梁拱顶缠绕.png",
+  "group": "A 双层前"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "round": 1,
+  "params": {
+   "th": 140,
+   "close": 1,
+   "widen": 1,
+   "step": 13,
+   "gw": 1.6,
+   "gAmp": 0.55,
+   "angW": 0.0,
+   "ink": 45,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 13,
+   "theta": 0.0,
+   "gray": 222.0541534423828,
+   "ink": 45
+  },
+  "C": 9534,
+  "pass": false,
+  "gap": 465,
+  "parts": {
+   "chamfer": 0.976199,
+   "row": 0.99916,
+   "col": 0.999122,
+   "dft": 0.999762,
+   "grad": 0.999615,
+   "dens": 0.713857
+  },
+  "md5": [
+   "f013744a6ab0",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D1_正视壶嘴楔面_R1.png",
+  "ref": "基准_D1_正视壶嘴楔面.png",
+  "group": "B 双层＋对齐"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "round": 2,
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 40,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 40
+  },
+  "C": 9802,
+  "pass": false,
+  "gap": 197,
+  "parts": {
+   "chamfer": 0.998563,
+   "row": 0.999751,
+   "col": 0.99988,
+   "dft": 0.999964,
+   "grad": 0.999202,
+   "dens": 0.86283
+  },
+  "md5": [
+   "275cbb02c45c",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D1_正视壶嘴楔面_R2.png",
+  "ref": "基准_D1_正视壶嘴楔面.png",
+  "group": "B 双层＋对齐"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "round": 3,
+  "params": {
+   "th": 155,
+   "close": 2,
+   "widen": 1,
+   "step": 9,
+   "gw": 2.0,
+   "gAmp": 0.85,
+   "angW": 0.6,
+   "ink": 35,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 9,
+   "theta": 0.23561944901923448,
+   "gray": 222.0541534423828,
+   "ink": 35
+  },
+  "C": 9534,
+  "pass": false,
+  "gap": 465,
+  "parts": {
+   "chamfer": 0.919255,
+   "row": 0.997952,
+   "col": 0.988841,
+   "dft": 0.999013,
+   "grad": 0.996888,
+   "dens": 0.836451
+  },
+  "md5": [
+   "bcc75c3acb20",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D1_正视壶嘴楔面_R3.png",
+  "ref": "基准_D1_正视壶嘴楔面.png",
+  "group": "B 双层＋对齐"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "round": 4,
+  "params": {
+   "th": 158,
+   "close": 2,
+   "widen": 2,
+   "step": 8,
+   "gw": 2.2,
+   "gAmp": 0.95,
+   "angW": 0.8,
+   "ink": 32,
+   "doAlign": true
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1,
+   "gridStep": 8,
+   "theta": 0.3141592653589793,
+   "gray": 222.0541534423828,
+   "ink": 32
+  },
+  "C": 8822,
+  "pass": false,
+  "gap": 1177,
+  "parts": {
+   "chamfer": 0.730585,
+   "row": 0.992063,
+   "col": 0.928356,
+   "dft": 0.992748,
+   "grad": 0.967832,
+   "dens": 0.788992
+  },
+  "md5": [
+   "8e965102d342",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D1_正视壶嘴楔面_R4.png",
+  "ref": "基准_D1_正视壶嘴楔面.png",
+  "group": "B 双层＋对齐"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "round": 5,
+  "params": {
+   "th": 160,
+   "close": 2,
+   "widen": 2,
+   "step": 7.5,
+   "gw": 2.4,
+   "gAmp": 1.0,
+   "angW": 1.0,
+   "ink": 30,
+   "doAlign": true
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1,
+   "gridStep": 7.5,
+   "theta": 0.39269908169872414,
+   "gray": 222.0541534423828,
+   "ink": 30
+  },
+  "C": 8690,
+  "pass": false,
+  "gap": 1309,
+  "parts": {
+   "chamfer": 0.699313,
+   "row": 0.991686,
+   "col": 0.913714,
+   "dft": 0.991461,
+   "grad": 0.958412,
+   "dens": 0.78114
+  },
+  "md5": [
+   "077283677925",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D1_正视壶嘴楔面_R5.png",
+  "ref": "基准_D1_正视壶嘴楔面.png",
+  "group": "B 双层＋对齐"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "round": 1,
+  "params": {
+   "th": 140,
+   "close": 1,
+   "widen": 1,
+   "step": 13,
+   "gw": 1.6,
+   "gAmp": 0.55,
+   "angW": 0.0,
+   "ink": 45,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 13,
+   "theta": 0.0,
+   "gray": 220.59300231933594,
+   "ink": 45
+  },
+  "C": 9761,
+  "pass": false,
+  "gap": 238,
+  "parts": {
+   "chamfer": 0.988987,
+   "row": 0.997442,
+   "col": 0.997768,
+   "dft": 0.998664,
+   "grad": 0.994325,
+   "dens": 0.862342
+  },
+  "md5": [
+   "8f78ff9220b5",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D2_俯视端口缠绕带_R1.png",
+  "ref": "基准_D2_俯视端口缠绕带.png",
+  "group": "B 双层＋对齐"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "round": 2,
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 40,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 40
+  },
+  "C": 9773,
+  "pass": false,
+  "gap": 226,
+  "parts": {
+   "chamfer": 0.994149,
+   "row": 0.998024,
+   "col": 0.998864,
+   "dft": 0.998623,
+   "grad": 0.99562,
+   "dens": 0.858308
+  },
+  "md5": [
+   "14f34ce7ae07",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D2_俯视端口缠绕带_R2.png",
+  "ref": "基准_D2_俯视端口缠绕带.png",
+  "group": "B 双层＋对齐"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "round": 3,
+  "params": {
+   "th": 155,
+   "close": 2,
+   "widen": 1,
+   "step": 9,
+   "gw": 2.0,
+   "gAmp": 0.85,
+   "angW": 0.6,
+   "ink": 35,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 9,
+   "theta": 0.026179938779914914,
+   "gray": 220.59300231933594,
+   "ink": 35
+  },
+  "C": 9555,
+  "pass": false,
+  "gap": 444,
+  "parts": {
+   "chamfer": 0.984593,
+   "row": 0.994247,
+   "col": 0.997084,
+   "dft": 0.99651,
+   "grad": 0.988589,
+   "dens": 0.735597
+  },
+  "md5": [
+   "ebfe83686176",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D2_俯视端口缠绕带_R3.png",
+  "ref": "基准_D2_俯视端口缠绕带.png",
+  "group": "B 双层＋对齐"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "round": 4,
+  "params": {
+   "th": 158,
+   "close": 2,
+   "widen": 2,
+   "step": 8,
+   "gw": 2.2,
+   "gAmp": 0.95,
+   "angW": 0.8,
+   "ink": 32,
+   "doAlign": true
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1,
+   "gridStep": 8,
+   "theta": 0.03490658503988655,
+   "gray": 220.59300231933594,
+   "ink": 32
+  },
+  "C": 9307,
+  "pass": false,
+  "gap": 692,
+  "parts": {
+   "chamfer": 0.954126,
+   "row": 0.985684,
+   "col": 0.976165,
+   "dft": 0.995718,
+   "grad": 0.992424,
+   "dens": 0.645984
+  },
+  "md5": [
+   "5c538838d713",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D2_俯视端口缠绕带_R4.png",
+  "ref": "基准_D2_俯视端口缠绕带.png",
+  "group": "B 双层＋对齐"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "round": 5,
+  "params": {
+   "th": 160,
+   "close": 2,
+   "widen": 2,
+   "step": 7.5,
+   "gw": 2.4,
+   "gAmp": 1.0,
+   "angW": 1.0,
+   "ink": 30,
+   "doAlign": true
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1,
+   "gridStep": 7.5,
+   "theta": 0.04363323129985819,
+   "gray": 220.59300231933594,
+   "ink": 30
+  },
+  "C": 9330,
+  "pass": false,
+  "gap": 669,
+  "parts": {
+   "chamfer": 0.950384,
+   "row": 0.984485,
+   "col": 0.975799,
+   "dft": 0.994982,
+   "grad": 0.992645,
+   "dens": 0.671016
+  },
+  "md5": [
+   "8b9879e2dab6",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D2_俯视端口缠绕带_R5.png",
+  "ref": "基准_D2_俯视端口缠绕带.png",
+  "group": "B 双层＋对齐"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "round": 1,
+  "params": {
+   "th": 140,
+   "close": 1,
+   "widen": 1,
+   "step": 13,
+   "gw": 1.6,
+   "gAmp": 0.55,
+   "angW": 0.0,
+   "ink": 45,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 13,
+   "theta": 0.0,
+   "gray": 227.87936401367188,
+   "ink": 45
+  },
+  "C": 9835,
+  "pass": false,
+  "gap": 164,
+  "parts": {
+   "chamfer": 0.984363,
+   "row": 0.997638,
+   "col": 0.980285,
+   "dft": 0.996084,
+   "grad": 0.992662,
+   "dens": 0.947742
+  },
+  "md5": [
+   "a63b5ac62e37",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D3_提梁拱顶缠绕_R1.png",
+  "ref": "基准_D3_提梁拱顶缠绕.png",
+  "group": "B 双层＋对齐"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "round": 2,
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 40,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 40
+  },
+  "C": 9801,
+  "pass": false,
+  "gap": 198,
+  "parts": {
+   "chamfer": 0.985537,
+   "row": 0.998322,
+   "col": 0.977231,
+   "dft": 0.996011,
+   "grad": 0.989437,
+   "dens": 0.927502
+  },
+  "md5": [
+   "ae34caf62edd",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D3_提梁拱顶缠绕_R2.png",
+  "ref": "基准_D3_提梁拱顶缠绕.png",
+  "group": "B 双层＋对齐"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "round": 3,
+  "params": {
+   "th": 155,
+   "close": 2,
+   "widen": 1,
+   "step": 9,
+   "gw": 2.0,
+   "gAmp": 0.85,
+   "angW": 0.6,
+   "ink": 35,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 9,
+   "theta": 0.916297857297023,
+   "gray": 227.87936401367188,
+   "ink": 35
+  },
+  "C": 8995,
+  "pass": false,
+  "gap": 1004,
+  "parts": {
+   "chamfer": 0.92443,
+   "row": 0.991948,
+   "col": 0.831061,
+   "dft": 0.972992,
+   "grad": 0.905935,
+   "dens": 0.745689
+  },
+  "md5": [
+   "df3be38a5636",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D3_提梁拱顶缠绕_R3.png",
+  "ref": "基准_D3_提梁拱顶缠绕.png",
+  "group": "B 双层＋对齐"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "round": 4,
+  "params": {
+   "th": 158,
+   "close": 2,
+   "widen": 2,
+   "step": 8,
+   "gw": 2.2,
+   "gAmp": 0.95,
+   "angW": 0.8,
+   "ink": 32,
+   "doAlign": true
+  },
+  "align": {
+   "dx": -1,
+   "scale": 1,
+   "gridStep": 8,
+   "theta": 1.2217304763960308,
+   "gray": 227.87936401367188,
+   "ink": 32
+  },
+  "C": 8917,
+  "pass": false,
+  "gap": 1082,
+  "parts": {
+   "chamfer": 0.911038,
+   "row": 0.991779,
+   "col": 0.789224,
+   "dft": 0.979361,
+   "grad": 0.944304,
+   "dens": 0.717909
+  },
+  "md5": [
+   "58a496339115",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D3_提梁拱顶缠绕_R4.png",
+  "ref": "基准_D3_提梁拱顶缠绕.png",
+  "group": "B 双层＋对齐"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "round": 5,
+  "params": {
+   "th": 160,
+   "close": 2,
+   "widen": 2,
+   "step": 7.5,
+   "gw": 2.4,
+   "gAmp": 1.0,
+   "angW": 1.0,
+   "ink": 30,
+   "doAlign": true
+  },
+  "align": {
+   "dx": -0.5,
+   "scale": 1.01,
+   "gridStep": 7.5,
+   "theta": 1.5271630954950384,
+   "gray": 227.87936401367188,
+   "ink": 30
+  },
+  "C": 8886,
+  "pass": false,
+  "gap": 1113,
+  "parts": {
+   "chamfer": 0.905001,
+   "row": 0.991813,
+   "col": 0.787314,
+   "dft": 0.980549,
+   "grad": 0.942909,
+   "dens": 0.709602
+  },
+  "md5": [
+   "219e87242705",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v2/D3_提梁拱顶缠绕_R5.png",
+  "ref": "基准_D3_提梁拱顶缠绕.png",
+  "group": "B 双层＋对齐"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 0,
+  "params": {
+   "th": 132,
+   "widen": 1,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9500,
+  "pass": false,
+  "gap": 499,
+  "parts": {
+   "chamfer": 0.972167,
+   "row": 0.998536,
+   "col": 0.998342,
+   "dft": 0.999553,
+   "grad": 0.999182,
+   "dens": 0.699165
+  },
+  "md5": [
+   "6346bbefcc1e",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C00.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 1,
+  "params": {
+   "th": 132,
+   "widen": 1,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9500,
+  "pass": false,
+  "gap": 499,
+  "parts": {
+   "chamfer": 0.972167,
+   "row": 0.998536,
+   "col": 0.998342,
+   "dft": 0.999553,
+   "grad": 0.999182,
+   "dens": 0.699165
+  },
+  "md5": [
+   "16f7054f22e2",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C01.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 2,
+  "params": {
+   "th": 132,
+   "widen": 1,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9500,
+  "pass": false,
+  "gap": 499,
+  "parts": {
+   "chamfer": 0.972167,
+   "row": 0.998536,
+   "col": 0.998342,
+   "dft": 0.999553,
+   "grad": 0.999182,
+   "dens": 0.699165
+  },
+  "md5": [
+   "8873b2ec0a1b",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C02.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 3,
+  "params": {
+   "th": 132,
+   "widen": 1.25,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9500,
+  "pass": false,
+  "gap": 499,
+  "parts": {
+   "chamfer": 0.972167,
+   "row": 0.998536,
+   "col": 0.998342,
+   "dft": 0.999553,
+   "grad": 0.999182,
+   "dens": 0.699165
+  },
+  "md5": [
+   "6346bbefcc1e",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C03.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 4,
+  "params": {
+   "th": 132,
+   "widen": 1.25,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9500,
+  "pass": false,
+  "gap": 499,
+  "parts": {
+   "chamfer": 0.972167,
+   "row": 0.998536,
+   "col": 0.998342,
+   "dft": 0.999553,
+   "grad": 0.999182,
+   "dens": 0.699165
+  },
+  "md5": [
+   "16f7054f22e2",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C04.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 5,
+  "params": {
+   "th": 132,
+   "widen": 1.25,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9500,
+  "pass": false,
+  "gap": 499,
+  "parts": {
+   "chamfer": 0.972167,
+   "row": 0.998536,
+   "col": 0.998342,
+   "dft": 0.999553,
+   "grad": 0.999182,
+   "dens": 0.699165
+  },
+  "md5": [
+   "8873b2ec0a1b",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C05.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 6,
+  "params": {
+   "th": 132,
+   "widen": 1.5,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9406,
+  "pass": false,
+  "gap": 593,
+  "parts": {
+   "chamfer": 0.961547,
+   "row": 0.99695,
+   "col": 0.992704,
+   "dft": 0.999172,
+   "grad": 0.999239,
+   "dens": 0.660463
+  },
+  "md5": [
+   "15500d813b7d",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C06.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 7,
+  "params": {
+   "th": 132,
+   "widen": 1.5,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9406,
+  "pass": false,
+  "gap": 593,
+  "parts": {
+   "chamfer": 0.961547,
+   "row": 0.99695,
+   "col": 0.992704,
+   "dft": 0.999172,
+   "grad": 0.999239,
+   "dens": 0.660463
+  },
+  "md5": [
+   "f3493c4d00d6",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C07.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 8,
+  "params": {
+   "th": 132,
+   "widen": 1.5,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9406,
+  "pass": false,
+  "gap": 593,
+  "parts": {
+   "chamfer": 0.961547,
+   "row": 0.99695,
+   "col": 0.992704,
+   "dft": 0.999172,
+   "grad": 0.999239,
+   "dens": 0.660463
+  },
+  "md5": [
+   "454dc87911c4",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C08.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 9,
+  "params": {
+   "th": 138,
+   "widen": 1,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9525,
+  "pass": false,
+  "gap": 474,
+  "parts": {
+   "chamfer": 0.975091,
+   "row": 0.999061,
+   "col": 0.998948,
+   "dft": 0.999706,
+   "grad": 0.99955,
+   "dens": 0.710079
+  },
+  "md5": [
+   "7024eed1490c",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C09.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 10,
+  "params": {
+   "th": 138,
+   "widen": 1,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9525,
+  "pass": false,
+  "gap": 474,
+  "parts": {
+   "chamfer": 0.975091,
+   "row": 0.999061,
+   "col": 0.998948,
+   "dft": 0.999706,
+   "grad": 0.99955,
+   "dens": 0.710079
+  },
+  "md5": [
+   "78b2ce615e6e",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C10.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 11,
+  "params": {
+   "th": 138,
+   "widen": 1,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9525,
+  "pass": false,
+  "gap": 474,
+  "parts": {
+   "chamfer": 0.975091,
+   "row": 0.999061,
+   "col": 0.998948,
+   "dft": 0.999706,
+   "grad": 0.99955,
+   "dens": 0.710079
+  },
+  "md5": [
+   "03922f2b5bdd",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C11.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 12,
+  "params": {
+   "th": 138,
+   "widen": 1.25,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9525,
+  "pass": false,
+  "gap": 474,
+  "parts": {
+   "chamfer": 0.975091,
+   "row": 0.999061,
+   "col": 0.998948,
+   "dft": 0.999706,
+   "grad": 0.99955,
+   "dens": 0.710079
+  },
+  "md5": [
+   "7024eed1490c",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C12.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 13,
+  "params": {
+   "th": 138,
+   "widen": 1.25,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9525,
+  "pass": false,
+  "gap": 474,
+  "parts": {
+   "chamfer": 0.975091,
+   "row": 0.999061,
+   "col": 0.998948,
+   "dft": 0.999706,
+   "grad": 0.99955,
+   "dens": 0.710079
+  },
+  "md5": [
+   "78b2ce615e6e",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C13.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 14,
+  "params": {
+   "th": 138,
+   "widen": 1.25,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9525,
+  "pass": false,
+  "gap": 474,
+  "parts": {
+   "chamfer": 0.975091,
+   "row": 0.999061,
+   "col": 0.998948,
+   "dft": 0.999706,
+   "grad": 0.99955,
+   "dens": 0.710079
+  },
+  "md5": [
+   "03922f2b5bdd",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C14.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 15,
+  "params": {
+   "th": 138,
+   "widen": 1.5,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9389,
+  "pass": false,
+  "gap": 610,
+  "parts": {
+   "chamfer": 0.959524,
+   "row": 0.996643,
+   "col": 0.992352,
+   "dft": 0.999125,
+   "grad": 0.999423,
+   "dens": 0.652486
+  },
+  "md5": [
+   "3e4e69aa8405",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C15.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 16,
+  "params": {
+   "th": 138,
+   "widen": 1.5,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9389,
+  "pass": false,
+  "gap": 610,
+  "parts": {
+   "chamfer": 0.959524,
+   "row": 0.996643,
+   "col": 0.992352,
+   "dft": 0.999125,
+   "grad": 0.999423,
+   "dens": 0.652486
+  },
+  "md5": [
+   "21483654d535",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C16.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 17,
+  "params": {
+   "th": 138,
+   "widen": 1.5,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9389,
+  "pass": false,
+  "gap": 610,
+  "parts": {
+   "chamfer": 0.959524,
+   "row": 0.996643,
+   "col": 0.992352,
+   "dft": 0.999125,
+   "grad": 0.999423,
+   "dens": 0.652486
+  },
+  "md5": [
+   "0a4f0eb1175f",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C17.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 18,
+  "params": {
+   "th": 144,
+   "widen": 1,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9646,
+  "pass": false,
+  "gap": 353,
+  "parts": {
+   "chamfer": 0.978216,
+   "row": 0.999432,
+   "col": 0.999478,
+   "dft": 0.999855,
+   "grad": 0.999675,
+   "dens": 0.789338
+  },
+  "md5": [
+   "82217550f807",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C18.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 19,
+  "params": {
+   "th": 144,
+   "widen": 1,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9646,
+  "pass": false,
+  "gap": 353,
+  "parts": {
+   "chamfer": 0.978216,
+   "row": 0.999432,
+   "col": 0.999478,
+   "dft": 0.999855,
+   "grad": 0.999675,
+   "dens": 0.789338
+  },
+  "md5": [
+   "ffb467225db1",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C19.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 20,
+  "params": {
+   "th": 144,
+   "widen": 1,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9646,
+  "pass": false,
+  "gap": 353,
+  "parts": {
+   "chamfer": 0.978216,
+   "row": 0.999432,
+   "col": 0.999478,
+   "dft": 0.999855,
+   "grad": 0.999675,
+   "dens": 0.789338
+  },
+  "md5": [
+   "8f75c65f69da",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C20.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 21,
+  "params": {
+   "th": 144,
+   "widen": 1.25,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9646,
+  "pass": false,
+  "gap": 353,
+  "parts": {
+   "chamfer": 0.978216,
+   "row": 0.999432,
+   "col": 0.999478,
+   "dft": 0.999855,
+   "grad": 0.999675,
+   "dens": 0.789338
+  },
+  "md5": [
+   "82217550f807",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C21.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 22,
+  "params": {
+   "th": 144,
+   "widen": 1.25,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9646,
+  "pass": false,
+  "gap": 353,
+  "parts": {
+   "chamfer": 0.978216,
+   "row": 0.999432,
+   "col": 0.999478,
+   "dft": 0.999855,
+   "grad": 0.999675,
+   "dens": 0.789338
+  },
+  "md5": [
+   "ffb467225db1",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C22.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 23,
+  "params": {
+   "th": 144,
+   "widen": 1.25,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9646,
+  "pass": false,
+  "gap": 353,
+  "parts": {
+   "chamfer": 0.978216,
+   "row": 0.999432,
+   "col": 0.999478,
+   "dft": 0.999855,
+   "grad": 0.999675,
+   "dens": 0.789338
+  },
+  "md5": [
+   "8f75c65f69da",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C23.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 24,
+  "params": {
+   "th": 144,
+   "widen": 1.5,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9365,
+  "pass": false,
+  "gap": 634,
+  "parts": {
+   "chamfer": 0.957063,
+   "row": 0.996033,
+   "col": 0.991128,
+   "dft": 0.998898,
+   "grad": 0.999829,
+   "dens": 0.642077
+  },
+  "md5": [
+   "956c8fe329dd",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C24.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 25,
+  "params": {
+   "th": 144,
+   "widen": 1.5,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9365,
+  "pass": false,
+  "gap": 634,
+  "parts": {
+   "chamfer": 0.957063,
+   "row": 0.996033,
+   "col": 0.991128,
+   "dft": 0.998898,
+   "grad": 0.999829,
+   "dens": 0.642077
+  },
+  "md5": [
+   "af14bb20be78",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C25.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 26,
+  "params": {
+   "th": 144,
+   "widen": 1.5,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9365,
+  "pass": false,
+  "gap": 634,
+  "parts": {
+   "chamfer": 0.957063,
+   "row": 0.996033,
+   "col": 0.991128,
+   "dft": 0.998898,
+   "grad": 0.999829,
+   "dens": 0.642077
+  },
+  "md5": [
+   "720f7f7b6b06",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C26.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 27,
+  "params": {
+   "th": 150,
+   "widen": 1,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9802,
+  "pass": false,
+  "gap": 197,
+  "parts": {
+   "chamfer": 0.998563,
+   "row": 0.999751,
+   "col": 0.99988,
+   "dft": 0.999964,
+   "grad": 0.999202,
+   "dens": 0.86283
+  },
+  "md5": [
+   "29f5c3dabb1e",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C27.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 28,
+  "params": {
+   "th": 150,
+   "widen": 1,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9802,
+  "pass": false,
+  "gap": 197,
+  "parts": {
+   "chamfer": 0.998563,
+   "row": 0.999751,
+   "col": 0.99988,
+   "dft": 0.999964,
+   "grad": 0.999202,
+   "dens": 0.86283
+  },
+  "md5": [
+   "275cbb02c45c",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C28.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 29,
+  "params": {
+   "th": 150,
+   "widen": 1,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9802,
+  "pass": false,
+  "gap": 197,
+  "parts": {
+   "chamfer": 0.998563,
+   "row": 0.999751,
+   "col": 0.99988,
+   "dft": 0.999964,
+   "grad": 0.999202,
+   "dens": 0.86283
+  },
+  "md5": [
+   "3440f5f5f745",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C29.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 30,
+  "params": {
+   "th": 150,
+   "widen": 1.25,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9802,
+  "pass": false,
+  "gap": 197,
+  "parts": {
+   "chamfer": 0.998563,
+   "row": 0.999751,
+   "col": 0.99988,
+   "dft": 0.999964,
+   "grad": 0.999202,
+   "dens": 0.86283
+  },
+  "md5": [
+   "29f5c3dabb1e",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C30.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 31,
+  "params": {
+   "th": 150,
+   "widen": 1.25,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9802,
+  "pass": false,
+  "gap": 197,
+  "parts": {
+   "chamfer": 0.998563,
+   "row": 0.999751,
+   "col": 0.99988,
+   "dft": 0.999964,
+   "grad": 0.999202,
+   "dens": 0.86283
+  },
+  "md5": [
+   "275cbb02c45c",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C31.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 32,
+  "params": {
+   "th": 150,
+   "widen": 1.25,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9802,
+  "pass": false,
+  "gap": 197,
+  "parts": {
+   "chamfer": 0.998563,
+   "row": 0.999751,
+   "col": 0.99988,
+   "dft": 0.999964,
+   "grad": 0.999202,
+   "dens": 0.86283
+  },
+  "md5": [
+   "3440f5f5f745",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C32.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 33,
+  "params": {
+   "th": 150,
+   "widen": 1.5,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9477,
+  "pass": false,
+  "gap": 522,
+  "parts": {
+   "chamfer": 0.971402,
+   "row": 0.995589,
+   "col": 0.990778,
+   "dft": 0.998611,
+   "grad": 0.999743,
+   "dens": 0.697067
+  },
+  "md5": [
+   "e41ee94ca664",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C33.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 34,
+  "params": {
+   "th": 150,
+   "widen": 1.5,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9477,
+  "pass": false,
+  "gap": 522,
+  "parts": {
+   "chamfer": 0.971402,
+   "row": 0.995589,
+   "col": 0.990778,
+   "dft": 0.998611,
+   "grad": 0.999743,
+   "dens": 0.697067
+  },
+  "md5": [
+   "e2c327bc31c5",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C34.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 35,
+  "params": {
+   "th": 150,
+   "widen": 1.5,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9477,
+  "pass": false,
+  "gap": 522,
+  "parts": {
+   "chamfer": 0.971402,
+   "row": 0.995589,
+   "col": 0.990778,
+   "dft": 0.998611,
+   "grad": 0.999743,
+   "dens": 0.697067
+  },
+  "md5": [
+   "2edc86daf550",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C35.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 36,
+  "params": {
+   "th": 156,
+   "widen": 1,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9674,
+  "pass": false,
+  "gap": 325,
+  "parts": {
+   "chamfer": 0.904788,
+   "row": 0.998951,
+   "col": 0.978513,
+   "dft": 0.999053,
+   "grad": 0.998923,
+   "dens": 0.972065
+  },
+  "md5": [
+   "c98c2ea8d715",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C36.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 37,
+  "params": {
+   "th": 156,
+   "widen": 1,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9674,
+  "pass": false,
+  "gap": 325,
+  "parts": {
+   "chamfer": 0.904788,
+   "row": 0.998951,
+   "col": 0.978513,
+   "dft": 0.999053,
+   "grad": 0.998923,
+   "dens": 0.972065
+  },
+  "md5": [
+   "1d910a2541e3",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C37.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 38,
+  "params": {
+   "th": 156,
+   "widen": 1,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9674,
+  "pass": false,
+  "gap": 325,
+  "parts": {
+   "chamfer": 0.904788,
+   "row": 0.998951,
+   "col": 0.978513,
+   "dft": 0.999053,
+   "grad": 0.998923,
+   "dens": 0.972065
+  },
+  "md5": [
+   "070823be94ca",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C38.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 39,
+  "params": {
+   "th": 156,
+   "widen": 1.25,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9674,
+  "pass": false,
+  "gap": 325,
+  "parts": {
+   "chamfer": 0.904788,
+   "row": 0.998951,
+   "col": 0.978513,
+   "dft": 0.999053,
+   "grad": 0.998923,
+   "dens": 0.972065
+  },
+  "md5": [
+   "c98c2ea8d715",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C39.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 40,
+  "params": {
+   "th": 156,
+   "widen": 1.25,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9674,
+  "pass": false,
+  "gap": 325,
+  "parts": {
+   "chamfer": 0.904788,
+   "row": 0.998951,
+   "col": 0.978513,
+   "dft": 0.999053,
+   "grad": 0.998923,
+   "dens": 0.972065
+  },
+  "md5": [
+   "1d910a2541e3",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C40.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 41,
+  "params": {
+   "th": 156,
+   "widen": 1.25,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9674,
+  "pass": false,
+  "gap": 325,
+  "parts": {
+   "chamfer": 0.904788,
+   "row": 0.998951,
+   "col": 0.978513,
+   "dft": 0.999053,
+   "grad": 0.998923,
+   "dens": 0.972065
+  },
+  "md5": [
+   "070823be94ca",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C41.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 42,
+  "params": {
+   "th": 156,
+   "widen": 1.5,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9067,
+  "pass": false,
+  "gap": 932,
+  "parts": {
+   "chamfer": 0.76498,
+   "row": 0.993366,
+   "col": 0.94272,
+   "dft": 0.993922,
+   "grad": 0.981774,
+   "dens": 0.867226
+  },
+  "md5": [
+   "2cfedc860e1b",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C42.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 43,
+  "params": {
+   "th": 156,
+   "widen": 1.5,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9067,
+  "pass": false,
+  "gap": 932,
+  "parts": {
+   "chamfer": 0.76498,
+   "row": 0.993366,
+   "col": 0.94272,
+   "dft": 0.993922,
+   "grad": 0.981774,
+   "dens": 0.867226
+  },
+  "md5": [
+   "bb7e1a9b6582",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C43.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D1_正视壶嘴楔面",
+  "idx": 44,
+  "params": {
+   "th": 156,
+   "widen": 1.5,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9067,
+  "pass": false,
+  "gap": 932,
+  "parts": {
+   "chamfer": 0.76498,
+   "row": 0.993366,
+   "col": 0.94272,
+   "dft": 0.993922,
+   "grad": 0.981774,
+   "dens": 0.867226
+  },
+  "md5": [
+   "fa2e0a88aa3a",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D1_正视壶嘴楔面_C44.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 0,
+  "params": {
+   "th": 132,
+   "widen": 1,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9620,
+  "pass": false,
+  "gap": 379,
+  "parts": {
+   "chamfer": 0.982234,
+   "row": 0.995341,
+   "col": 0.995425,
+   "dft": 0.997905,
+   "grad": 0.995056,
+   "dens": 0.779089
+  },
+  "md5": [
+   "f38fc7bd6d4d",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C00.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 1,
+  "params": {
+   "th": 132,
+   "widen": 1,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9620,
+  "pass": false,
+  "gap": 379,
+  "parts": {
+   "chamfer": 0.982234,
+   "row": 0.995341,
+   "col": 0.995425,
+   "dft": 0.997905,
+   "grad": 0.995056,
+   "dens": 0.779089
+  },
+  "md5": [
+   "0267b1bd7a0f",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C01.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 2,
+  "params": {
+   "th": 132,
+   "widen": 1,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9620,
+  "pass": false,
+  "gap": 379,
+  "parts": {
+   "chamfer": 0.982234,
+   "row": 0.995341,
+   "col": 0.995425,
+   "dft": 0.997905,
+   "grad": 0.995056,
+   "dens": 0.779089
+  },
+  "md5": [
+   "dea6457cf245",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C02.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 3,
+  "params": {
+   "th": 132,
+   "widen": 1.25,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9620,
+  "pass": false,
+  "gap": 379,
+  "parts": {
+   "chamfer": 0.982234,
+   "row": 0.995341,
+   "col": 0.995425,
+   "dft": 0.997905,
+   "grad": 0.995056,
+   "dens": 0.779089
+  },
+  "md5": [
+   "f38fc7bd6d4d",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C03.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 4,
+  "params": {
+   "th": 132,
+   "widen": 1.25,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9620,
+  "pass": false,
+  "gap": 379,
+  "parts": {
+   "chamfer": 0.982234,
+   "row": 0.995341,
+   "col": 0.995425,
+   "dft": 0.997905,
+   "grad": 0.995056,
+   "dens": 0.779089
+  },
+  "md5": [
+   "0267b1bd7a0f",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C04.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 5,
+  "params": {
+   "th": 132,
+   "widen": 1.25,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9620,
+  "pass": false,
+  "gap": 379,
+  "parts": {
+   "chamfer": 0.982234,
+   "row": 0.995341,
+   "col": 0.995425,
+   "dft": 0.997905,
+   "grad": 0.995056,
+   "dens": 0.779089
+  },
+  "md5": [
+   "dea6457cf245",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C05.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 6,
+  "params": {
+   "th": 132,
+   "widen": 1.5,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9545,
+  "pass": false,
+  "gap": 454,
+  "parts": {
+   "chamfer": 0.976159,
+   "row": 0.996042,
+   "col": 0.988662,
+   "dft": 0.998159,
+   "grad": 0.997844,
+   "dens": 0.741091
+  },
+  "md5": [
+   "0616548148b3",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C06.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 7,
+  "params": {
+   "th": 132,
+   "widen": 1.5,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9545,
+  "pass": false,
+  "gap": 454,
+  "parts": {
+   "chamfer": 0.976159,
+   "row": 0.996042,
+   "col": 0.988662,
+   "dft": 0.998159,
+   "grad": 0.997844,
+   "dens": 0.741091
+  },
+  "md5": [
+   "5e1a8d8c44e6",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C07.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 8,
+  "params": {
+   "th": 132,
+   "widen": 1.5,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9545,
+  "pass": false,
+  "gap": 454,
+  "parts": {
+   "chamfer": 0.976159,
+   "row": 0.996042,
+   "col": 0.988662,
+   "dft": 0.998159,
+   "grad": 0.997844,
+   "dens": 0.741091
+  },
+  "md5": [
+   "ada2b64b0d20",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C08.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 9,
+  "params": {
+   "th": 138,
+   "widen": 1,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9660,
+  "pass": false,
+  "gap": 339,
+  "parts": {
+   "chamfer": 0.986536,
+   "row": 0.997172,
+   "col": 0.997435,
+   "dft": 0.998441,
+   "grad": 0.994027,
+   "dens": 0.796048
+  },
+  "md5": [
+   "01cd5eed81ec",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C09.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 10,
+  "params": {
+   "th": 138,
+   "widen": 1,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9660,
+  "pass": false,
+  "gap": 339,
+  "parts": {
+   "chamfer": 0.986536,
+   "row": 0.997172,
+   "col": 0.997435,
+   "dft": 0.998441,
+   "grad": 0.994027,
+   "dens": 0.796048
+  },
+  "md5": [
+   "ec19066a644d",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C10.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 11,
+  "params": {
+   "th": 138,
+   "widen": 1,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9660,
+  "pass": false,
+  "gap": 339,
+  "parts": {
+   "chamfer": 0.986536,
+   "row": 0.997172,
+   "col": 0.997435,
+   "dft": 0.998441,
+   "grad": 0.994027,
+   "dens": 0.796048
+  },
+  "md5": [
+   "8bf3ba656f91",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C11.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 12,
+  "params": {
+   "th": 138,
+   "widen": 1.25,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9660,
+  "pass": false,
+  "gap": 339,
+  "parts": {
+   "chamfer": 0.986536,
+   "row": 0.997172,
+   "col": 0.997435,
+   "dft": 0.998441,
+   "grad": 0.994027,
+   "dens": 0.796048
+  },
+  "md5": [
+   "01cd5eed81ec",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C12.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 13,
+  "params": {
+   "th": 138,
+   "widen": 1.25,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9660,
+  "pass": false,
+  "gap": 339,
+  "parts": {
+   "chamfer": 0.986536,
+   "row": 0.997172,
+   "col": 0.997435,
+   "dft": 0.998441,
+   "grad": 0.994027,
+   "dens": 0.796048
+  },
+  "md5": [
+   "ec19066a644d",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C13.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 14,
+  "params": {
+   "th": 138,
+   "widen": 1.25,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9660,
+  "pass": false,
+  "gap": 339,
+  "parts": {
+   "chamfer": 0.986536,
+   "row": 0.997172,
+   "col": 0.997435,
+   "dft": 0.998441,
+   "grad": 0.994027,
+   "dens": 0.796048
+  },
+  "md5": [
+   "8bf3ba656f91",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C14.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 15,
+  "params": {
+   "th": 138,
+   "widen": 1.5,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9517,
+  "pass": false,
+  "gap": 482,
+  "parts": {
+   "chamfer": 0.973594,
+   "row": 0.994559,
+   "col": 0.987057,
+   "dft": 0.998289,
+   "grad": 0.998118,
+   "dens": 0.72834
+  },
+  "md5": [
+   "62e7456eaf8d",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C15.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 16,
+  "params": {
+   "th": 138,
+   "widen": 1.5,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9517,
+  "pass": false,
+  "gap": 482,
+  "parts": {
+   "chamfer": 0.973594,
+   "row": 0.994559,
+   "col": 0.987057,
+   "dft": 0.998289,
+   "grad": 0.998118,
+   "dens": 0.72834
+  },
+  "md5": [
+   "1b21d20b0685",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C16.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 17,
+  "params": {
+   "th": 138,
+   "widen": 1.5,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9517,
+  "pass": false,
+  "gap": 482,
+  "parts": {
+   "chamfer": 0.973594,
+   "row": 0.994559,
+   "col": 0.987057,
+   "dft": 0.998289,
+   "grad": 0.998118,
+   "dens": 0.72834
+  },
+  "md5": [
+   "c6534cf19a30",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C17.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 18,
+  "params": {
+   "th": 144,
+   "widen": 1,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9830,
+  "pass": false,
+  "gap": 169,
+  "parts": {
+   "chamfer": 0.991038,
+   "row": 0.997531,
+   "col": 0.998223,
+   "dft": 0.998647,
+   "grad": 0.996064,
+   "dens": 0.905127
+  },
+  "md5": [
+   "510808ab5cd1",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C18.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 19,
+  "params": {
+   "th": 144,
+   "widen": 1,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9830,
+  "pass": false,
+  "gap": 169,
+  "parts": {
+   "chamfer": 0.991038,
+   "row": 0.997531,
+   "col": 0.998223,
+   "dft": 0.998647,
+   "grad": 0.996064,
+   "dens": 0.905127
+  },
+  "md5": [
+   "f5c3b708f157",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C19.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 20,
+  "params": {
+   "th": 144,
+   "widen": 1,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9830,
+  "pass": false,
+  "gap": 169,
+  "parts": {
+   "chamfer": 0.991038,
+   "row": 0.997531,
+   "col": 0.998223,
+   "dft": 0.998647,
+   "grad": 0.996064,
+   "dens": 0.905127
+  },
+  "md5": [
+   "b03d294e398e",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C20.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 21,
+  "params": {
+   "th": 144,
+   "widen": 1.25,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9830,
+  "pass": false,
+  "gap": 169,
+  "parts": {
+   "chamfer": 0.991038,
+   "row": 0.997531,
+   "col": 0.998223,
+   "dft": 0.998647,
+   "grad": 0.996064,
+   "dens": 0.905127
+  },
+  "md5": [
+   "510808ab5cd1",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C21.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 22,
+  "params": {
+   "th": 144,
+   "widen": 1.25,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9830,
+  "pass": false,
+  "gap": 169,
+  "parts": {
+   "chamfer": 0.991038,
+   "row": 0.997531,
+   "col": 0.998223,
+   "dft": 0.998647,
+   "grad": 0.996064,
+   "dens": 0.905127
+  },
+  "md5": [
+   "f5c3b708f157",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C22.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 23,
+  "params": {
+   "th": 144,
+   "widen": 1.25,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9830,
+  "pass": false,
+  "gap": 169,
+  "parts": {
+   "chamfer": 0.991038,
+   "row": 0.997531,
+   "col": 0.998223,
+   "dft": 0.998647,
+   "grad": 0.996064,
+   "dens": 0.905127
+  },
+  "md5": [
+   "b03d294e398e",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C23.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 24,
+  "params": {
+   "th": 144,
+   "widen": 1.5,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9582,
+  "pass": false,
+  "gap": 417,
+  "parts": {
+   "chamfer": 0.97237,
+   "row": 0.993487,
+   "col": 0.98623,
+   "dft": 0.998291,
+   "grad": 0.998298,
+   "dens": 0.779132
+  },
+  "md5": [
+   "db7378f0a85d",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C24.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 25,
+  "params": {
+   "th": 144,
+   "widen": 1.5,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9582,
+  "pass": false,
+  "gap": 417,
+  "parts": {
+   "chamfer": 0.97237,
+   "row": 0.993487,
+   "col": 0.98623,
+   "dft": 0.998291,
+   "grad": 0.998298,
+   "dens": 0.779132
+  },
+  "md5": [
+   "9cadb55d974e",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C25.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 26,
+  "params": {
+   "th": 144,
+   "widen": 1.5,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9582,
+  "pass": false,
+  "gap": 417,
+  "parts": {
+   "chamfer": 0.97237,
+   "row": 0.993487,
+   "col": 0.98623,
+   "dft": 0.998291,
+   "grad": 0.998298,
+   "dens": 0.779132
+  },
+  "md5": [
+   "8419b933b42c",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C26.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 27,
+  "params": {
+   "th": 150,
+   "widen": 1,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9773,
+  "pass": false,
+  "gap": 226,
+  "parts": {
+   "chamfer": 0.994149,
+   "row": 0.998024,
+   "col": 0.998864,
+   "dft": 0.998623,
+   "grad": 0.99562,
+   "dens": 0.858308
+  },
+  "md5": [
+   "cf7e7c91fb38",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C27.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 28,
+  "params": {
+   "th": 150,
+   "widen": 1,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9773,
+  "pass": false,
+  "gap": 226,
+  "parts": {
+   "chamfer": 0.994149,
+   "row": 0.998024,
+   "col": 0.998864,
+   "dft": 0.998623,
+   "grad": 0.99562,
+   "dens": 0.858308
+  },
+  "md5": [
+   "14f34ce7ae07",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C28.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 29,
+  "params": {
+   "th": 150,
+   "widen": 1,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9773,
+  "pass": false,
+  "gap": 226,
+  "parts": {
+   "chamfer": 0.994149,
+   "row": 0.998024,
+   "col": 0.998864,
+   "dft": 0.998623,
+   "grad": 0.99562,
+   "dens": 0.858308
+  },
+  "md5": [
+   "6a7e4e29b38c",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C29.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 30,
+  "params": {
+   "th": 150,
+   "widen": 1.25,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9773,
+  "pass": false,
+  "gap": 226,
+  "parts": {
+   "chamfer": 0.994149,
+   "row": 0.998024,
+   "col": 0.998864,
+   "dft": 0.998623,
+   "grad": 0.99562,
+   "dens": 0.858308
+  },
+  "md5": [
+   "cf7e7c91fb38",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C30.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 31,
+  "params": {
+   "th": 150,
+   "widen": 1.25,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9773,
+  "pass": false,
+  "gap": 226,
+  "parts": {
+   "chamfer": 0.994149,
+   "row": 0.998024,
+   "col": 0.998864,
+   "dft": 0.998623,
+   "grad": 0.99562,
+   "dens": 0.858308
+  },
+  "md5": [
+   "14f34ce7ae07",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C31.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 32,
+  "params": {
+   "th": 150,
+   "widen": 1.25,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9773,
+  "pass": false,
+  "gap": 226,
+  "parts": {
+   "chamfer": 0.994149,
+   "row": 0.998024,
+   "col": 0.998864,
+   "dft": 0.998623,
+   "grad": 0.99562,
+   "dens": 0.858308
+  },
+  "md5": [
+   "6a7e4e29b38c",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C32.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 33,
+  "params": {
+   "th": 150,
+   "widen": 1.5,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9500,
+  "pass": false,
+  "gap": 499,
+  "parts": {
+   "chamfer": 0.968591,
+   "row": 0.991721,
+   "col": 0.983416,
+   "dft": 0.997807,
+   "grad": 0.998201,
+   "dens": 0.733762
+  },
+  "md5": [
+   "e97d1fc0f8ee",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C33.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 34,
+  "params": {
+   "th": 150,
+   "widen": 1.5,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9500,
+  "pass": false,
+  "gap": 499,
+  "parts": {
+   "chamfer": 0.968591,
+   "row": 0.991721,
+   "col": 0.983416,
+   "dft": 0.997807,
+   "grad": 0.998201,
+   "dens": 0.733762
+  },
+  "md5": [
+   "396538dc8ea6",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C34.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 35,
+  "params": {
+   "th": 150,
+   "widen": 1.5,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9500,
+  "pass": false,
+  "gap": 499,
+  "parts": {
+   "chamfer": 0.968591,
+   "row": 0.991721,
+   "col": 0.983416,
+   "dft": 0.997807,
+   "grad": 0.998201,
+   "dens": 0.733762
+  },
+  "md5": [
+   "7962d9c1ac79",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C35.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 36,
+  "params": {
+   "th": 156,
+   "widen": 1,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9678,
+  "pass": false,
+  "gap": 321,
+  "parts": {
+   "chamfer": 0.988326,
+   "row": 0.996857,
+   "col": 0.99779,
+   "dft": 0.998094,
+   "grad": 0.992678,
+   "dens": 0.807074
+  },
+  "md5": [
+   "80577424c743",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C36.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 37,
+  "params": {
+   "th": 156,
+   "widen": 1,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9678,
+  "pass": false,
+  "gap": 321,
+  "parts": {
+   "chamfer": 0.988326,
+   "row": 0.996857,
+   "col": 0.99779,
+   "dft": 0.998094,
+   "grad": 0.992678,
+   "dens": 0.807074
+  },
+  "md5": [
+   "1b9194c1e63e",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C37.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 38,
+  "params": {
+   "th": 156,
+   "widen": 1,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9678,
+  "pass": false,
+  "gap": 321,
+  "parts": {
+   "chamfer": 0.988326,
+   "row": 0.996857,
+   "col": 0.99779,
+   "dft": 0.998094,
+   "grad": 0.992678,
+   "dens": 0.807074
+  },
+  "md5": [
+   "bc4286daf45f",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C38.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 39,
+  "params": {
+   "th": 156,
+   "widen": 1.25,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9678,
+  "pass": false,
+  "gap": 321,
+  "parts": {
+   "chamfer": 0.988326,
+   "row": 0.996857,
+   "col": 0.99779,
+   "dft": 0.998094,
+   "grad": 0.992678,
+   "dens": 0.807074
+  },
+  "md5": [
+   "80577424c743",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C39.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 40,
+  "params": {
+   "th": 156,
+   "widen": 1.25,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9678,
+  "pass": false,
+  "gap": 321,
+  "parts": {
+   "chamfer": 0.988326,
+   "row": 0.996857,
+   "col": 0.99779,
+   "dft": 0.998094,
+   "grad": 0.992678,
+   "dens": 0.807074
+  },
+  "md5": [
+   "1b9194c1e63e",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C40.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 41,
+  "params": {
+   "th": 156,
+   "widen": 1.25,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9678,
+  "pass": false,
+  "gap": 321,
+  "parts": {
+   "chamfer": 0.988326,
+   "row": 0.996857,
+   "col": 0.99779,
+   "dft": 0.998094,
+   "grad": 0.992678,
+   "dens": 0.807074
+  },
+  "md5": [
+   "bc4286daf45f",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C41.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 42,
+  "params": {
+   "th": 156,
+   "widen": 1.5,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9358,
+  "pass": false,
+  "gap": 641,
+  "parts": {
+   "chamfer": 0.961247,
+   "row": 0.988156,
+   "col": 0.979181,
+   "dft": 0.996766,
+   "grad": 0.99679,
+   "dens": 0.657513
+  },
+  "md5": [
+   "8d2decb84c99",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C42.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 43,
+  "params": {
+   "th": 156,
+   "widen": 1.5,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9358,
+  "pass": false,
+  "gap": 641,
+  "parts": {
+   "chamfer": 0.961247,
+   "row": 0.988156,
+   "col": 0.979181,
+   "dft": 0.996766,
+   "grad": 0.99679,
+   "dens": 0.657513
+  },
+  "md5": [
+   "0478bc53eaa6",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C43.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D2_俯视端口缠绕带",
+  "idx": 44,
+  "params": {
+   "th": 156,
+   "widen": 1.5,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9358,
+  "pass": false,
+  "gap": 641,
+  "parts": {
+   "chamfer": 0.961247,
+   "row": 0.988156,
+   "col": 0.979181,
+   "dft": 0.996766,
+   "grad": 0.99679,
+   "dens": 0.657513
+  },
+  "md5": [
+   "f5b8b9bf4215",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D2_俯视端口缠绕带_C44.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 0,
+  "params": {
+   "th": 132,
+   "widen": 1,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9857,
+  "pass": false,
+  "gap": 142,
+  "parts": {
+   "chamfer": 0.98263,
+   "row": 0.99727,
+   "col": 0.982088,
+   "dft": 0.996641,
+   "grad": 0.99402,
+   "dens": 0.963143
+  },
+  "md5": [
+   "6da70633a5df",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C00.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 1,
+  "params": {
+   "th": 132,
+   "widen": 1,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9857,
+  "pass": false,
+  "gap": 142,
+  "parts": {
+   "chamfer": 0.98263,
+   "row": 0.99727,
+   "col": 0.982088,
+   "dft": 0.996641,
+   "grad": 0.99402,
+   "dens": 0.963143
+  },
+  "md5": [
+   "a1d7ea7b7eab",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C01.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 2,
+  "params": {
+   "th": 132,
+   "widen": 1,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9857,
+  "pass": false,
+  "gap": 142,
+  "parts": {
+   "chamfer": 0.98263,
+   "row": 0.99727,
+   "col": 0.982088,
+   "dft": 0.996641,
+   "grad": 0.99402,
+   "dens": 0.963143
+  },
+  "md5": [
+   "ac8bda2d06b9",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C02.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 3,
+  "params": {
+   "th": 132,
+   "widen": 1.25,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9857,
+  "pass": false,
+  "gap": 142,
+  "parts": {
+   "chamfer": 0.98263,
+   "row": 0.99727,
+   "col": 0.982088,
+   "dft": 0.996641,
+   "grad": 0.99402,
+   "dens": 0.963143
+  },
+  "md5": [
+   "6da70633a5df",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C03.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 4,
+  "params": {
+   "th": 132,
+   "widen": 1.25,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9857,
+  "pass": false,
+  "gap": 142,
+  "parts": {
+   "chamfer": 0.98263,
+   "row": 0.99727,
+   "col": 0.982088,
+   "dft": 0.996641,
+   "grad": 0.99402,
+   "dens": 0.963143
+  },
+  "md5": [
+   "a1d7ea7b7eab",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C04.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 5,
+  "params": {
+   "th": 132,
+   "widen": 1.25,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9857,
+  "pass": false,
+  "gap": 142,
+  "parts": {
+   "chamfer": 0.98263,
+   "row": 0.99727,
+   "col": 0.982088,
+   "dft": 0.996641,
+   "grad": 0.99402,
+   "dens": 0.963143
+  },
+  "md5": [
+   "ac8bda2d06b9",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C05.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 6,
+  "params": {
+   "th": 132,
+   "widen": 1.5,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9255,
+  "pass": false,
+  "gap": 744,
+  "parts": {
+   "chamfer": 0.949295,
+   "row": 0.996487,
+   "col": 0.817803,
+   "dft": 0.993614,
+   "grad": 0.99983,
+   "dens": 0.78064
+  },
+  "md5": [
+   "3d67cb0cf4e0",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C06.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 7,
+  "params": {
+   "th": 132,
+   "widen": 1.5,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9255,
+  "pass": false,
+  "gap": 744,
+  "parts": {
+   "chamfer": 0.949295,
+   "row": 0.996487,
+   "col": 0.817803,
+   "dft": 0.993614,
+   "grad": 0.99983,
+   "dens": 0.78064
+  },
+  "md5": [
+   "18e7f8c6af99",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C07.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 8,
+  "params": {
+   "th": 132,
+   "widen": 1.5,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9255,
+  "pass": false,
+  "gap": 744,
+  "parts": {
+   "chamfer": 0.949295,
+   "row": 0.996487,
+   "col": 0.817803,
+   "dft": 0.993614,
+   "grad": 0.99983,
+   "dens": 0.78064
+  },
+  "md5": [
+   "e469f595d9dc",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C08.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 9,
+  "params": {
+   "th": 138,
+   "widen": 1,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9841,
+  "pass": false,
+  "gap": 158,
+  "parts": {
+   "chamfer": 0.983938,
+   "row": 0.997567,
+   "col": 0.980534,
+   "dft": 0.996192,
+   "grad": 0.992719,
+   "dens": 0.95259
+  },
+  "md5": [
+   "2ad902578c90",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C09.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 10,
+  "params": {
+   "th": 138,
+   "widen": 1,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9841,
+  "pass": false,
+  "gap": 158,
+  "parts": {
+   "chamfer": 0.983938,
+   "row": 0.997567,
+   "col": 0.980534,
+   "dft": 0.996192,
+   "grad": 0.992719,
+   "dens": 0.95259
+  },
+  "md5": [
+   "e7142f0844d8",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C10.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 11,
+  "params": {
+   "th": 138,
+   "widen": 1,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9841,
+  "pass": false,
+  "gap": 158,
+  "parts": {
+   "chamfer": 0.983938,
+   "row": 0.997567,
+   "col": 0.980534,
+   "dft": 0.996192,
+   "grad": 0.992719,
+   "dens": 0.95259
+  },
+  "md5": [
+   "218336acdfce",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C11.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 12,
+  "params": {
+   "th": 138,
+   "widen": 1.25,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9841,
+  "pass": false,
+  "gap": 158,
+  "parts": {
+   "chamfer": 0.983938,
+   "row": 0.997567,
+   "col": 0.980534,
+   "dft": 0.996192,
+   "grad": 0.992719,
+   "dens": 0.95259
+  },
+  "md5": [
+   "2ad902578c90",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C12.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 13,
+  "params": {
+   "th": 138,
+   "widen": 1.25,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9841,
+  "pass": false,
+  "gap": 158,
+  "parts": {
+   "chamfer": 0.983938,
+   "row": 0.997567,
+   "col": 0.980534,
+   "dft": 0.996192,
+   "grad": 0.992719,
+   "dens": 0.95259
+  },
+  "md5": [
+   "e7142f0844d8",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C13.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 14,
+  "params": {
+   "th": 138,
+   "widen": 1.25,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9841,
+  "pass": false,
+  "gap": 158,
+  "parts": {
+   "chamfer": 0.983938,
+   "row": 0.997567,
+   "col": 0.980534,
+   "dft": 0.996192,
+   "grad": 0.992719,
+   "dens": 0.95259
+  },
+  "md5": [
+   "218336acdfce",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C14.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 15,
+  "params": {
+   "th": 138,
+   "widen": 1.5,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9239,
+  "pass": false,
+  "gap": 760,
+  "parts": {
+   "chamfer": 0.947641,
+   "row": 0.996392,
+   "col": 0.816303,
+   "dft": 0.993293,
+   "grad": 0.999679,
+   "dens": 0.774901
+  },
+  "md5": [
+   "0f82fbaab788",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C15.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 16,
+  "params": {
+   "th": 138,
+   "widen": 1.5,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9239,
+  "pass": false,
+  "gap": 760,
+  "parts": {
+   "chamfer": 0.947641,
+   "row": 0.996392,
+   "col": 0.816303,
+   "dft": 0.993293,
+   "grad": 0.999679,
+   "dens": 0.774901
+  },
+  "md5": [
+   "ed5ef462bbff",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C16.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 17,
+  "params": {
+   "th": 138,
+   "widen": 1.5,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9239,
+  "pass": false,
+  "gap": 760,
+  "parts": {
+   "chamfer": 0.947641,
+   "row": 0.996392,
+   "col": 0.816303,
+   "dft": 0.993293,
+   "grad": 0.999679,
+   "dens": 0.774901
+  },
+  "md5": [
+   "854eb1b3e474",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C17.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 18,
+  "params": {
+   "th": 144,
+   "widen": 1,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9825,
+  "pass": false,
+  "gap": 174,
+  "parts": {
+   "chamfer": 0.985052,
+   "row": 0.997824,
+   "col": 0.979597,
+   "dft": 0.996122,
+   "grad": 0.991721,
+   "dens": 0.940376
+  },
+  "md5": [
+   "d958518c72ba",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C18.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 19,
+  "params": {
+   "th": 144,
+   "widen": 1,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9825,
+  "pass": false,
+  "gap": 174,
+  "parts": {
+   "chamfer": 0.985052,
+   "row": 0.997824,
+   "col": 0.979597,
+   "dft": 0.996122,
+   "grad": 0.991721,
+   "dens": 0.940376
+  },
+  "md5": [
+   "9d86df027adc",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C19.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 20,
+  "params": {
+   "th": 144,
+   "widen": 1,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9825,
+  "pass": false,
+  "gap": 174,
+  "parts": {
+   "chamfer": 0.985052,
+   "row": 0.997824,
+   "col": 0.979597,
+   "dft": 0.996122,
+   "grad": 0.991721,
+   "dens": 0.940376
+  },
+  "md5": [
+   "05ca8c06d183",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C20.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 21,
+  "params": {
+   "th": 144,
+   "widen": 1.25,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9825,
+  "pass": false,
+  "gap": 174,
+  "parts": {
+   "chamfer": 0.985052,
+   "row": 0.997824,
+   "col": 0.979597,
+   "dft": 0.996122,
+   "grad": 0.991721,
+   "dens": 0.940376
+  },
+  "md5": [
+   "d958518c72ba",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C21.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 22,
+  "params": {
+   "th": 144,
+   "widen": 1.25,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9825,
+  "pass": false,
+  "gap": 174,
+  "parts": {
+   "chamfer": 0.985052,
+   "row": 0.997824,
+   "col": 0.979597,
+   "dft": 0.996122,
+   "grad": 0.991721,
+   "dens": 0.940376
+  },
+  "md5": [
+   "9d86df027adc",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C22.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 23,
+  "params": {
+   "th": 144,
+   "widen": 1.25,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9825,
+  "pass": false,
+  "gap": 174,
+  "parts": {
+   "chamfer": 0.985052,
+   "row": 0.997824,
+   "col": 0.979597,
+   "dft": 0.996122,
+   "grad": 0.991721,
+   "dens": 0.940376
+  },
+  "md5": [
+   "05ca8c06d183",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C23.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 24,
+  "params": {
+   "th": 144,
+   "widen": 1.5,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9225,
+  "pass": false,
+  "gap": 774,
+  "parts": {
+   "chamfer": 0.946381,
+   "row": 0.996316,
+   "col": 0.813486,
+   "dft": 0.993115,
+   "grad": 0.99954,
+   "dens": 0.770645
+  },
+  "md5": [
+   "dfb7a3568811",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C24.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 25,
+  "params": {
+   "th": 144,
+   "widen": 1.5,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9225,
+  "pass": false,
+  "gap": 774,
+  "parts": {
+   "chamfer": 0.946381,
+   "row": 0.996316,
+   "col": 0.813486,
+   "dft": 0.993115,
+   "grad": 0.99954,
+   "dens": 0.770645
+  },
+  "md5": [
+   "d9a372330316",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C25.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 26,
+  "params": {
+   "th": 144,
+   "widen": 1.5,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9225,
+  "pass": false,
+  "gap": 774,
+  "parts": {
+   "chamfer": 0.946381,
+   "row": 0.996316,
+   "col": 0.813486,
+   "dft": 0.993115,
+   "grad": 0.99954,
+   "dens": 0.770645
+  },
+  "md5": [
+   "a536861fb4b5",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C26.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 27,
+  "params": {
+   "th": 150,
+   "widen": 1,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9801,
+  "pass": false,
+  "gap": 198,
+  "parts": {
+   "chamfer": 0.985537,
+   "row": 0.998322,
+   "col": 0.977231,
+   "dft": 0.996011,
+   "grad": 0.989437,
+   "dens": 0.927502
+  },
+  "md5": [
+   "062d721fdaf3",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C27.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 28,
+  "params": {
+   "th": 150,
+   "widen": 1,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9801,
+  "pass": false,
+  "gap": 198,
+  "parts": {
+   "chamfer": 0.985537,
+   "row": 0.998322,
+   "col": 0.977231,
+   "dft": 0.996011,
+   "grad": 0.989437,
+   "dens": 0.927502
+  },
+  "md5": [
+   "ae34caf62edd",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C28.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 29,
+  "params": {
+   "th": 150,
+   "widen": 1,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9801,
+  "pass": false,
+  "gap": 198,
+  "parts": {
+   "chamfer": 0.985537,
+   "row": 0.998322,
+   "col": 0.977231,
+   "dft": 0.996011,
+   "grad": 0.989437,
+   "dens": 0.927502
+  },
+  "md5": [
+   "e65c8664b785",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C29.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 30,
+  "params": {
+   "th": 150,
+   "widen": 1.25,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9801,
+  "pass": false,
+  "gap": 198,
+  "parts": {
+   "chamfer": 0.985537,
+   "row": 0.998322,
+   "col": 0.977231,
+   "dft": 0.996011,
+   "grad": 0.989437,
+   "dens": 0.927502
+  },
+  "md5": [
+   "062d721fdaf3",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C30.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 31,
+  "params": {
+   "th": 150,
+   "widen": 1.25,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9801,
+  "pass": false,
+  "gap": 198,
+  "parts": {
+   "chamfer": 0.985537,
+   "row": 0.998322,
+   "col": 0.977231,
+   "dft": 0.996011,
+   "grad": 0.989437,
+   "dens": 0.927502
+  },
+  "md5": [
+   "ae34caf62edd",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C31.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 32,
+  "params": {
+   "th": 150,
+   "widen": 1.25,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9801,
+  "pass": false,
+  "gap": 198,
+  "parts": {
+   "chamfer": 0.985537,
+   "row": 0.998322,
+   "col": 0.977231,
+   "dft": 0.996011,
+   "grad": 0.989437,
+   "dens": 0.927502
+  },
+  "md5": [
+   "e65c8664b785",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C32.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 33,
+  "params": {
+   "th": 150,
+   "widen": 1.5,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9199,
+  "pass": false,
+  "gap": 800,
+  "parts": {
+   "chamfer": 0.944415,
+   "row": 0.99614,
+   "col": 0.806669,
+   "dft": 0.992895,
+   "grad": 0.999089,
+   "dens": 0.764777
+  },
+  "md5": [
+   "0ee94fd72f1e",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C33.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 34,
+  "params": {
+   "th": 150,
+   "widen": 1.5,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9199,
+  "pass": false,
+  "gap": 800,
+  "parts": {
+   "chamfer": 0.944415,
+   "row": 0.99614,
+   "col": 0.806669,
+   "dft": 0.992895,
+   "grad": 0.999089,
+   "dens": 0.764777
+  },
+  "md5": [
+   "0c32720d598b",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C34.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 35,
+  "params": {
+   "th": 150,
+   "widen": 1.5,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9199,
+  "pass": false,
+  "gap": 800,
+  "parts": {
+   "chamfer": 0.944415,
+   "row": 0.99614,
+   "col": 0.806669,
+   "dft": 0.992895,
+   "grad": 0.999089,
+   "dens": 0.764777
+  },
+  "md5": [
+   "fa7d46e6b2cf",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C35.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 36,
+  "params": {
+   "th": 156,
+   "widen": 1,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9755,
+  "pass": false,
+  "gap": 244,
+  "parts": {
+   "chamfer": 0.983006,
+   "row": 0.998362,
+   "col": 0.969733,
+   "dft": 0.995074,
+   "grad": 0.98722,
+   "dens": 0.910952
+  },
+  "md5": [
+   "1b95f62fc153",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C36.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 37,
+  "params": {
+   "th": 156,
+   "widen": 1,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9755,
+  "pass": false,
+  "gap": 244,
+  "parts": {
+   "chamfer": 0.983006,
+   "row": 0.998362,
+   "col": 0.969733,
+   "dft": 0.995074,
+   "grad": 0.98722,
+   "dens": 0.910952
+  },
+  "md5": [
+   "65d71186fc6b",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C37.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 38,
+  "params": {
+   "th": 156,
+   "widen": 1,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9755,
+  "pass": false,
+  "gap": 244,
+  "parts": {
+   "chamfer": 0.983006,
+   "row": 0.998362,
+   "col": 0.969733,
+   "dft": 0.995074,
+   "grad": 0.98722,
+   "dens": 0.910952
+  },
+  "md5": [
+   "77b0e20f6a21",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C38.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 39,
+  "params": {
+   "th": 156,
+   "widen": 1.25,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9755,
+  "pass": false,
+  "gap": 244,
+  "parts": {
+   "chamfer": 0.983006,
+   "row": 0.998362,
+   "col": 0.969733,
+   "dft": 0.995074,
+   "grad": 0.98722,
+   "dens": 0.910952
+  },
+  "md5": [
+   "1b95f62fc153",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C39.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 40,
+  "params": {
+   "th": 156,
+   "widen": 1.25,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9755,
+  "pass": false,
+  "gap": 244,
+  "parts": {
+   "chamfer": 0.983006,
+   "row": 0.998362,
+   "col": 0.969733,
+   "dft": 0.995074,
+   "grad": 0.98722,
+   "dens": 0.910952
+  },
+  "md5": [
+   "65d71186fc6b",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C40.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 41,
+  "params": {
+   "th": 156,
+   "widen": 1.25,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9755,
+  "pass": false,
+  "gap": 244,
+  "parts": {
+   "chamfer": 0.983006,
+   "row": 0.998362,
+   "col": 0.969733,
+   "dft": 0.995074,
+   "grad": 0.98722,
+   "dens": 0.910952
+  },
+  "md5": [
+   "77b0e20f6a21",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C41.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 42,
+  "params": {
+   "th": 156,
+   "widen": 1.5,
+   "gAmp": 0.55,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9175,
+  "pass": false,
+  "gap": 824,
+  "parts": {
+   "chamfer": 0.942128,
+   "row": 0.995891,
+   "col": 0.801029,
+   "dft": 0.992317,
+   "grad": 0.998695,
+   "dens": 0.759352
+  },
+  "md5": [
+   "ebf7e93c1605",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C42.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 43,
+  "params": {
+   "th": 156,
+   "widen": 1.5,
+   "gAmp": 0.7,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9175,
+  "pass": false,
+  "gap": 824,
+  "parts": {
+   "chamfer": 0.942128,
+   "row": 0.995891,
+   "col": 0.801029,
+   "dft": 0.992317,
+   "grad": 0.998695,
+   "dens": 0.759352
+  },
+  "md5": [
+   "2fc36487ee4a",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C43.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "zone": "D3_提梁拱顶缠绕",
+  "idx": 44,
+  "params": {
+   "th": 156,
+   "widen": 1.5,
+   "gAmp": 0.85,
+   "step": 11,
+   "ink": 40
+  },
+  "C": 9175,
+  "pass": false,
+  "gap": 824,
+  "parts": {
+   "chamfer": 0.942128,
+   "row": 0.995891,
+   "col": 0.801029,
+   "dft": 0.992317,
+   "grad": 0.998695,
+   "dens": 0.759352
+  },
+  "md5": [
+   "dcc981c2be00",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "path": "轮次图_v3/D3_提梁拱顶缠绕_C44.png",
+  "group": "C 控制参数细扫"
+ },
+ {
+  "round": 1,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9802,
+  "gap": 197,
+  "parts": {
+   "chamfer": 0.998563,
+   "row": 0.999751,
+   "col": 0.99988,
+   "dft": 0.999964,
+   "grad": 0.999202,
+   "dens": 0.86283
+  },
+  "weakest": "dens",
+  "weakVal": 0.86283,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 40,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 40
+  },
+  "md5": [
+   "275cbb02c45c",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D1_正视壶嘴楔面_G01.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 2,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9646,
+  "gap": 353,
+  "parts": {
+   "chamfer": 0.978216,
+   "row": 0.999432,
+   "col": 0.999478,
+   "dft": 0.999855,
+   "grad": 0.999675,
+   "dens": 0.789338
+  },
+  "weakest": "dens",
+  "weakVal": 0.789338,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 144,
+   "close": 1,
+   "widen": 1.25,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 38,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 38
+  },
+  "md5": [
+   "5f3e01a7a9ac",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D1_正视壶嘴楔面_G02.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 3,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9389,
+  "gap": 610,
+  "parts": {
+   "chamfer": 0.959524,
+   "row": 0.996643,
+   "col": 0.992352,
+   "dft": 0.999125,
+   "grad": 0.999423,
+   "dens": 0.652486
+  },
+  "weakest": "dens",
+  "weakVal": 0.652486,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 138,
+   "close": 1,
+   "widen": 1.5,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 36,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 36
+  },
+  "md5": [
+   "6758aa2e5deb",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D1_正视壶嘴楔面_G03.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 4,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9406,
+  "gap": 593,
+  "parts": {
+   "chamfer": 0.961547,
+   "row": 0.99695,
+   "col": 0.992704,
+   "dft": 0.999172,
+   "grad": 0.999239,
+   "dens": 0.660463
+  },
+  "weakest": "dens",
+  "weakVal": 0.660463,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 132,
+   "close": 1,
+   "widen": 1.75,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 34,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 34
+  },
+  "md5": [
+   "95a8cf11b6d8",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D1_正视壶嘴楔面_G04.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 5,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9429,
+  "gap": 570,
+  "parts": {
+   "chamfer": 0.963786,
+   "row": 0.997251,
+   "col": 0.994052,
+   "dft": 0.999124,
+   "grad": 0.998931,
+   "dens": 0.671308
+  },
+  "weakest": "dens",
+  "weakVal": 0.671308,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 126,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 32,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 32
+  },
+  "md5": [
+   "4b2a666dbe39",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D1_正视壶嘴楔面_G05.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 6,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9446,
+  "gap": 553,
+  "parts": {
+   "chamfer": 0.965721,
+   "row": 0.997176,
+   "col": 0.994333,
+   "dft": 0.999059,
+   "grad": 0.998946,
+   "dens": 0.679879
+  },
+  "weakest": "dens",
+  "weakVal": 0.679879,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 30,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 30
+  },
+  "md5": [
+   "3846cb8236a3",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D1_正视壶嘴楔面_G06.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 7,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9446,
+  "gap": 553,
+  "parts": {
+   "chamfer": 0.965721,
+   "row": 0.997176,
+   "col": 0.994333,
+   "dft": 0.999059,
+   "grad": 0.998946,
+   "dens": 0.679879
+  },
+  "weakest": "dens",
+  "weakVal": 0.679879,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 28,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 28
+  },
+  "md5": [
+   "b65531112795",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D1_正视壶嘴楔面_G07.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 8,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9446,
+  "gap": 553,
+  "parts": {
+   "chamfer": 0.965721,
+   "row": 0.997176,
+   "col": 0.994333,
+   "dft": 0.999059,
+   "grad": 0.998946,
+   "dens": 0.679879
+  },
+  "weakest": "dens",
+  "weakVal": 0.679879,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 26,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 26
+  },
+  "md5": [
+   "5af2afa787a2",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D1_正视壶嘴楔面_G08.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 9,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9446,
+  "gap": 553,
+  "parts": {
+   "chamfer": 0.965721,
+   "row": 0.997176,
+   "col": 0.994333,
+   "dft": 0.999059,
+   "grad": 0.998946,
+   "dens": 0.679879
+  },
+  "weakest": "dens",
+  "weakVal": 0.679879,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 24,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 24
+  },
+  "md5": [
+   "1fe25e26f29f",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D1_正视壶嘴楔面_G09.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 10,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9446,
+  "gap": 553,
+  "parts": {
+   "chamfer": 0.965721,
+   "row": 0.997176,
+   "col": 0.994333,
+   "dft": 0.999059,
+   "grad": 0.998946,
+   "dens": 0.679879
+  },
+  "weakest": "dens",
+  "weakVal": 0.679879,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 22,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 22
+  },
+  "md5": [
+   "78c794cc955a",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D1_正视壶嘴楔面_G10.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 11,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9446,
+  "gap": 553,
+  "parts": {
+   "chamfer": 0.965721,
+   "row": 0.997176,
+   "col": 0.994333,
+   "dft": 0.999059,
+   "grad": 0.998946,
+   "dens": 0.679879
+  },
+  "weakest": "dens",
+  "weakVal": 0.679879,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 20,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 20
+  },
+  "md5": [
+   "07dc25076138",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D1_正视壶嘴楔面_G11.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 12,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9446,
+  "gap": 553,
+  "parts": {
+   "chamfer": 0.965721,
+   "row": 0.997176,
+   "col": 0.994333,
+   "dft": 0.999059,
+   "grad": 0.998946,
+   "dens": 0.679879
+  },
+  "weakest": "dens",
+  "weakVal": 0.679879,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 20,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 20
+  },
+  "md5": [
+   "07dc25076138",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D1_正视壶嘴楔面_G12.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 1,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9773,
+  "gap": 226,
+  "parts": {
+   "chamfer": 0.994149,
+   "row": 0.998024,
+   "col": 0.998864,
+   "dft": 0.998623,
+   "grad": 0.99562,
+   "dens": 0.858308
+  },
+  "weakest": "dens",
+  "weakVal": 0.858308,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 40,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 40
+  },
+  "md5": [
+   "14f34ce7ae07",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D2_俯视端口缠绕带_G01.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 2,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9830,
+  "gap": 169,
+  "parts": {
+   "chamfer": 0.991038,
+   "row": 0.997531,
+   "col": 0.998223,
+   "dft": 0.998647,
+   "grad": 0.996064,
+   "dens": 0.905127
+  },
+  "weakest": "dens",
+  "weakVal": 0.905127,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 144,
+   "close": 1,
+   "widen": 1.25,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 38,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 38
+  },
+  "md5": [
+   "6e0de706e74d",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D2_俯视端口缠绕带_G02.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 3,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9517,
+  "gap": 482,
+  "parts": {
+   "chamfer": 0.973594,
+   "row": 0.994559,
+   "col": 0.987057,
+   "dft": 0.998289,
+   "grad": 0.998118,
+   "dens": 0.72834
+  },
+  "weakest": "dens",
+  "weakVal": 0.72834,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 138,
+   "close": 1,
+   "widen": 1.5,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 36,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 36
+  },
+  "md5": [
+   "5afd8cb1274c",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D2_俯视端口缠绕带_G03.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 4,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9545,
+  "gap": 454,
+  "parts": {
+   "chamfer": 0.976159,
+   "row": 0.996042,
+   "col": 0.988662,
+   "dft": 0.998159,
+   "grad": 0.997844,
+   "dens": 0.741091
+  },
+  "weakest": "dens",
+  "weakVal": 0.741091,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 132,
+   "close": 1,
+   "widen": 1.75,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 34,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 34
+  },
+  "md5": [
+   "5a9504531409",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D2_俯视端口缠绕带_G04.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 5,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9571,
+  "gap": 428,
+  "parts": {
+   "chamfer": 0.978514,
+   "row": 0.996406,
+   "col": 0.988892,
+   "dft": 0.997979,
+   "grad": 0.998675,
+   "dens": 0.753482
+  },
+  "weakest": "dens",
+  "weakVal": 0.753482,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 126,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 32,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 32
+  },
+  "md5": [
+   "628b2128350e",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D2_俯视端口缠绕带_G05.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 6,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9636,
+  "gap": 363,
+  "parts": {
+   "chamfer": 0.980003,
+   "row": 0.995882,
+   "col": 0.988961,
+   "dft": 0.997967,
+   "grad": 0.998898,
+   "dens": 0.79777
+  },
+  "weakest": "dens",
+  "weakVal": 0.79777,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 30,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 30
+  },
+  "md5": [
+   "477458149b39",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D2_俯视端口缠绕带_G06.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 7,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9636,
+  "gap": 363,
+  "parts": {
+   "chamfer": 0.980003,
+   "row": 0.995882,
+   "col": 0.988961,
+   "dft": 0.997967,
+   "grad": 0.998898,
+   "dens": 0.79777
+  },
+  "weakest": "dens",
+  "weakVal": 0.79777,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 28,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 28
+  },
+  "md5": [
+   "bb034b0730b2",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D2_俯视端口缠绕带_G07.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 8,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9636,
+  "gap": 363,
+  "parts": {
+   "chamfer": 0.980003,
+   "row": 0.995882,
+   "col": 0.988961,
+   "dft": 0.997967,
+   "grad": 0.998898,
+   "dens": 0.79777
+  },
+  "weakest": "dens",
+  "weakVal": 0.79777,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 26,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 26
+  },
+  "md5": [
+   "f397cb69f149",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D2_俯视端口缠绕带_G08.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 9,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9636,
+  "gap": 363,
+  "parts": {
+   "chamfer": 0.980003,
+   "row": 0.995882,
+   "col": 0.988961,
+   "dft": 0.997967,
+   "grad": 0.998898,
+   "dens": 0.79777
+  },
+  "weakest": "dens",
+  "weakVal": 0.79777,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 24,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 24
+  },
+  "md5": [
+   "7cb412d9ad77",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D2_俯视端口缠绕带_G09.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 10,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9636,
+  "gap": 363,
+  "parts": {
+   "chamfer": 0.980003,
+   "row": 0.995882,
+   "col": 0.988961,
+   "dft": 0.997967,
+   "grad": 0.998898,
+   "dens": 0.79777
+  },
+  "weakest": "dens",
+  "weakVal": 0.79777,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 22,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 22
+  },
+  "md5": [
+   "c103c5d2dae0",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D2_俯视端口缠绕带_G10.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 11,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9636,
+  "gap": 363,
+  "parts": {
+   "chamfer": 0.980003,
+   "row": 0.995882,
+   "col": 0.988961,
+   "dft": 0.997967,
+   "grad": 0.998898,
+   "dens": 0.79777
+  },
+  "weakest": "dens",
+  "weakVal": 0.79777,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 20,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 20
+  },
+  "md5": [
+   "b1d7226075c6",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D2_俯视端口缠绕带_G11.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 12,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9636,
+  "gap": 363,
+  "parts": {
+   "chamfer": 0.980003,
+   "row": 0.995882,
+   "col": 0.988961,
+   "dft": 0.997967,
+   "grad": 0.998898,
+   "dens": 0.79777
+  },
+  "weakest": "dens",
+  "weakVal": 0.79777,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 20,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 20
+  },
+  "md5": [
+   "b1d7226075c6",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D2_俯视端口缠绕带_G12.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 1,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9801,
+  "gap": 198,
+  "parts": {
+   "chamfer": 0.985537,
+   "row": 0.998322,
+   "col": 0.977231,
+   "dft": 0.996011,
+   "grad": 0.989437,
+   "dens": 0.927502
+  },
+  "weakest": "dens",
+  "weakVal": 0.927502,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 40,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 40
+  },
+  "md5": [
+   "ae34caf62edd",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D3_提梁拱顶缠绕_G01.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 2,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9825,
+  "gap": 174,
+  "parts": {
+   "chamfer": 0.985052,
+   "row": 0.997824,
+   "col": 0.979597,
+   "dft": 0.996122,
+   "grad": 0.991721,
+   "dens": 0.940376
+  },
+  "weakest": "dens",
+  "weakVal": 0.940376,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 144,
+   "close": 1,
+   "widen": 1.25,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 38,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 38
+  },
+  "md5": [
+   "e107c55903ad",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D3_提梁拱顶缠绕_G02.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 3,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9239,
+  "gap": 760,
+  "parts": {
+   "chamfer": 0.947641,
+   "row": 0.996392,
+   "col": 0.816303,
+   "dft": 0.993293,
+   "grad": 0.999679,
+   "dens": 0.774901
+  },
+  "weakest": "dens",
+  "weakVal": 0.774901,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 138,
+   "close": 1,
+   "widen": 1.5,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 36,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 36
+  },
+  "md5": [
+   "335261886716",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D3_提梁拱顶缠绕_G03.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 4,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9255,
+  "gap": 744,
+  "parts": {
+   "chamfer": 0.949295,
+   "row": 0.996487,
+   "col": 0.817803,
+   "dft": 0.993614,
+   "grad": 0.99983,
+   "dens": 0.78064
+  },
+  "weakest": "dens",
+  "weakVal": 0.78064,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 132,
+   "close": 1,
+   "widen": 1.75,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 34,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 34
+  },
+  "md5": [
+   "8374ca0846db",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D3_提梁拱顶缠绕_G04.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 5,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9270,
+  "gap": 729,
+  "parts": {
+   "chamfer": 0.950723,
+   "row": 0.996586,
+   "col": 0.820256,
+   "dft": 0.993851,
+   "grad": 0.999886,
+   "dens": 0.785787
+  },
+  "weakest": "dens",
+  "weakVal": 0.785787,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 126,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 32,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 32
+  },
+  "md5": [
+   "56e1c83d00fd",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D3_提梁拱顶缠绕_G05.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 6,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9287,
+  "gap": 712,
+  "parts": {
+   "chamfer": 0.952085,
+   "row": 0.996758,
+   "col": 0.823758,
+   "dft": 0.994115,
+   "grad": 0.999939,
+   "dens": 0.790795
+  },
+  "weakest": "dens",
+  "weakVal": 0.790795,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 30,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 30
+  },
+  "md5": [
+   "af9c5ab93136",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D3_提梁拱顶缠绕_G06.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 7,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9287,
+  "gap": 712,
+  "parts": {
+   "chamfer": 0.952085,
+   "row": 0.996758,
+   "col": 0.823758,
+   "dft": 0.994115,
+   "grad": 0.999939,
+   "dens": 0.790795
+  },
+  "weakest": "dens",
+  "weakVal": 0.790795,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 28,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 28
+  },
+  "md5": [
+   "6983b4bda219",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D3_提梁拱顶缠绕_G07.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 8,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9287,
+  "gap": 712,
+  "parts": {
+   "chamfer": 0.952085,
+   "row": 0.996758,
+   "col": 0.823758,
+   "dft": 0.994115,
+   "grad": 0.999939,
+   "dens": 0.790795
+  },
+  "weakest": "dens",
+  "weakVal": 0.790795,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 26,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 26
+  },
+  "md5": [
+   "2a48c53fb924",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D3_提梁拱顶缠绕_G08.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 9,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9287,
+  "gap": 712,
+  "parts": {
+   "chamfer": 0.952085,
+   "row": 0.996758,
+   "col": 0.823758,
+   "dft": 0.994115,
+   "grad": 0.999939,
+   "dens": 0.790795
+  },
+  "weakest": "dens",
+  "weakVal": 0.790795,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 24,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 24
+  },
+  "md5": [
+   "f9233830056c",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D3_提梁拱顶缠绕_G09.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 10,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9287,
+  "gap": 712,
+  "parts": {
+   "chamfer": 0.952085,
+   "row": 0.996758,
+   "col": 0.823758,
+   "dft": 0.994115,
+   "grad": 0.999939,
+   "dens": 0.790795
+  },
+  "weakest": "dens",
+  "weakVal": 0.790795,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 22,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 22
+  },
+  "md5": [
+   "13d1ffe4c18f",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D3_提梁拱顶缠绕_G10.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 11,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9287,
+  "gap": 712,
+  "parts": {
+   "chamfer": 0.952085,
+   "row": 0.996758,
+   "col": 0.823758,
+   "dft": 0.994115,
+   "grad": 0.999939,
+   "dens": 0.790795
+  },
+  "weakest": "dens",
+  "weakVal": 0.790795,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 20,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 20
+  },
+  "md5": [
+   "dfd1f0535986",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D3_提梁拱顶缠绕_G11.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 12,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9287,
+  "gap": 712,
+  "parts": {
+   "chamfer": 0.952085,
+   "row": 0.996758,
+   "col": 0.823758,
+   "dft": 0.994115,
+   "grad": 0.999939,
+   "dens": 0.790795
+  },
+  "weakest": "dens",
+  "weakVal": 0.790795,
+  "O_观察": "暗像素覆盖与连通域不足：线的粗细／灰度没控制到原稿密度",
+  "指导语": "下一轮收紧深线阈值并微调线宽，让暗密度靠近基准，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": 0.25,
+   "ink": -2
+  },
+  "params": {
+   "th": 120,
+   "close": 1,
+   "widen": 2.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 20,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 20
+  },
+  "md5": [
+   "dfd1f0535986",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导/D3_提梁拱顶缠绕_G12.png",
+  "group": "D 自指导v1"
+ },
+ {
+  "round": 1,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9802,
+  "gap": 197,
+  "parts": {
+   "chamfer": 0.998563,
+   "row": 0.999751,
+   "col": 0.99988,
+   "dft": 0.999964,
+   "grad": 0.999202,
+   "dens": 0.86283
+  },
+  "weakest": "dens",
+  "weakVal": 0.86283,
+  "focusForced": false,
+  "errorSign": -0.00071,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏高，需减线",
+  "指导语": "下一轮降低深线阈值、微收线宽，去掉多出的深线，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": -0.25,
+   "ink": 1
+  },
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 40,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 40
+  },
+  "md5": [
+   "275cbb02c45c",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D1_正视壶嘴楔面_H01.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 2,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9646,
+  "gap": 353,
+  "parts": {
+   "chamfer": 0.978216,
+   "row": 0.999432,
+   "col": 0.999478,
+   "dft": 0.999855,
+   "grad": 0.999675,
+   "dens": 0.789338
+  },
+  "weakest": "dens",
+  "weakVal": 0.789338,
+  "focusForced": false,
+  "errorSign": 0.00193,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏低，需补线",
+  "指导语": "下一轮提高深线阈值、微增线宽，把断线与浅灰网格补回，禁止改轮廓",
+  "A_动作": {
+   "th": 6,
+   "widen": 0.25,
+   "ink": -1
+  },
+  "params": {
+   "th": 144,
+   "close": 1,
+   "widen": 0.75,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 41,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 41
+  },
+  "md5": [
+   "dffac7c39dfd",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D1_正视壶嘴楔面_H02.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 3,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9802,
+  "gap": 197,
+  "parts": {
+   "chamfer": 0.998563,
+   "row": 0.999751,
+   "col": 0.99988,
+   "dft": 0.999964,
+   "grad": 0.999202,
+   "dens": 0.86283
+  },
+  "weakest": "dens",
+  "weakVal": 0.86283,
+  "focusForced": false,
+  "errorSign": -0.00071,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏高，需减线",
+  "指导语": "下一轮降低深线阈值、微收线宽，去掉多出的深线，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": -0.25,
+   "ink": 1
+  },
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 40,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 40
+  },
+  "md5": [
+   "275cbb02c45c",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D1_正视壶嘴楔面_H03.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 4,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9646,
+  "gap": 353,
+  "parts": {
+   "chamfer": 0.978216,
+   "row": 0.999432,
+   "col": 0.999478,
+   "dft": 0.999855,
+   "grad": 0.999675,
+   "dens": 0.789338
+  },
+  "weakest": "chamfer",
+  "weakVal": 0.978216,
+  "focusForced": true,
+  "errorSign": 0.02178,
+  "O_观察": "线位仍有亚像素偏移：粗黑外轮廓与基准未完全重合",
+  "指导标签": "线位偏移",
+  "指导语": "下一轮启用平移／尺度对齐搜索，只动相机级对齐量，不动形状",
+  "A_动作": {
+   "doAlign": true,
+   "dxs": [
+    -1,
+    -0.5,
+    0,
+    0.5,
+    1
+   ],
+   "scs": [
+    0.995,
+    1,
+    1.005
+   ]
+  },
+  "params": {
+   "th": 144,
+   "close": 1,
+   "widen": 0.75,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 41,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 41
+  },
+  "md5": [
+   "dffac7c39dfd",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D1_正视壶嘴楔面_H04.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 5,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9646,
+  "gap": 353,
+  "parts": {
+   "chamfer": 0.978216,
+   "row": 0.999432,
+   "col": 0.999478,
+   "dft": 0.999855,
+   "grad": 0.999675,
+   "dens": 0.789338
+  },
+  "weakest": "dens",
+  "weakVal": 0.789338,
+  "focusForced": false,
+  "errorSign": 0.00193,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏低，需补线",
+  "指导语": "下一轮提高深线阈值、微增线宽，把断线与浅灰网格补回，禁止改轮廓",
+  "A_动作": {
+   "th": 6,
+   "widen": 0.25,
+   "ink": -1
+  },
+  "params": {
+   "th": 144,
+   "close": 1,
+   "widen": 0.75,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 41,
+   "doAlign": true
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 41
+  },
+  "md5": [
+   "dffac7c39dfd",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D1_正视壶嘴楔面_H05.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 6,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9802,
+  "gap": 197,
+  "parts": {
+   "chamfer": 0.998563,
+   "row": 0.999751,
+   "col": 0.99988,
+   "dft": 0.999964,
+   "grad": 0.999202,
+   "dens": 0.86283
+  },
+  "weakest": "dens",
+  "weakVal": 0.86283,
+  "focusForced": false,
+  "errorSign": -0.00071,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏高，需减线",
+  "指导语": "下一轮降低深线阈值、微收线宽，去掉多出的深线，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": -0.25,
+   "ink": 1
+  },
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 40,
+   "doAlign": true
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 40
+  },
+  "md5": [
+   "275cbb02c45c",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D1_正视壶嘴楔面_H06.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 7,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9646,
+  "gap": 353,
+  "parts": {
+   "chamfer": 0.978216,
+   "row": 0.999432,
+   "col": 0.999478,
+   "dft": 0.999855,
+   "grad": 0.999675,
+   "dens": 0.789338
+  },
+  "weakest": "dens",
+  "weakVal": 0.789338,
+  "focusForced": false,
+  "errorSign": 0.00193,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏低，需补线",
+  "指导语": "下一轮提高深线阈值、微增线宽，把断线与浅灰网格补回，禁止改轮廓",
+  "A_动作": {
+   "th": 6,
+   "widen": 0.25,
+   "ink": -1
+  },
+  "params": {
+   "th": 144,
+   "close": 1,
+   "widen": 0.75,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 41,
+   "doAlign": true
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 41
+  },
+  "md5": [
+   "dffac7c39dfd",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D1_正视壶嘴楔面_H07.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 8,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9802,
+  "gap": 197,
+  "parts": {
+   "chamfer": 0.998563,
+   "row": 0.999751,
+   "col": 0.99988,
+   "dft": 0.999964,
+   "grad": 0.999202,
+   "dens": 0.86283
+  },
+  "weakest": "chamfer",
+  "weakVal": 0.998563,
+  "focusForced": true,
+  "errorSign": 0.00144,
+  "O_观察": "线位仍有亚像素偏移：粗黑外轮廓与基准未完全重合",
+  "指导标签": "线位偏移",
+  "指导语": "下一轮启用平移／尺度对齐搜索，只动相机级对齐量，不动形状",
+  "A_动作": {
+   "doAlign": true,
+   "dxs": [
+    -1,
+    -0.5,
+    0,
+    0.5,
+    1
+   ],
+   "scs": [
+    0.995,
+    1,
+    1.005
+   ]
+  },
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 40,
+   "doAlign": true
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 40
+  },
+  "md5": [
+   "275cbb02c45c",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D1_正视壶嘴楔面_H08.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 9,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9802,
+  "gap": 197,
+  "parts": {
+   "chamfer": 0.998563,
+   "row": 0.999751,
+   "col": 0.99988,
+   "dft": 0.999964,
+   "grad": 0.999202,
+   "dens": 0.86283
+  },
+  "weakest": "dens",
+  "weakVal": 0.86283,
+  "focusForced": false,
+  "errorSign": -0.00071,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏高，需减线",
+  "指导语": "下一轮降低深线阈值、微收线宽，去掉多出的深线，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": -0.25,
+   "ink": 1
+  },
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 40,
+   "doAlign": true
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 40
+  },
+  "md5": [
+   "275cbb02c45c",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D1_正视壶嘴楔面_H09.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 10,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9646,
+  "gap": 353,
+  "parts": {
+   "chamfer": 0.978216,
+   "row": 0.999432,
+   "col": 0.999478,
+   "dft": 0.999855,
+   "grad": 0.999675,
+   "dens": 0.789338
+  },
+  "weakest": "dens",
+  "weakVal": 0.789338,
+  "focusForced": false,
+  "errorSign": 0.00193,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏低，需补线",
+  "指导语": "下一轮提高深线阈值、微增线宽，把断线与浅灰网格补回，禁止改轮廓",
+  "A_动作": {
+   "th": 6,
+   "widen": 0.25,
+   "ink": -1
+  },
+  "params": {
+   "th": 144,
+   "close": 1,
+   "widen": 0.75,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 41,
+   "doAlign": true
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 41
+  },
+  "md5": [
+   "dffac7c39dfd",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D1_正视壶嘴楔面_H10.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 11,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9802,
+  "gap": 197,
+  "parts": {
+   "chamfer": 0.998563,
+   "row": 0.999751,
+   "col": 0.99988,
+   "dft": 0.999964,
+   "grad": 0.999202,
+   "dens": 0.86283
+  },
+  "weakest": "dens",
+  "weakVal": 0.86283,
+  "focusForced": false,
+  "errorSign": -0.00071,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏高，需减线",
+  "指导语": "下一轮降低深线阈值、微收线宽，去掉多出的深线，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": -0.25,
+   "ink": 1
+  },
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 40,
+   "doAlign": true
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 40
+  },
+  "md5": [
+   "275cbb02c45c",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D1_正视壶嘴楔面_H11.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 12,
+  "zone": "D1_正视壶嘴楔面",
+  "C": 9646,
+  "gap": 353,
+  "parts": {
+   "chamfer": 0.978216,
+   "row": 0.999432,
+   "col": 0.999478,
+   "dft": 0.999855,
+   "grad": 0.999675,
+   "dens": 0.789338
+  },
+  "weakest": "chamfer",
+  "weakVal": 0.978216,
+  "focusForced": true,
+  "errorSign": 0.02178,
+  "O_观察": "线位仍有亚像素偏移：粗黑外轮廓与基准未完全重合",
+  "指导标签": "线位偏移",
+  "指导语": "下一轮启用平移／尺度对齐搜索，只动相机级对齐量，不动形状",
+  "A_动作": {
+   "doAlign": true,
+   "dxs": [
+    -1,
+    -0.5,
+    0,
+    0.5,
+    1
+   ],
+   "scs": [
+    0.995,
+    1,
+    1.005
+   ]
+  },
+  "params": {
+   "th": 144,
+   "close": 1,
+   "widen": 0.75,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 41,
+   "doAlign": true
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1,
+   "gridStep": 11,
+   "theta": 0.11780972450961724,
+   "gray": 222.0541534423828,
+   "ink": 41
+  },
+  "md5": [
+   "dffac7c39dfd",
+   "ae46ffab4373"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D1_正视壶嘴楔面_H12.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 1,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9773,
+  "gap": 226,
+  "parts": {
+   "chamfer": 0.994149,
+   "row": 0.998024,
+   "col": 0.998864,
+   "dft": 0.998623,
+   "grad": 0.99562,
+   "dens": 0.858308
+  },
+  "weakest": "dens",
+  "weakVal": 0.858308,
+  "focusForced": false,
+  "errorSign": -0.00469,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏高，需减线",
+  "指导语": "下一轮降低深线阈值、微收线宽，去掉多出的深线，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": -0.25,
+   "ink": 1
+  },
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 40,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 40
+  },
+  "md5": [
+   "14f34ce7ae07",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D2_俯视端口缠绕带_H01.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 2,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9830,
+  "gap": 169,
+  "parts": {
+   "chamfer": 0.991038,
+   "row": 0.997531,
+   "col": 0.998223,
+   "dft": 0.998647,
+   "grad": 0.996064,
+   "dens": 0.905127
+  },
+  "weakest": "dens",
+  "weakVal": 0.905127,
+  "focusForced": false,
+  "errorSign": 0.00062,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏低，需补线",
+  "指导语": "下一轮提高深线阈值、微增线宽，把断线与浅灰网格补回，禁止改轮廓",
+  "A_动作": {
+   "th": 6,
+   "widen": 0.25,
+   "ink": -1
+  },
+  "params": {
+   "th": 144,
+   "close": 1,
+   "widen": 0.75,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 41,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 41
+  },
+  "md5": [
+   "86bbf9ebc8af",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D2_俯视端口缠绕带_H02.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 3,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9773,
+  "gap": 226,
+  "parts": {
+   "chamfer": 0.994149,
+   "row": 0.998024,
+   "col": 0.998864,
+   "dft": 0.998623,
+   "grad": 0.99562,
+   "dens": 0.858308
+  },
+  "weakest": "dens",
+  "weakVal": 0.858308,
+  "focusForced": false,
+  "errorSign": -0.00469,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏高，需减线",
+  "指导语": "下一轮降低深线阈值、微收线宽，去掉多出的深线，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": -0.25,
+   "ink": 1
+  },
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 40,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 40
+  },
+  "md5": [
+   "14f34ce7ae07",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D2_俯视端口缠绕带_H03.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 4,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9830,
+  "gap": 169,
+  "parts": {
+   "chamfer": 0.991038,
+   "row": 0.997531,
+   "col": 0.998223,
+   "dft": 0.998647,
+   "grad": 0.996064,
+   "dens": 0.905127
+  },
+  "weakest": "chamfer",
+  "weakVal": 0.991038,
+  "focusForced": true,
+  "errorSign": 0.00896,
+  "O_观察": "线位仍有亚像素偏移：粗黑外轮廓与基准未完全重合",
+  "指导标签": "线位偏移",
+  "指导语": "下一轮启用平移／尺度对齐搜索，只动相机级对齐量，不动形状",
+  "A_动作": {
+   "doAlign": true,
+   "dxs": [
+    -1,
+    -0.5,
+    0,
+    0.5,
+    1
+   ],
+   "scs": [
+    0.995,
+    1,
+    1.005
+   ]
+  },
+  "params": {
+   "th": 144,
+   "close": 1,
+   "widen": 0.75,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 41,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 41
+  },
+  "md5": [
+   "86bbf9ebc8af",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D2_俯视端口缠绕带_H04.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 5,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9830,
+  "gap": 169,
+  "parts": {
+   "chamfer": 0.991038,
+   "row": 0.997531,
+   "col": 0.998223,
+   "dft": 0.998647,
+   "grad": 0.996064,
+   "dens": 0.905127
+  },
+  "weakest": "dens",
+  "weakVal": 0.905127,
+  "focusForced": false,
+  "errorSign": 0.00062,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏低，需补线",
+  "指导语": "下一轮提高深线阈值、微增线宽，把断线与浅灰网格补回，禁止改轮廓",
+  "A_动作": {
+   "th": 6,
+   "widen": 0.25,
+   "ink": -1
+  },
+  "params": {
+   "th": 144,
+   "close": 1,
+   "widen": 0.75,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 41,
+   "doAlign": true
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 41
+  },
+  "md5": [
+   "86bbf9ebc8af",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D2_俯视端口缠绕带_H05.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 6,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9773,
+  "gap": 226,
+  "parts": {
+   "chamfer": 0.994149,
+   "row": 0.998024,
+   "col": 0.998864,
+   "dft": 0.998623,
+   "grad": 0.99562,
+   "dens": 0.858308
+  },
+  "weakest": "dens",
+  "weakVal": 0.858308,
+  "focusForced": false,
+  "errorSign": -0.00469,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏高，需减线",
+  "指导语": "下一轮降低深线阈值、微收线宽，去掉多出的深线，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": -0.25,
+   "ink": 1
+  },
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 40,
+   "doAlign": true
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 40
+  },
+  "md5": [
+   "14f34ce7ae07",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D2_俯视端口缠绕带_H06.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 7,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9830,
+  "gap": 169,
+  "parts": {
+   "chamfer": 0.991038,
+   "row": 0.997531,
+   "col": 0.998223,
+   "dft": 0.998647,
+   "grad": 0.996064,
+   "dens": 0.905127
+  },
+  "weakest": "dens",
+  "weakVal": 0.905127,
+  "focusForced": false,
+  "errorSign": 0.00062,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏低，需补线",
+  "指导语": "下一轮提高深线阈值、微增线宽，把断线与浅灰网格补回，禁止改轮廓",
+  "A_动作": {
+   "th": 6,
+   "widen": 0.25,
+   "ink": -1
+  },
+  "params": {
+   "th": 144,
+   "close": 1,
+   "widen": 0.75,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 41,
+   "doAlign": true
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 41
+  },
+  "md5": [
+   "86bbf9ebc8af",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D2_俯视端口缠绕带_H07.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 8,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9773,
+  "gap": 226,
+  "parts": {
+   "chamfer": 0.994149,
+   "row": 0.998024,
+   "col": 0.998864,
+   "dft": 0.998623,
+   "grad": 0.99562,
+   "dens": 0.858308
+  },
+  "weakest": "chamfer",
+  "weakVal": 0.994149,
+  "focusForced": true,
+  "errorSign": 0.00585,
+  "O_观察": "线位仍有亚像素偏移：粗黑外轮廓与基准未完全重合",
+  "指导标签": "线位偏移",
+  "指导语": "下一轮启用平移／尺度对齐搜索，只动相机级对齐量，不动形状",
+  "A_动作": {
+   "doAlign": true,
+   "dxs": [
+    -1,
+    -0.5,
+    0,
+    0.5,
+    1
+   ],
+   "scs": [
+    0.995,
+    1,
+    1.005
+   ]
+  },
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 40,
+   "doAlign": true
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 40
+  },
+  "md5": [
+   "14f34ce7ae07",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D2_俯视端口缠绕带_H08.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 9,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9773,
+  "gap": 226,
+  "parts": {
+   "chamfer": 0.994149,
+   "row": 0.998024,
+   "col": 0.998864,
+   "dft": 0.998623,
+   "grad": 0.99562,
+   "dens": 0.858308
+  },
+  "weakest": "dens",
+  "weakVal": 0.858308,
+  "focusForced": false,
+  "errorSign": -0.00469,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏高，需减线",
+  "指导语": "下一轮降低深线阈值、微收线宽，去掉多出的深线，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": -0.25,
+   "ink": 1
+  },
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 40,
+   "doAlign": true
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 40
+  },
+  "md5": [
+   "14f34ce7ae07",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D2_俯视端口缠绕带_H09.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 10,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9830,
+  "gap": 169,
+  "parts": {
+   "chamfer": 0.991038,
+   "row": 0.997531,
+   "col": 0.998223,
+   "dft": 0.998647,
+   "grad": 0.996064,
+   "dens": 0.905127
+  },
+  "weakest": "dens",
+  "weakVal": 0.905127,
+  "focusForced": false,
+  "errorSign": 0.00062,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏低，需补线",
+  "指导语": "下一轮提高深线阈值、微增线宽，把断线与浅灰网格补回，禁止改轮廓",
+  "A_动作": {
+   "th": 6,
+   "widen": 0.25,
+   "ink": -1
+  },
+  "params": {
+   "th": 144,
+   "close": 1,
+   "widen": 0.75,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 41,
+   "doAlign": true
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 41
+  },
+  "md5": [
+   "86bbf9ebc8af",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D2_俯视端口缠绕带_H10.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 11,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9773,
+  "gap": 226,
+  "parts": {
+   "chamfer": 0.994149,
+   "row": 0.998024,
+   "col": 0.998864,
+   "dft": 0.998623,
+   "grad": 0.99562,
+   "dens": 0.858308
+  },
+  "weakest": "dens",
+  "weakVal": 0.858308,
+  "focusForced": false,
+  "errorSign": -0.00469,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏高，需减线",
+  "指导语": "下一轮降低深线阈值、微收线宽，去掉多出的深线，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": -0.25,
+   "ink": 1
+  },
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1.0,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 40,
+   "doAlign": true
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 40
+  },
+  "md5": [
+   "14f34ce7ae07",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D2_俯视端口缠绕带_H11.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 12,
+  "zone": "D2_俯视端口缠绕带",
+  "C": 9830,
+  "gap": 169,
+  "parts": {
+   "chamfer": 0.991038,
+   "row": 0.997531,
+   "col": 0.998223,
+   "dft": 0.998647,
+   "grad": 0.996064,
+   "dens": 0.905127
+  },
+  "weakest": "chamfer",
+  "weakVal": 0.991038,
+  "focusForced": true,
+  "errorSign": 0.00896,
+  "O_观察": "线位仍有亚像素偏移：粗黑外轮廓与基准未完全重合",
+  "指导标签": "线位偏移",
+  "指导语": "下一轮启用平移／尺度对齐搜索，只动相机级对齐量，不动形状",
+  "A_动作": {
+   "doAlign": true,
+   "dxs": [
+    -1,
+    -0.5,
+    0,
+    0.5,
+    1
+   ],
+   "scs": [
+    0.995,
+    1,
+    1.005
+   ]
+  },
+  "params": {
+   "th": 144,
+   "close": 1,
+   "widen": 0.75,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 41,
+   "doAlign": true
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1,
+   "gridStep": 11,
+   "theta": 0.013089969389957457,
+   "gray": 220.59300231933594,
+   "ink": 41
+  },
+  "md5": [
+   "86bbf9ebc8af",
+   "7e673f1d60c7"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D2_俯视端口缠绕带_H12.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 1,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9801,
+  "gap": 198,
+  "parts": {
+   "chamfer": 0.985537,
+   "row": 0.998322,
+   "col": 0.977231,
+   "dft": 0.996011,
+   "grad": 0.989437,
+   "dens": 0.927502
+  },
+  "weakest": "dens",
+  "weakVal": 0.927502,
+  "focusForced": false,
+  "errorSign": -0.01282,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏高，需减线",
+  "指导语": "下一轮降低深线阈值、微收线宽，去掉多出的深线，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": -0.25,
+   "ink": 1
+  },
+  "params": {
+   "th": 150,
+   "close": 1,
+   "widen": 1,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 40,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 40
+  },
+  "md5": [
+   "ae34caf62edd",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D3_提梁拱顶缠绕_H01.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 2,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9825,
+  "gap": 174,
+  "parts": {
+   "chamfer": 0.985052,
+   "row": 0.997824,
+   "col": 0.979597,
+   "dft": 0.996122,
+   "grad": 0.991721,
+   "dens": 0.940376
+  },
+  "weakest": "dens",
+  "weakVal": 0.940376,
+  "focusForced": false,
+  "errorSign": -0.00786,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏高，需减线",
+  "指导语": "下一轮降低深线阈值、微收线宽，去掉多出的深线，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": -0.25,
+   "ink": 1
+  },
+  "params": {
+   "th": 144,
+   "close": 1,
+   "widen": 0.75,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 41,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 41
+  },
+  "md5": [
+   "21853e066bb1",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D3_提梁拱顶缠绕_H02.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 3,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9841,
+  "gap": 158,
+  "parts": {
+   "chamfer": 0.983938,
+   "row": 0.997567,
+   "col": 0.980534,
+   "dft": 0.996192,
+   "grad": 0.992719,
+   "dens": 0.95259
+  },
+  "weakest": "dens",
+  "weakVal": 0.95259,
+  "focusForced": false,
+  "errorSign": -0.00412,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏高，需减线",
+  "指导语": "下一轮降低深线阈值、微收线宽，去掉多出的深线，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": -0.25,
+   "ink": 1
+  },
+  "params": {
+   "th": 138,
+   "close": 1,
+   "widen": 0.75,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 42,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 42
+  },
+  "md5": [
+   "3a14f3bfff83",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D3_提梁拱顶缠绕_H03.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 4,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9857,
+  "gap": 142,
+  "parts": {
+   "chamfer": 0.98263,
+   "row": 0.99727,
+   "col": 0.982088,
+   "dft": 0.996641,
+   "grad": 0.99402,
+   "dens": 0.963143
+  },
+  "weakest": "col",
+  "weakVal": 0.982088,
+  "focusForced": true,
+  "errorSign": 0.01791,
+  "O_观察": "逐列剖面相关偏低：竖向线位或圈距的非均匀性没复现",
+  "指导标签": "列节奏偏",
+  "指导语": "下一轮调整网格倾角权重，重画竖向节奏，不新增线条",
+  "A_动作": {
+   "angW": 0.1,
+   "gw": 0.1
+  },
+  "params": {
+   "th": 132,
+   "close": 1,
+   "widen": 0.75,
+   "step": 11,
+   "gw": 1.8,
+   "gAmp": 0.7,
+   "angW": 0.3,
+   "ink": 43,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.4581489286485115,
+   "gray": 227.87936401367188,
+   "ink": 43
+  },
+  "md5": [
+   "e41142949583",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D3_提梁拱顶缠绕_H04.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 5,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9857,
+  "gap": 142,
+  "parts": {
+   "chamfer": 0.98263,
+   "row": 0.99727,
+   "col": 0.982088,
+   "dft": 0.996641,
+   "grad": 0.99402,
+   "dens": 0.963143
+  },
+  "weakest": "dens",
+  "weakVal": 0.963143,
+  "focusForced": false,
+  "errorSign": 0.00101,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏低，需补线",
+  "指导语": "下一轮提高深线阈值、微增线宽，把断线与浅灰网格补回，禁止改轮廓",
+  "A_动作": {
+   "th": 6,
+   "widen": 0.25,
+   "ink": -1
+  },
+  "params": {
+   "th": 132,
+   "close": 1,
+   "widen": 0.75,
+   "step": 11,
+   "gw": 1.9,
+   "gAmp": 0.7,
+   "angW": 0.4,
+   "ink": 43,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.6108652381980154,
+   "gray": 227.87936401367188,
+   "ink": 43
+  },
+  "md5": [
+   "117df972ed76",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D3_提梁拱顶缠绕_H05.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 6,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9841,
+  "gap": 158,
+  "parts": {
+   "chamfer": 0.983938,
+   "row": 0.997567,
+   "col": 0.980534,
+   "dft": 0.996192,
+   "grad": 0.992719,
+   "dens": 0.95259
+  },
+  "weakest": "dens",
+  "weakVal": 0.95259,
+  "focusForced": false,
+  "errorSign": -0.00412,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏高，需减线",
+  "指导语": "下一轮降低深线阈值、微收线宽，去掉多出的深线，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": -0.25,
+   "ink": 1
+  },
+  "params": {
+   "th": 138,
+   "close": 1,
+   "widen": 1.0,
+   "step": 11,
+   "gw": 1.9,
+   "gAmp": 0.7,
+   "angW": 0.4,
+   "ink": 42,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.6108652381980154,
+   "gray": 227.87936401367188,
+   "ink": 42
+  },
+  "md5": [
+   "a2a0f398120f",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D3_提梁拱顶缠绕_H06.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 7,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9857,
+  "gap": 142,
+  "parts": {
+   "chamfer": 0.98263,
+   "row": 0.99727,
+   "col": 0.982088,
+   "dft": 0.996641,
+   "grad": 0.99402,
+   "dens": 0.963143
+  },
+  "weakest": "dens",
+  "weakVal": 0.963143,
+  "focusForced": false,
+  "errorSign": 0.00101,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏低，需补线",
+  "指导语": "下一轮提高深线阈值、微增线宽，把断线与浅灰网格补回，禁止改轮廓",
+  "A_动作": {
+   "th": 6,
+   "widen": 0.25,
+   "ink": -1
+  },
+  "params": {
+   "th": 132,
+   "close": 1,
+   "widen": 0.75,
+   "step": 11,
+   "gw": 1.9,
+   "gAmp": 0.7,
+   "angW": 0.4,
+   "ink": 43,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.6108652381980154,
+   "gray": 227.87936401367188,
+   "ink": 43
+  },
+  "md5": [
+   "117df972ed76",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D3_提梁拱顶缠绕_H07.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 8,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9841,
+  "gap": 158,
+  "parts": {
+   "chamfer": 0.983938,
+   "row": 0.997567,
+   "col": 0.980534,
+   "dft": 0.996192,
+   "grad": 0.992719,
+   "dens": 0.95259
+  },
+  "weakest": "col",
+  "weakVal": 0.980534,
+  "focusForced": true,
+  "errorSign": 0.01947,
+  "O_观察": "逐列剖面相关偏低：竖向线位或圈距的非均匀性没复现",
+  "指导标签": "列节奏偏",
+  "指导语": "下一轮调整网格倾角权重，重画竖向节奏，不新增线条",
+  "A_动作": {
+   "angW": 0.1,
+   "gw": 0.1
+  },
+  "params": {
+   "th": 138,
+   "close": 1,
+   "widen": 1.0,
+   "step": 11,
+   "gw": 1.9,
+   "gAmp": 0.7,
+   "angW": 0.4,
+   "ink": 42,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.6108652381980154,
+   "gray": 227.87936401367188,
+   "ink": 42
+  },
+  "md5": [
+   "a2a0f398120f",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D3_提梁拱顶缠绕_H08.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 9,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9841,
+  "gap": 158,
+  "parts": {
+   "chamfer": 0.983938,
+   "row": 0.997567,
+   "col": 0.980534,
+   "dft": 0.996192,
+   "grad": 0.992719,
+   "dens": 0.95259
+  },
+  "weakest": "dens",
+  "weakVal": 0.95259,
+  "focusForced": false,
+  "errorSign": -0.00412,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏高，需减线",
+  "指导语": "下一轮降低深线阈值、微收线宽，去掉多出的深线，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": -0.25,
+   "ink": 1
+  },
+  "params": {
+   "th": 138,
+   "close": 1,
+   "widen": 1.0,
+   "step": 11,
+   "gw": 2.0,
+   "gAmp": 0.7,
+   "angW": 0.5,
+   "ink": 42,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.7635815477475192,
+   "gray": 227.87936401367188,
+   "ink": 42
+  },
+  "md5": [
+   "ecf0f0fde4a6",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D3_提梁拱顶缠绕_H09.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 10,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9857,
+  "gap": 142,
+  "parts": {
+   "chamfer": 0.98263,
+   "row": 0.99727,
+   "col": 0.982088,
+   "dft": 0.996641,
+   "grad": 0.99402,
+   "dens": 0.963143
+  },
+  "weakest": "dens",
+  "weakVal": 0.963143,
+  "focusForced": false,
+  "errorSign": 0.00101,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏低，需补线",
+  "指导语": "下一轮提高深线阈值、微增线宽，把断线与浅灰网格补回，禁止改轮廓",
+  "A_动作": {
+   "th": 6,
+   "widen": 0.25,
+   "ink": -1
+  },
+  "params": {
+   "th": 132,
+   "close": 1,
+   "widen": 0.75,
+   "step": 11,
+   "gw": 2.0,
+   "gAmp": 0.7,
+   "angW": 0.5,
+   "ink": 43,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.7635815477475192,
+   "gray": 227.87936401367188,
+   "ink": 43
+  },
+  "md5": [
+   "19d4421297a6",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D3_提梁拱顶缠绕_H10.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 11,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9841,
+  "gap": 158,
+  "parts": {
+   "chamfer": 0.983938,
+   "row": 0.997567,
+   "col": 0.980534,
+   "dft": 0.996192,
+   "grad": 0.992719,
+   "dens": 0.95259
+  },
+  "weakest": "dens",
+  "weakVal": 0.95259,
+  "focusForced": false,
+  "errorSign": -0.00412,
+  "O_观察": "暗像素覆盖与连通域偏差：线的粗细／灰度没控制到原稿密度",
+  "指导标签": "暗密度偏高，需减线",
+  "指导语": "下一轮降低深线阈值、微收线宽，去掉多出的深线，禁止改轮廓",
+  "A_动作": {
+   "th": -6,
+   "widen": -0.25,
+   "ink": 1
+  },
+  "params": {
+   "th": 138,
+   "close": 1,
+   "widen": 1.0,
+   "step": 11,
+   "gw": 2.0,
+   "gAmp": 0.7,
+   "angW": 0.5,
+   "ink": 42,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.7635815477475192,
+   "gray": 227.87936401367188,
+   "ink": 42
+  },
+  "md5": [
+   "ecf0f0fde4a6",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D3_提梁拱顶缠绕_H11.png",
+  "group": "E 自指导v2"
+ },
+ {
+  "round": 12,
+  "zone": "D3_提梁拱顶缠绕",
+  "C": 9857,
+  "gap": 142,
+  "parts": {
+   "chamfer": 0.98263,
+   "row": 0.99727,
+   "col": 0.982088,
+   "dft": 0.996641,
+   "grad": 0.99402,
+   "dens": 0.963143
+  },
+  "weakest": "col",
+  "weakVal": 0.982088,
+  "focusForced": true,
+  "errorSign": 0.01791,
+  "O_观察": "逐列剖面相关偏低：竖向线位或圈距的非均匀性没复现",
+  "指导标签": "列节奏偏",
+  "指导语": "下一轮调整网格倾角权重，重画竖向节奏，不新增线条",
+  "A_动作": {
+   "angW": 0.1,
+   "gw": 0.1
+  },
+  "params": {
+   "th": 132,
+   "close": 1,
+   "widen": 0.75,
+   "step": 11,
+   "gw": 2.0,
+   "gAmp": 0.7,
+   "angW": 0.5,
+   "ink": 43,
+   "doAlign": false
+  },
+  "align": {
+   "dx": 0,
+   "scale": 1.0,
+   "gridStep": 11,
+   "theta": 0.7635815477475192,
+   "gray": 227.87936401367188,
+   "ink": 43
+  },
+  "md5": [
+   "19d4421297a6",
+   "3bd4654df4ed"
+  ],
+  "selfCompare": false,
+  "pass": false,
+  "next_phase": "closed",
+  "path": "/data/workspace/菩提壶_拓扑三视/般若自在烧壶3D/细节适配/轮次图_自指导v2/D3_提梁拱顶缠绕_H12.png",
+  "group": "E 自指导v2"
+ }
+]

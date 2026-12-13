@@ -4,7 +4,7 @@
 
 | 目標 | 唯一入口 | 連帶要改 |
 |---|---|---|
-| 器形（腹徑、蓋沿、鈕高） | `src/生成_单纯壶隐藏托盘版.py` 的 `PROFILE` / `LPROF` / `KPROF` | `LOC_ANCHOR['profile']` 必須同步，否則 `rBody()` 與網格不一致 |
+| 器形（腹徑、蓋沿、鈕高） | `src/生成_元认知内核版.py` 的 `PROFILE` / `LPROF` / `KPROF` | `LOC_ANCHOR['profile']` 必須同步，否則 `rBody()` 與網格不一致 |
 | 把的七個控制點 | `HCTRL` / `HCTRL_Y` | `ATTACH_DECL.y`、`LOC.points` 中 H0/H1/HT/HL、J⑥ 與 A 自檢 |
 | 壺嘴端口斜切／方度 | `cutf()` / `squaref()` / `radf()` 末項 | 內外環共用 `cutf`；改後必跑 `node --check`（shader 與 JS 都是逐行字串拼接） | 
 | 壺嘴方向／長度／根部 | `SPOUT_DIR` / `SPOUT_LEN` / `LOC.spout` | `LOC.points` 中 S0/S1、J⑧⑨、Q 表 |
@@ -21,6 +21,10 @@
 3. **判據要跟著幾何走**：v6.7 斜切後端口環不再共面，三把「直接在 3D 量端口環」的
    舊尺子同時失真；v6.8 換成直紋放樣後，連「前三環都貼合」「環均值當端口 x」也一起失效。
    改判據時先問「這把尺子的成立假設還在嗎」，改寫並標「已過時」，**不刪斷言、不放寬閾值**。
+3f. **法源優先、自指導推進**：動手前讀 `SOUL.md` 與 `cognition/02` 的 S0–S9；
+   結尾用滿意六條 M1–M6 自審，並回寫 `cognition/06` 台帳。
+   用戶指導是法源、項目自沉澱是註釋，兩者分欄不混。
+   **文檔齊全不算滿意**；候選插件未通過自身驗收前不得寫成已交付能力。
 3e. **顯示狀態與幾何解耦**：「不展示」做成 shader 分片丟棄 + 開關，
    不要把部件從網格裡刪掉（會連動頂點數、OBJ、索引、MAE 投影口徑）。
    OBJ 跟隨顯示狀態並在頭註記寫明；按鈕追加到数组末尾不打亂既有 index 映射。
@@ -43,7 +47,7 @@
 
 ```bash
 python3 -m compileall -q src/
-python3 src/生成_单纯壶隐藏托盘版.py     # 應輸出與 index.html 相同 md5
+python3 src/生成_元认知内核版.py     # 應輸出與 index.html 相同 md5
 node --check <(sed -n '/<script>/,/<\/script>/p' index.html)  # 或用手動抽取的 _check.js
 ```
 
