@@ -1,6 +1,6 @@
 {
   "version": "v9.2",
-  "ledger_rows": 84,
+  "ledger_rows": 86,
   "candidates": 7,
   "delivered": [
     "D1"
@@ -18,7 +18,7 @@
   "D6": "由 src/lineage.py 承接",
   "selfCertified": false,
   "Q5": "恆紅",
-  "hash": "0bc4b746656a",
+  "hash": "ad4a7ad96b63",
   "drifts": [],
   "checks_detail": [
     {
@@ -141,7 +141,7 @@
   "ledger_status": {
     "closed": 14,
     "projected": 6,
-    "waived": 63,
+    "waived": 65,
     "open": 0,
     "unknown": 1
   }
