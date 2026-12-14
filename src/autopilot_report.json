@@ -14,7 +14,7 @@
   ],
   "steps_run": 9,
   "s0_input_clean": true,
-  "changelog_head": "v9.6",
+  "changelog_head": "v9.7",
   "s1_top": "D4 三視一致性校驗器",
   "s1_top_pr": "P2",
   "s1_from": "next_move.py recommend（複用，不重造）",
@@ -63,7 +63,7 @@
     "D7"
   ],
   "shared_registry": "ruler_guard.py CRITERIA / next_move.py recommend",
-  "hash": "31e044a4594b",
+  "hash": "b812c3a37ba9",
   "s1_pool": [
     {
       "id": "D4",
