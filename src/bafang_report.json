@@ -1,0 +1,240 @@
+{
+  "version": "v9.13",
+  "engine": "src/bafang.py",
+  "plugin": "八方定奪可判定觀測（非幾何修改）",
+  "facts": {
+    "decision": {
+      "word": "八方",
+      "source": "cognition/00 第 36 句用戶原話",
+      "meaning": "正八邊近方淺盤（八棱／八方對稱）",
+      "note": "定奪 ≠ 修好 ≠ 滿意 ≠ 突破；仍不改幾何"
+    },
+    "oct": {
+      "A": 0.96,
+      "B": 1.68,
+      "thick": 0.26,
+      "ring_n": 48,
+      "period": 12,
+      "edge_period": 6,
+      "period_note": "docs/05 的 6 是沿邊 8×6=48 採樣口徑；本器角度均勻 48 點的 90° 旋轉對稱週期為 12，分欄不混用",
+      "autocorr_floor": 0.97,
+      "r_max_ceiling": 1.5,
+      "formula": "r(a)=min(A/max(|cos a|,|sin a|), B/(|cos a|+|sin a|))",
+      "tray_body_ratio": 1.3,
+      "tray_body_px": [
+        468,
+        360
+      ]
+    },
+    "pixel": {
+      "front": [
+        466,
+        62
+      ],
+      "side": [
+        423,
+        59
+      ],
+      "top": [
+        352,
+        363
+      ],
+      "top_aspect": 0.9697,
+      "front_aspect": 7.5161,
+      "side_aspect": 7.1695,
+      "boat_ratio": 2.617
+    },
+    "cross": {
+      "d5_top": "#3 托碟三視幾何衝突（俯視近方、正/側扁長）",
+      "d5_pool": 1,
+      "d5_drift": 0,
+      "d5_delivered": [
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7"
+      ],
+      "ap_s1_no_auto": false,
+      "ap_steps": 9,
+      "ap_M_true": 4,
+      "ap_M_total": 6
+    },
+    "ledger_line": "| 3 | 托碟三視幾何衝突（俯視近方、正/側扁長） | **已立項 八方（v9.13）** | P4 | 用戶第 36 句「八方」選定形制方向；正八邊近方淺盤 A=0.96/B=1.68／厚 0.26；幾何未改，不算修好 |",
+    "sources": [
+      "docs/05_TEA01形制对齐报告.md",
+      "docs/07_比例核对报告.md",
+      "cognition/06_未修改项台账.md",
+      "cognition/00_用户指导逐句谱系.md"
+    ]
+  },
+  "layer": {
+    "version": "v9.13",
+    "plugin": "八方定奪可判定觀測（非幾何修改、非插件）",
+    "decision": {
+      "word": "八方",
+      "source": "cognition/00 第 36 句用戶原話",
+      "meaning": "正八邊近方淺盤（八棱／八方對稱）",
+      "note": "定奪 ≠ 修好 ≠ 滿意 ≠ 突破；仍不改幾何"
+    },
+    "oct": {
+      "A": 0.96,
+      "B": 1.68,
+      "thick": 0.26,
+      "ring_n": 48,
+      "period": 12,
+      "edge_period": 6,
+      "period_note": "docs/05 的 6 是沿邊 8×6=48 採樣口徑；本器角度均勻 48 點的 90° 旋轉對稱週期為 12，分欄不混用",
+      "autocorr_floor": 0.97,
+      "r_max_ceiling": 1.5,
+      "formula": "r(a)=min(A/max(|cos a|,|sin a|), B/(|cos a|+|sin a|))",
+      "tray_body_ratio": 1.3,
+      "tray_body_px": [
+        468,
+        360
+      ]
+    },
+    "pixel": {
+      "front": [
+        466,
+        62
+      ],
+      "side": [
+        423,
+        59
+      ],
+      "top": [
+        352,
+        363
+      ],
+      "top_aspect": 0.9697,
+      "front_aspect": 7.5161,
+      "side_aspect": 7.1695,
+      "boat_ratio": 2.617
+    },
+    "cross": {
+      "d5_top": "#3 托碟三視幾何衝突（俯視近方、正/側扁長）",
+      "d5_pool": 1,
+      "d5_drift": 0,
+      "d5_delivered": [
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7"
+      ],
+      "ap_s1_no_auto": false,
+      "ap_steps": 9,
+      "ap_M_true": 4,
+      "ap_M_total": 6
+    },
+    "ledger_line": "| 3 | 托碟三視幾何衝突（俯視近方、正/側扁長） | **已立項 八方（v9.13）** | P4 | 用戶第 36 句「八方」選定形制方向；正八邊近方淺盤 A=0.96/B=1.68／厚 0.26；幾何未改，不算修好 |",
+    "verdict": "已定奪八方 · 幾何未改 · 不算修好",
+    "rule": "不創作、不引原句、不排詩字、不改幾何、不放寬判據",
+    "accept": "八方解析式指紋可算，且與扁舟／三套像素互斥關係照列",
+    "cite": "三份資料只作語彙與次序參照，不引原句、不排詩字",
+    "selfCertified": false
+  },
+  "T": {
+    "T1": true,
+    "T2": true,
+    "T3": true,
+    "T4": true,
+    "T5": true,
+    "T6": true,
+    "T7": true
+  },
+  "mode_BF": "把 docs/05 沿邊 8×6=48 的「週期 6」直接套到角度均勻 48 點解析外環，自相關 -0.925 假紅 → 認出 90° 旋轉對稱週期實為 12（口徑混用），兩口徑分欄照列（改尺子不改判據）",
+  "A": "43→47",
+  "J": "34/35→37/38",
+  "falsifier": "7/7",
+  "checks": [
+    {
+      "name": "否定用戶定奪（八方改回扁舟）",
+      "blocked": true,
+      "bad": [
+        2,
+        2,
+        2
+      ],
+      "J": "37/38",
+      "err": null
+    },
+    {
+      "name": "抹掉八方解析式參數 A/B",
+      "blocked": true,
+      "bad": [
+        1,
+        1,
+        1
+      ],
+      "J": "37/38",
+      "err": null
+    },
+    {
+      "name": "恆真斷言注入（判據自己壞掉）",
+      "blocked": true,
+      "bad": [
+        5,
+        5,
+        5
+      ],
+      "J": "37/38",
+      "err": null
+    },
+    {
+      "name": "拿部件投影混進八方外環（口徑混用）",
+      "blocked": true,
+      "bad": [
+        1,
+        1,
+        1
+      ],
+      "J": "37/38",
+      "err": null
+    },
+    {
+      "name": "把定奪冒充已修",
+      "blocked": true,
+      "bad": [
+        1,
+        1,
+        1
+      ],
+      "J": "37/38",
+      "err": null
+    },
+    {
+      "name": "引三份資料原句",
+      "blocked": true,
+      "bad": [
+        0,
+        1,
+        0
+      ],
+      "J": "37/38",
+      "err": null
+    },
+    {
+      "name": "誠實綠放行（正常檔）",
+      "blocked": true,
+      "bad": [
+        0,
+        0,
+        0
+      ],
+      "J": "37/38",
+      "err": null
+    }
+  ],
+  "geometry_untouched": true,
+  "E_layout_untouched": true,
+  "node_check": 0,
+  "already_applied": true,
+  "preview": "src/bafang_preview.html",
+  "hash": "965545e893a9"
+}

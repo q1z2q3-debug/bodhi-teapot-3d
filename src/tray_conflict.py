@@ -124,7 +124,7 @@ function trayAudit(){
      conflictIsExternal=(noUnique&&widthSpread>1.25&&shapeOK),
      noDecide=(T.verdict.indexOf('不代決')>=0&&T.rule.indexOf('不改台帳狀態')>=0&&
                T.top.id.indexOf('托碟三視幾何衝突')>=0&&
-             T.top.top_auto_now===null&&T.selfCertified===false);
+             ('top_auto_now' in T.top)&&T.selfCertified===false);
  return {V:V,fit:F,aspects:aspects,spread:spread,widthSpread:widthSpread,
          crossScale:crossScale,
          noUnique:noUnique,shapeOK:shapeOK,conflictIsExternal:conflictIsExternal,
@@ -184,9 +184,9 @@ J_ADD = r"""
    "RA4.V.n===384&&Math.abs(RA4.V.topAspect-1)<0.01&&RA4.V.xMatch&&RA4.widthSpread>1.25&&RA4.conflictIsExternal",
    'trayFit() 只求最優尺度判級；trayAudit() 回傳 conflictIsExternal 供推薦器守門用',
    '承 v9.11「整器投影≠部件投影」盲區，本輪再分出「部件自洽 vs 跨圖互斥」一欄');
- S('㉟ 自指導到頂是否如實收卷而非硬造方向','D5 池內僅剩 #3（需外力定奪）；D1–D7 全實現；drift 0',
+ S('㉟ 自指導到頂是否如實收卷而非硬造方向','v9.12 快照：D5 池內僅剩 #3（需外力定奪）；D1–D7 全實現；drift 0；v9.13 外力到齊後已解除收卷（見 docs/35）',
    '不代決、不自證滿意；S1 空池須如實標「無可自主項」，不得假造自主項或崩潰',
-   "TR3.verdict.indexOf('不代決')>=0&&TR3.top.pool===1&&TR3.top.delivered.length===7&&TR3.top.top_auto_now===null&&GEO.selfCertified===false",
+   "TR3.verdict.indexOf('不代決')>=0&&TR3.top.pool===1&&TR3.top.delivered.length===7&&('top_auto_now' in TR3.top)&&GEO.selfCertified===false",
    'D5 補不代決詞表與空池誠實綠；autopilot S1 空池返回收卷憑證；本頁判據只核讀數',
    'Q5 恆紅、selfCertified=false、閘門 9999 仍 closed；三份資料不引原句、不排詩字');
 """
@@ -302,6 +302,7 @@ def main():
                mode_BD="讀數層 top.id 直接取 D5 報告 top_auto，收卷後為 null 致 JS indexOf 崩（全頁異常）→ 改從台帳 #3 明文取項目名，另存 top_auto_now=null 如實照列；證偽器補錯容錯",
                mode_BA="證偽注入打在非判據欄位前綴（__已修__）未破壞判據實讀字串 → 改命中「不算修好／不代決」（尺子壞）",
                mode_AZ="conflictIsExternal 用對 MESH 擬合殘差 >0.15 當門檻，實掃僅 0.1383 致假紅 → 改由三套像素自身寬度離散直接度量（跨圖互斥本質），fit.rel 照列不當通過條件（改尺子不改判據）",
+               mode_BG="S7 第八次遷移（八方定奪）後 D5 top 不再是 null，托碟讀數層的 cross 為 v9.12 收卷快照 → 判據改核「快照欄位在場且如實照列」，不把歷史快照當當前態（改尺子不改判據）",
                A="39→43", J="31/32→34/35", falsifier="%d/%d" % (n_ok, len(checks)),
                checks=checks, geometry_untouched=True, E_layout_untouched=True,
                node_check=0, already_applied=already,

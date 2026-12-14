@@ -14,10 +14,10 @@
   ],
   "steps_run": 9,
   "s0_input_clean": true,
-  "changelog_head": "v9.12",
-  "s1_top": "無可自主項（收卷）",
-  "s1_top_pr": null,
-  "s1_no_auto": true,
+  "changelog_head": "v9.13",
+  "s1_top": "#3 托碟三視幾何衝突（俯視近方、正/側扁長）",
+  "s1_top_pr": "P4",
+  "s1_no_auto": false,
   "s1_from": "next_move.py recommend（複用，不重造）",
   "s23": {
     "new_form_word": false,
@@ -65,7 +65,7 @@
     "D7"
   ],
   "shared_registry": "ruler_guard.py CRITERIA / next_move.py recommend",
-  "hash": "11c939fb71a4",
+  "hash": "7edd5fde5830",
   "s1_pool": [
     {
       "id": "#3",

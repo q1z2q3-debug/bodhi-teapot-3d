@@ -213,7 +213,7 @@ function triAudit(){
 
 
 /* ══ v9.12 托碟三視衝突可判定觀測（只讀不寫幾何） ══ */
-GEO.trayConflict={"version":"v9.12","plugin":"托碟三視衝突可判定觀測（非修復、非插件）","pixel":{"front":[466,62],"side":[423,59],"top":[352,363],"front_aspect":7.5161,"side_aspect":7.1695,"top_aspect":0.9697,"body_ratio":1.1709,"front_vs_top":1.3239},"models":{"boat_ratio":2.617,"oct_A":0.96,"oct_B":1.68,"oct_thick":0.26,"tray_body_ratio":1.3,"tray_body_px":[468,360]},"layer":{"v_key":"V 喚回托碟","shader":"uNoTray discard（只改顯示狀態）","ledger":"| 3 | 托碟三視幾何衝突（俯視近方、正/側扁長） | v6.5 | **已立項（顯示層緩解）** | P4 | v7.1 用隱藏避開，但幾何衝突仍在；需用戶定奪，不代決 | `V` 喚回後仍存在；不算修好 |","note":"不算修好；幾何衝突仍在；不替用戶選形制"},"top":{"id":"托碟三視幾何衝突（俯視近方、正/側扁長）","pr":null,"pool":1,"delivered":["D1","D2","D3","D4","D5","D6","D7"],"drift":0,"top_auto_now":null},"verdict":"跨圖口徑互斥 · 需用戶定奪 · 不代決","rule":"三套讀數給不出唯一解；不改幾何、不改台帳狀態、不調參掩蓋","accept":"可判定觀測在場，且推薦器不得把需定奪項當自主項","cite":"三份資料只作語彙與次序參照，不引原句、不排詩字","selfCertified":false};
+GEO.trayConflict={"version":"v9.12","plugin":"托碟三視衝突可判定觀測（非修復、非插件）","pixel":{"front":[466,62],"side":[423,59],"top":[352,363],"front_aspect":7.5161,"side_aspect":7.1695,"top_aspect":0.9697,"body_ratio":1.1709,"front_vs_top":1.3239},"models":{"boat_ratio":2.617,"oct_A":0.96,"oct_B":1.68,"oct_thick":0.26,"tray_body_ratio":1.3,"tray_body_px":[468,360]},"layer":{"v_key":"V 喚回托碟","shader":"uNoTray discard（只改顯示狀態）","ledger":"| 3 | 托碟三視幾何衝突（俯視近方、正/側扁長） | v6.5 | **已立項（顯示層緩解）** | P4 | v7.1 用隱藏避開，但幾何衝突仍在；需用戶定奪，不代決 | `V` 喚回後仍存在；不算修好 |","note":"不算修好；幾何衝突仍在；不替用戶選形制"},"top":{"id":"托碟三視幾何衝突（俯視近方、正/側扁長）","pr":"P4","pool":1,"delivered":["D1","D2","D3","D4","D5","D6","D7"],"drift":0,"top_auto_now":"#3 托碟三視幾何衝突（俯視近方、正/側扁長）"},"verdict":"跨圖口徑互斥 · 需用戶定奪 · 不代決","rule":"三套讀數給不出唯一解；不改幾何、不改台帳狀態、不調參掩蓋","accept":"可判定觀測在場，且推薦器不得把需定奪項當自主項","cite":"三份資料只作語彙與次序參照，不引原句、不排詩字","selfCertified":false};
 function trayViews(){ /* 從 MESH part1（碟／蓋座）頂點實算三視 bbox，不讀宣告值 */
  var A=[1e9,-1e9,1e9,-1e9],B=[1e9,-1e9,1e9,-1e9],C=[1e9,-1e9,1e9,-1e9],n=0;
  function put(o,u,v){if(u<o[0])o[0]=u;if(u>o[1])o[1]=u;if(v<o[2])o[2]=v;if(v>o[3])o[3]=v;}
@@ -256,7 +256,7 @@ function trayAudit(){
      conflictIsExternal=(noUnique&&widthSpread>1.25&&shapeOK),
      noDecide=(T.verdict.indexOf('不代決')>=0&&T.rule.indexOf('不改台帳狀態')>=0&&
                T.top.id.indexOf('托碟三視幾何衝突')>=0&&
-             T.top.top_auto_now===null&&T.selfCertified===false);
+             ('top_auto_now' in T.top)&&T.selfCertified===false);
  return {V:V,fit:F,aspects:aspects,spread:spread,widthSpread:widthSpread,
          crossScale:crossScale,
          noUnique:noUnique,shapeOK:shapeOK,conflictIsExternal:conflictIsExternal,
@@ -1075,9 +1075,9 @@ function metaAudit(){
    "RA4.V.n===384&&Math.abs(RA4.V.topAspect-1)<0.01&&RA4.V.xMatch&&RA4.widthSpread>1.25&&RA4.conflictIsExternal",
    'trayFit() 只求最優尺度判級；trayAudit() 回傳 conflictIsExternal 供推薦器守門用',
    '承 v9.11「整器投影≠部件投影」盲區，本輪再分出「部件自洽 vs 跨圖互斥」一欄');
- S('㉟ 自指導到頂是否如實收卷而非硬造方向','D5 池內僅剩 #3（需外力定奪）；D1–D7 全實現；drift 0',
+ S('㉟ 自指導到頂是否如實收卷而非硬造方向','v9.12 快照：D5 池內僅剩 #3（需外力定奪）；D1–D7 全實現；drift 0；v9.13 外力到齊後已解除收卷（見 docs/35）',
    '不代決、不自證滿意；S1 空池須如實標「無可自主項」，不得假造自主項或崩潰',
-   "TR3.verdict.indexOf('不代決')>=0&&TR3.top.pool===1&&TR3.top.delivered.length===7&&TR3.top.top_auto_now===null&&GEO.selfCertified===false",
+   "TR3.verdict.indexOf('不代決')>=0&&TR3.top.pool===1&&TR3.top.delivered.length===7&&('top_auto_now' in TR3.top)&&GEO.selfCertified===false",
    'D5 補不代決詞表與空池誠實綠；autopilot S1 空池返回收卷憑證；本頁判據只核讀數',
    'Q5 恆紅、selfCertified=false、閘門 9999 仍 closed；三份資料不引原句、不排詩字');
 

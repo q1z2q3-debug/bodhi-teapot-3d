@@ -41,7 +41,7 @@
     },
     "top": {
       "id": "托碟三視幾何衝突（俯視近方、正/側扁長）",
-      "pr": null,
+      "pr": "P4",
       "pool": 1,
       "delivered": [
         "D1",
@@ -53,7 +53,7 @@
         "D7"
       ],
       "drift": 0,
-      "top_auto_now": null
+      "top_auto_now": "#3 托碟三視幾何衝突（俯視近方、正/側扁長）"
     },
     "sources": [
       "docs/07_比例核对报告.md",
@@ -103,7 +103,7 @@
     },
     "top": {
       "id": "托碟三視幾何衝突（俯視近方、正/側扁長）",
-      "pr": null,
+      "pr": "P4",
       "pool": 1,
       "delivered": [
         "D1",
@@ -115,7 +115,7 @@
         "D7"
       ],
       "drift": 0,
-      "top_auto_now": null
+      "top_auto_now": "#3 托碟三視幾何衝突（俯視近方、正/側扁長）"
     },
     "verdict": "跨圖口徑互斥 · 需用戶定奪 · 不代決",
     "rule": "三套讀數給不出唯一解；不改幾何、不改台帳狀態、不調參掩蓋",
@@ -136,6 +136,7 @@
   "mode_BD": "讀數層 top.id 直接取 D5 報告 top_auto，收卷後為 null 致 JS indexOf 崩（全頁異常）→ 改從台帳 #3 明文取項目名，另存 top_auto_now=null 如實照列；證偽器補錯容錯",
   "mode_BA": "證偽注入打在非判據欄位前綴（__已修__）未破壞判據實讀字串 → 改命中「不算修好／不代決」（尺子壞）",
   "mode_AZ": "conflictIsExternal 用對 MESH 擬合殘差 >0.15 當門檻，實掃僅 0.1383 致假紅 → 改由三套像素自身寬度離散直接度量（跨圖互斥本質），fit.rel 照列不當通過條件（改尺子不改判據）",
+  "mode_BG": "S7 第八次遷移（八方定奪）後 D5 top 不再是 null，托碟讀數層的 cross 為 v9.12 收卷快照 → 判據改核「快照欄位在場且如實照列」，不把歷史快照當當前態（改尺子不改判據）",
   "A": "39→43",
   "J": "31/32→34/35",
   "falsifier": "7/7",
@@ -223,5 +224,5 @@
   "node_check": 0,
   "already_applied": true,
   "preview": "src/tray_conflict_preview.html",
-  "hash": "7a609e4c2033"
+  "hash": "85f83a9e6d2f"
 }

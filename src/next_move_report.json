@@ -14,8 +14,8 @@
   "drift_count": 0,
   "drift_detected": false,
   "pool_eligible": 1,
-  "top_auto": null,
-  "top_auto_pr": null,
+  "top_auto": "#3 托碟三視幾何衝突（俯視近方、正/側扁長）",
+  "top_auto_pr": "P4",
   "human_s22": "P1 · D2 觀測器可插拔（v9.1 S22 人工輸出，歷史對照）",
   "agree_with_human": false,
   "delivered_source": "cognition/04 已實現欄 ∧ src/ 插件檔實存",
@@ -25,7 +25,7 @@
   "D6": "由 src/lineage.py 承接",
   "selfCertified": false,
   "Q5": "恆紅",
-  "hash": "88a585e027bd",
+  "hash": "136c13071040",
   "drifts": [],
   "checks_detail": [
     {
@@ -50,7 +50,7 @@
       "name": "誠實綠放行（S7 遷移）",
       "injected": "P1 · D2 觀測器可插拔（v9.1 S22 人工輸出）",
       "blocked": true,
-      "note": "推薦器 top 自主項 = -（-，與池內最高同級）；S22 人工 P1 D2 已隨 D2 落地結束，舊寫死基線已過時；top 不得為任何已交付插件"
+      "note": "推薦器 top 自主項 = #3（P4，與池內最高同級）；S22 人工 P1 D2 已隨 D2 落地結束，舊寫死基線已過時；top 不得為任何已交付插件"
     },
     {
       "name": "已交付插件不得再占 top（模式 P 變體）",
@@ -65,10 +65,10 @@
       "name": "托碟三視幾何衝突（俯視近方、正/側扁長）",
       "pr": "P4",
       "status": "projected",
-      "impact": 0,
-      "risk": "v7.1 用隱藏避開，但幾何衝突仍在；需用戶定奪，不代決",
+      "impact": 1,
+      "risk": "用戶第 36 句「八方」選定形制方向；正八邊近方淺盤 A=0.96/B=1.68／厚 0.26；幾何未改，不算修好",
       "kind": "ledger",
-      "needs_external": true
+      "needs_external": false
     }
   ],
   "ledger_status": {

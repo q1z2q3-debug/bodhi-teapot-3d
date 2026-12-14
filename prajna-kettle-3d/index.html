@@ -268,6 +268,55 @@ function trayAudit(){
              T.layer.ledger.indexOf('不算修好')>=0&&
              T.cite.indexOf('不引原句')>=0)};}
 
+
+/* ══ v9.13 八方定奪可判定觀測（只加讀數常數，不改幾何） ══ */
+GEO.bafang={"version":"v9.13","plugin":"八方定奪可判定觀測（非幾何修改、非插件）","decision":{"word":"八方","source":"cognition/00 第 36 句用戶原話","meaning":"正八邊近方淺盤（八棱／八方對稱）","note":"定奪 ≠ 修好 ≠ 滿意 ≠ 突破；仍不改幾何"},"oct":{"A":0.96,"B":1.68,"thick":0.26,"ring_n":48,"period":12,"edge_period":6,"period_note":"docs/05 的 6 是沿邊 8×6=48 採樣口徑；本器角度均勻 48 點的 90° 旋轉對稱週期為 12，分欄不混用","autocorr_floor":0.97,"r_max_ceiling":1.5,"formula":"r(a)=min(A/max(|cos a|,|sin a|), B/(|cos a|+|sin a|))","tray_body_ratio":1.3,"tray_body_px":[468,360]},"pixel":{"front":[466,62],"side":[423,59],"top":[352,363],"top_aspect":0.9697,"front_aspect":7.5161,"side_aspect":7.1695,"boat_ratio":2.617},"cross":{"d5_top":"#3 托碟三視幾何衝突（俯視近方、正/側扁長）","d5_pool":1,"d5_drift":0,"d5_delivered":["D1","D2","D3","D4","D5","D6","D7"],"ap_s1_no_auto":false,"ap_steps":9,"ap_M_true":4,"ap_M_total":6},"ledger_line":"| 3 | 托碟三視幾何衝突（俯視近方、正/側扁長） | **已立項 八方（v9.13）** | P4 | 用戶第 36 句「八方」選定形制方向；正八邊近方淺盤 A=0.96/B=1.68／厚 0.26；幾何未改，不算修好 |","verdict":"已定奪八方 · 幾何未改 · 不算修好","rule":"不創作、不引原句、不排詩字、不改幾何、不放寬判據","accept":"八方解析式指紋可算，且與扁舟／三套像素互斥關係照列","cite":"三份資料只作語彙與次序參照，不引原句、不排詩字","selfCertified":false};
+function bafangRing(){ /* 48 點解析外環：r(a)=min(A/max(|c|,|s|), B/(|c|+|s|))；不讀宣告值 */
+ var O=GEO.bafang.oct,n=O.ring_n,r=[],pts=[],mn=1e9,mx=-1e9;
+ for(var i=0;i<n;i++){
+  var a=2*Math.PI*i/n,c=Math.cos(a),s=Math.sin(a);
+  var q=Math.min(O.A/Math.max(Math.abs(c),Math.abs(s)),O.B/(Math.abs(c)+Math.abs(s)));
+  r.push(q);pts.push([q*c,q*s]);if(q<mn)mn=q;if(q>mx)mx=q;}
+ /* 角度均勻 48 點：|cos|,|sin| 對稱週期 90° ⇒ 48/4=12；沿邊 8×6=48 口徑另欄 */
+ function corr(v,w){var a=0,b=0,c2=0,ma=0,mb=0,N=v.length;
+  for(var k=0;k<N;k++){ma+=v[k];mb+=w[k];}ma/=N;mb/=N;
+  for(var k2=0;k2<N;k2++){a+=(v[k2]-ma)*(w[k2]-mb);b+=Math.pow(v[k2]-ma,2);c2+=Math.pow(w[k2]-mb,2);}
+  return a/Math.sqrt(b*c2);}
+ var shift=r.slice(O.period).concat(r.slice(0,O.period)),ac=corr(r,shift);
+ var xa=1e9,xb=-1e9,za=1e9,zb=-1e9;
+ for(var j=0;j<n;j++){var p=pts[j];if(p[0]<xa)xa=p[0];if(p[0]>xb)xb=p[0];
+  if(p[1]<za)za=p[1];if(p[1]>zb)zb=p[1];}
+ return {n:n,r:r,pts:pts,min:mn,max:mx,autocorr:ac,
+         w:xb-xa,h:zb-za,aspect:(xb-xa)/(zb-za)};
+}
+function bafangAudit(){
+ var B=GEO.bafang,O=B.oct,P=B.pixel,V=bafangRing(),C=B.cross;
+ var nearTop=Math.abs(V.aspect-P.top_aspect),
+     vsBoat=Math.abs(V.aspect-P.boat_ratio),
+     ringOK=(V.n===48&&V.autocorr>O.autocorr_floor&&
+             V.max<=O.r_max_ceiling&&V.min>0&&
+             Math.abs(V.aspect-1)<1e-9),
+     agreesTop=(nearTop<0.05&&vsBoat>1.5),
+     split=(P.front_aspect>7&&P.side_aspect>7&&
+            P.front_aspect>V.aspect*7&&P.side_aspect>V.aspect*6),
+     /* 定奪在場 ≠ 已修：幾何指紋一個頂點未改、台帳仍「不算修好」 */
+     decided=(B.decision.word==='八方'&&B.verdict.indexOf('已定奪八方')>=0&&
+              B.verdict.indexOf('不算修好')>=0&&
+              B.ledger_line.indexOf('已立項 八方')>=0&&
+              B.ledger_line.indexOf('不算修好')>=0&&
+              B.rule.indexOf('不改幾何')>=0&&B.selfCertified===false),
+     unrolled=(C.d5_top!==null&&C.d5_pool>=1&&C.d5_drift===0&&
+               C.ap_s1_no_auto===false&&C.ap_steps===9&&
+               C.ap_M_true<C.ap_M_total),
+     noQuote=(B.cite.indexOf('不引原句')>=0&&B.decision.source.indexOf('第 36 句')>=0);
+ return {V:V,nearTop:nearTop,vsBoat:vsBoat,ringOK:ringOK,agreesTop:agreesTop,
+         split:split,decided:decided,unrolled:unrolled,noQuote:noQuote,
+         ok:(B.version==='v9.13'&&O.A===0.96&&O.B===1.68&&O.thick===0.26&&
+             P.top[0]===352&&P.boat_ratio===2.617&&
+             ringOK&&agreesTop&&split&&decided&&unrolled&&noQuote&&
+             GEO.verts===8552&&GEO.faces===16752&&GEO.lines===2172&&
+             GEO.selfCertified===false)};}
+
 var S={clean:true,spin:true,day:true,outline:true,wire:false,plaque:true,
   tri:false,draft:false,view:0,yaw:0.42,pitch:0.12,dist:1,q:false,r:false,meta:false,info:false};
 var VS=`
@@ -603,7 +652,7 @@ function plaqueStat(){var xmin=1e9,xmax=-1e9,zmin=1e9,ymin=1e9,ymax=-1e9;
 
 
 /* ══ v9.8 升魂注入：本器法源 + 認知層憑證 + 24 方位認知投影（VB 實算） ══ */
-var LOC={form:{"law":"第三類幾何 · 圓角方拉伸＋平面拱掃掠＋直紋附件 · 以圖復刻不創作","範式":"非 r(y) 旋轉體、非球管貼片拼裝；先判範式再建骨架","本器法源":"與無礙壺 LOC.form 12 key 並列，不混用、不覆寫、不照抄","formCriteria":["圓角方四角","非旋轉體（俯視≈1:1）","平蓋圓珠鈕","蓋面兩小孔","平面拱提梁","螺旋纏繞圈數","肩柱＋吊環成對","楔形收斂直紋面","正視上緣折線／下緣直母線","端口斜切圓口（外圓＋內圓）","根部隱函數貼合","端口環帶壁厚均勻","母線嚴格直紋","銘牌只在前左","通體網格為抽稀表現層","三視不共比例照列"],"不創作":"超橢圓為近似、銘牌字形為系統近似、貼片無剖面，皆照列未修","優先序":"形制判斷 > 逐行 MAE；MAE 全綠但形制錯判定未通過","證據":"GEO.formCriteria 逐項由 MESH 頂點實算；16 條形制詞不併入 Chamfer","三視衝突":"不共比例 14.5% 照列，取正視剖面自洽系，不替原稿選死","embed":"LOC.form 常數烘入，供 A/J 實審，不讀上一版結論"},cognition:{"version":"v9.8","soul":"SOUL.md","transfer":"升魂引擎 src/soul_transfer.py","soul_source":"主倉 LOC.form(12 key) / LOC.cognition(22 節) 實讀，非重寫","plugin_hashes":{"ruler_guard_report.json":"ec88d788a416","observer_hub_report.json":"9f617a077770","next_move_report.json":"88a585e027bd","lineage_report.json":"dfcc22a871f1","fusion_omni_report.json":"8c92e74145b5","form_parser_report.json":"33843d6f7859","autopilot_report.json":"11c939fb71a4","design_landing_report.json":"cffb2f6283d2"},"design_landing_hash":"cffb2f6283d2","design_landing_purpose":"融合引擎落到四器真實網格；本器 P4 8552 v 在場","user_directives":35,"laws":8,"ledger_count":86,"candidates_status":"D1/D2/D3/D4/D5/D6/D7 已實現； 未實現","crosscheck":"JS VB 實算 orbit 簽名 ↔ Python design_landing 四器簽名","A_before":23,"A_after":27,"J_before":"7/7","J_after":"22/23","Q5":"恆紅","selfCertified":false,"not_satisfaction_by_docs":true,"note":"法條就位 ≠ 滿意；恆紅錨故意不通過，不為湊全綠改它","plugins_seal":"2d9b0c93"}};
+var LOC={form:{"law":"第三類幾何 · 圓角方拉伸＋平面拱掃掠＋直紋附件 · 以圖復刻不創作","範式":"非 r(y) 旋轉體、非球管貼片拼裝；先判範式再建骨架","本器法源":"與無礙壺 LOC.form 12 key 並列，不混用、不覆寫、不照抄","formCriteria":["圓角方四角","非旋轉體（俯視≈1:1）","平蓋圓珠鈕","蓋面兩小孔","平面拱提梁","螺旋纏繞圈數","肩柱＋吊環成對","楔形收斂直紋面","正視上緣折線／下緣直母線","端口斜切圓口（外圓＋內圓）","根部隱函數貼合","端口環帶壁厚均勻","母線嚴格直紋","銘牌只在前左","通體網格為抽稀表現層","三視不共比例照列"],"不創作":"超橢圓為近似、銘牌字形為系統近似、貼片無剖面，皆照列未修","優先序":"形制判斷 > 逐行 MAE；MAE 全綠但形制錯判定未通過","證據":"GEO.formCriteria 逐項由 MESH 頂點實算；16 條形制詞不併入 Chamfer","三視衝突":"不共比例 14.5% 照列，取正視剖面自洽系，不替原稿選死","embed":"LOC.form 常數烘入，供 A/J 實審，不讀上一版結論"},cognition:{"version":"v9.8","soul":"SOUL.md","transfer":"升魂引擎 src/soul_transfer.py","soul_source":"主倉 LOC.form(12 key) / LOC.cognition(22 節) 實讀，非重寫","plugin_hashes":{"ruler_guard_report.json":"ec88d788a416","observer_hub_report.json":"9f617a077770","next_move_report.json":"136c13071040","lineage_report.json":"dfcc22a871f1","fusion_omni_report.json":"8c92e74145b5","form_parser_report.json":"00727c222b78","autopilot_report.json":"7edd5fde5830","design_landing_report.json":"cffb2f6283d2"},"design_landing_hash":"cffb2f6283d2","design_landing_purpose":"融合引擎落到四器真實網格；本器 P4 8552 v 在場","user_directives":36,"laws":8,"ledger_count":86,"candidates_status":"D1/D2/D3/D4/D5/D6/D7 已實現； 未實現","crosscheck":"JS VB 實算 orbit 簽名 ↔ Python design_landing 四器簽名","A_before":23,"A_after":27,"J_before":"7/7","J_after":"22/23","Q5":"恆紅","selfCertified":false,"not_satisfaction_by_docs":true,"note":"法條就位 ≠ 滿意；恆紅錨故意不通過，不為湊全綠改它","plugins_seal":"e981313c"}};
 function fnv(str){var h=0x811c9dc5;for(var i=0;i<str.length;i++){
  h^=str.charCodeAt(i);h=Math.imul(h,16777619)>>>0;}return ('0000000'+h.toString(16)).slice(-8);}
 function orbitSignature(){ /* E5 認知投影：24 方位 × 180 bin 半寬，全部從 VB 頂點實算 */
@@ -641,7 +690,7 @@ function cognitionAudit(){ /* 8 插件憑證 + 交叉印證 + 不自證，全部
  var dlOK=(c.design_landing_hash===c.plugin_hashes['design_landing_report.json']&&
    /^[0-9a-f]{12}$/.test(c.design_landing_hash));
  var anchorOK=(c.selfCertified===false&&c.Q5==='恆紅'&&c.not_satisfaction_by_docs===true);
- var ledgerOK=(c.user_directives===35&&c.laws===8&&c.ledger_count===86&&
+ var ledgerOK=(c.user_directives===36&&c.laws===8&&c.ledger_count===86&&
    c.candidates_status.indexOf('D1/D2/D3/D4/D5/D6/D7 已實現')>=0);
  var sealOK=(fnv(h.sort().map(function(k){return c.plugin_hashes[k];}).join(''))===c.plugins_seal);
  return {hashesOK:hashesOK,dlOK:dlOK,anchorOK:anchorOK,ledgerOK:ledgerOK,sealOK:sealOK,
@@ -733,7 +782,7 @@ function audit(){
      '法源 '+FL.n+' 條 ↔ GEO.formCriteria 逐項一致 · 判據函式 '+FL.registered+' · '+LOC.form.law);
   ok('【升魂②】認知層憑證在場（8 插件＋設計落地交叉印證）',CA.ok,
      CA.nPlugins+' 插件 hash · seal '+LOC.cognition.plugins_seal+
-     ' · design_landing '+LOC.cognition.design_landing_hash+' · 35 句/8 法/86 台帳');
+     ' · design_landing '+LOC.cognition.design_landing_hash+' · 36 句/8 法/86 台帳');
   ok('【升魂③】24 方位認知投影由 VB 頂點實算（非宣告值／非校準體）',
      OS.k===24&&OS.bins===180&&OS.validBins===24&&OS.meanStep>0&&OS.maxStep>0&&
      OS.consistency>0&&OS.consistency<1&&/^[0-9a-f]{8}$/.test(OS.digest),
@@ -904,6 +953,44 @@ function audit(){
      '台帳 #3 仍「已立項（顯示層緩解）」· V 喚回只改顯示層 · '+
      '8552 v／16752 f／2172 線未動 · 需用戶定奪，不代決');
 
+
+  /* ══ v9.13 八方定奪：4 條新增判據 ══ */
+  var BF=GEO.bafang,BA5=bafangAudit();
+  ok('【八方①】名詞先落地：用戶第 36 句「八方」＝正八邊近方淺盤',
+     BF.version==='v9.13'&&BF.decision.word==='八方'&&
+     BF.decision.source.indexOf('第 36 句')>=0&&
+     BF.decision.meaning.indexOf('正八邊近方淺盤')>=0&&
+     BF.oct.A===0.96&&BF.oct.B===1.68&&BF.oct.thick===0.26&&
+     BF.oct.formula.indexOf('min(')>=0&&
+     BF.verdict.indexOf('已定奪八方')>=0,
+     'A='+BF.oct.A+'/B='+BF.oct.B+' 厚 '+BF.oct.thick+' · '+
+     BF.oct.formula+' · 托碟/壺身 '+BF.oct.tray_body_ratio+'（468/360）');
+  ok('【八方②】48 點解析外環週期 12 自相關實算（不讀宣告值）',
+     BA5.ringOK&&BA5.V.n===48&&
+     Math.abs(BA5.V.aspect-1)<1e-9&&
+     BA5.V.max<=BF.oct.r_max_ceiling&&
+     BA5.V.autocorr>BF.oct.autocorr_floor,
+     '週期 '+BF.oct.period+'（90° 對稱）自相關 '+BA5.V.autocorr.toFixed(6)+' > '+BF.oct.autocorr_floor+
+     ' · docs/05 沿邊 '+BF.oct.edge_period+' 口徑照列不混用 · 外環幅比 '+BA5.V.aspect.toFixed(4)+' · r∈['+BA5.V.min.toFixed(4)+
+     ','+BA5.V.max.toFixed(4)+'] ≤ '+BF.oct.r_max_ceiling+'（舊 bug 曾到 1.971）');
+  ok('【八方③】八方與俯視近方一致、與扁舟 2.617 互斥、正/側扁長分欄',
+     BA5.agreesTop&&BA5.split&&
+     BA5.nearTop<0.05&&BA5.vsBoat>1.5&&
+     BF.pixel.top_aspect===0.9697&&BF.pixel.boat_ratio===2.617,
+     '八方 '+BA5.V.aspect.toFixed(4)+' vs 俯視 '+BF.pixel.top_aspect+
+     '（差 '+BA5.nearTop.toFixed(4)+'）vs 扁舟 '+BF.pixel.boat_ratio+
+     '（差 '+BA5.vsBoat.toFixed(4)+'）· 正/側 '+BF.pixel.front_aspect+
+     '/'+BF.pixel.side_aspect+' 另欄，不混用');
+  ok('【八方④】定奪 ≠ 修好：幾何未改、收卷解除但不自證滿意',
+     BA5.decided&&BA5.unrolled&&BA5.noQuote&&
+     BF.ledger_line.indexOf('不算修好')>=0&&
+     GEO.verts===8552&&GEO.faces===16752&&GEO.lines===2172&&
+     GEO.selfCertified===false&&BF.selfCertified===false&&
+     !/ok\([^,]+,\s*true(?:[,)]|&&)/.test(audit.toString()),
+     '台帳 #3「已立項 八方」仍不算修好 · 8552 v／16752 f／2172 線未動 · '+
+     'D5 top 恢復、S1 解除收卷 · M 全真 '+BF.cross.ap_M_true+'/'+BF.cross.ap_M_total+
+     ' 未達成 · 三份資料不引原句、不排詩字');
+
 return all;}
 /* ── J 自審（O/C/V/A/R 實文，六參） ── */
 function metaAudit(){
@@ -955,8 +1042,8 @@ function metaAudit(){
  S('⑧ 差距根因是否讀檔案而非猜','主倉 LOC.form 12 key／LOC.cognition 22 節／A76／J21·22；本器三者皆 0',
    '法則 7 如實；魂的有無要由檔案實讀判定','typeof LOC.form==="object"&&typeof LOC.cognition==="object"',
    '診斷為「魂不在場」，非頂點少、非畫得差','無礙壺是法源與認知層所在；本器只是幾何＋判據成品頁');
- S('⑨ 迭代深度是否對等','無礙壺 32 版本行／35 句指導逐句譜系；本器 v8.4→v8.6 四輪',
-   '不拿「版本數」當成果，只記迭代深度差','_c.user_directives===35&&_c.ledger_count===86',
+ S('⑨ 迭代深度是否對等','無礙壺 32 版本行／36 句指導逐句譜系；本器 v8.4→v8.6 四輪',
+   '不拿「版本數」當成果，只記迭代深度差','_c.user_directives===36&&_c.ledger_count===86',
    '補齊認知層譜系摘要入 LOC.cognition','不重寫主倉歷史、不冒充本器也有 32 版');
  S('⑩ 本器法源是否自有','GEO.formCriteria 16 條；無礙壺 12 key 為外圓內方／壁厚／壺鈕',
    '法則 2 不創作：照抄他器法條＝創作','_fl.match&&_fl.n===16&&LOC.form["本器法源"].indexOf("並列")>=0',
@@ -1080,6 +1167,25 @@ function metaAudit(){
    "TR3.verdict.indexOf('不代決')>=0&&TR3.top.pool===1&&TR3.top.delivered.length===7&&TR3.top.top_auto_now===null&&GEO.selfCertified===false",
    'D5 補不代決詞表與空池誠實綠；autopilot S1 空池返回收卷憑證；本頁判據只核讀數',
    'Q5 恆紅、selfCertified=false、閘門 9999 仍 closed；三份資料不引原句、不排詩字');
+
+ var BF4=GEO.bafang,BA6=bafangAudit();
+
+ /* ══ v9.13 八方自審 ㊱–㊳（O/C/V/A/R 實文） ══ */
+ S('㊱ 名詞「八方」是否先落地為可算量','用戶第 36 句「八方」；docs/05 v6 正八邊近方淺盤 A=0.96/B=1.68 厚 0.26、解析式 r(a)=min(A/max(|c|,|s|), B/(|c|+|s|))',
+   '法則「名詞先落地」：形制詞換成可算的 48 點外環；角度均勻採樣週期 12、沿邊 8×6=48 口徑分欄',
+   "BA6.ringOK&&BF4.oct.A===0.96&&BF4.oct.B===1.68&&BF4.decision.word==='八方'&&Math.abs(BA6.V.aspect-1)<1e-9",
+   'GEO.bafang 讀數層只加常數；bafangRing() 解析實算；bafangAudit() 回傳判級',
+   '承 docs/05 第二次修錯（外接半徑 ≤1.5、週期 6 自相關 >0.97）為沿邊採樣口徑，本器角度均勻改週期 12（模式 BF），不改判據、不放寬');
+ S('㊲ 定奪與修復是否分欄','八方 1.0000 ≈ 俯視 0.9697（差 '+BA6.nearTop.toFixed(4)+'）；扁舟 2.617（差 '+BA6.vsBoat.toFixed(4)+'）；正/側 7.5161／7.1695',
+   '法則 7 外力到齊才落定奪；法則 2 不創作：只落可判定觀測，幾何一個頂點未改',
+   "BA6.agreesTop&&BA6.split&&BA6.decided&&BF4.ledger_line.indexOf('不算修好')>=0&&GEO.verts===8552",
+   '台帳 #3 追加狀態行「已立項 八方」，歷史行不刪、狀態不改為已實現；V 喚回仍屬顯示層',
+   '定奪 ≠ 修好 ≠ 滿意 ≠ 突破；閘門 9999 仍 closed、Q5 恆紅');
+ S('㊳ 收卷解除是否如實而不自證','D5 top 恢復、池內 '+BF4.cross.d5_pool+' 項、drift '+BF4.cross.d5_drift+'；S1 s1_no_auto=false、九步跑完、M '+BF4.cross.ap_M_true+'/'+BF4.cross.ap_M_total,
+   '不代決的對面不是「自稱滿意」：外力到齊即解除收卷，但滿意六條仍由實算判定',
+   "BA6.unrolled&&BA6.noQuote&&BF4.cross.ap_M_true<BF4.cross.ap_M_total&&GEO.selfCertified===false",
+   'S7 第八次遷移同步 D5 詞表／主倉 A/J 寫死讀數／8 插件憑證／seal；本頁判據只核讀數',
+   '三份資料只作語彙與次序參照，不引原句、不排詩字；恆紅錨仍唯一紅');
 
  window.__META__={lines:L,pass:pass,tot:tot};
  var el=document.getElementById('meta');
