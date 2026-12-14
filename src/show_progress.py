@@ -98,7 +98,7 @@ t(d,36,y+46,'用户选定正八边近方浅盘方向；八方指纹 1.0000 ≈ �
 t(d,36,y+76,'只追加台账状态行「已立项 八方」，几何一个顶点未改、不算修好、不引三份资料原句。',MU,FS)
 y+=140
 bf=json.load(open(ROOT+'/src/bafang_report.json',encoding='utf-8'))
-t(d,20,y,'本轮凭证：bafang %s · tray_conflict %s · tri_consistency %s · HEAD %s · 零外链'%(bf['hash'],tc['hash'],tri['hash'],head),MU,FS)
+t(d,20,y,'本轮凭证：bafang %s · tray_conflict %s · tri_consistency %s · 零外链'%(bf['hash'],tc['hash'],tri['hash']),MU,FS)
 im.save(D+'/01_进度总览.png')
 print('01_进度总览.png',im.size)
 
@@ -152,6 +152,6 @@ for i,(k,v) in enumerate(checks):
     yy=1416+i*32
     t(d,26,yy,'✓',GR,FM); t(d,56,yy,k,CY,FS); t(d,210,yy,v,MU,FS)
 t(d,20,1630,'实拍缩略图上方四格即本轮「结果」；左侧进度总览为「过程」',MU,FS)
-t(d,20,1658,'HEAD %s · docs/35 · playbook/26 · screenshots/v913_八方 · 展示看板随 v9.13 同步'%head,MU,FS)
+t(d,20,1658,'docs/35 · playbook/26 · screenshots/v913_八方 · 展示看板随 v9.13 同步',MU,FS)
 im.save(D+'/02_结果展示.png')
 print('02_结果展示.png',im.size)
