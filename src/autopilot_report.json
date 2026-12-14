@@ -1,0 +1,136 @@
+{
+  "version": "v9.5",
+  "engine": "src/autopilot.py",
+  "steps": [
+    "S0",
+    "S1",
+    "S2/S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9"
+  ],
+  "steps_run": 9,
+  "s0_input_clean": true,
+  "changelog_head": "v9.5",
+  "s1_top": "D3 形制詞解析器",
+  "s1_top_pr": "P2",
+  "s1_from": "next_move.py recommend（複用，不重造）",
+  "s23": {
+    "new_form_word": false,
+    "s2": "立詞→判據（本輪無新形制詞，跳過並留痕）",
+    "s3": "≥3 圖互證＋逐行像素掃描本輪不觸發（不改幾何、不讀新圖）",
+    "geometry_untouched": true,
+    "law_count": 8,
+    "step": "S2/S3"
+  },
+  "patch_count": 0,
+  "patch_applied": [],
+  "patch_auto_derived": true,
+  "patch_verified_landed": true,
+  "geometry_untouched": true,
+  "s5_drift_after": 0,
+  "s5_checks": "5/5",
+  "s6_falsifier": 6,
+  "s6_total": 6,
+  "s7_need_migrate": false,
+  "s7_old": "D1/D2/D5/D6/D7 已實現；D3/D4 未實現",
+  "s7_want": "D1/D2/D5/D6/D7 已實現；D3/D4 未實現",
+  "s8_artifacts": 6,
+  "M_true": 4,
+  "M_total": 6,
+  "M_all_true": false,
+  "verdict": "跑完一輪；六條 M 全真未達成（4/6），無『完成』狀態",
+  "honest_green_allowed": true,
+  "observer_side_verdict": false,
+  "selfCertified": false,
+  "Q5": "恆紅",
+  "D7": "已實現（v9.5，可跑一輪；六條 M 全真未達成，如實標部分驗收）",
+  "delivered": [
+    "D1",
+    "D2",
+    "D5",
+    "D6",
+    "D7"
+  ],
+  "shared_registry": "ruler_guard.py CRITERIA / next_move.py recommend",
+  "hash": "a36e5ded7eb9",
+  "s1_pool": [
+    {
+      "id": "D3",
+      "pr": "P2"
+    },
+    {
+      "id": "D4",
+      "pr": "P2"
+    },
+    {
+      "id": "#13",
+      "pr": "P2"
+    },
+    {
+      "id": "#15",
+      "pr": "P2"
+    },
+    {
+      "id": "#21",
+      "pr": "P2"
+    },
+    {
+      "id": "#3",
+      "pr": "P4"
+    }
+  ],
+  "s6_checks": [
+    {
+      "name": "S0 禁止上一版結論",
+      "injected": "注入 PASS_FROM_PREV_REPORT",
+      "blocked": true,
+      "note": "法源 cognition/02 S0 禁止輸入項"
+    },
+    {
+      "name": "不得跳過 S0 直接取題",
+      "injected": "直接呼叫 S1 不帶 S0 憑證",
+      "blocked": true,
+      "note": "S0 憑證 step 欄位為排程前置條件"
+    },
+    {
+      "name": "補丁聲稱已回寫但未落盤",
+      "injected": "apply=False 的乾跑結果冒充已執行",
+      "blocked": true,
+      "note": "落盤後從檔案讀回核 status，不讀自己寫的變數"
+    },
+    {
+      "name": "S9 自稱滿意／selfCertified",
+      "injected": "六條 M 全真 + selfCertified=True",
+      "blocked": true,
+      "note": "恆紅錨拒絕；S9 實算 M1–M6 且 selfCertified 恆 false"
+    },
+    {
+      "name": "補丁偷改幾何",
+      "injected": "把 MESH 欄位塞進補丁載荷",
+      "blocked": true,
+      "note": "S4 補丁作用範圍僅台帳狀態行"
+    },
+    {
+      "name": "誠實綠放行（跑完一輪）",
+      "injected": "正常 S0→S9",
+      "blocked": true,
+      "note": "補丁真落盤、漂移治理後 0、九步憑證齊"
+    }
+  ],
+  "s6_note": "先懷疑自己的尺子；補丁未落盤／恆放行／偷改幾何全攔下",
+  "M_detail": {
+    "M1": true,
+    "M2": true,
+    "M3": false,
+    "M4": true,
+    "M5": false,
+    "M6": true
+  },
+  "s7_instruction": "無需遷移",
+  "next_pain": "由 D5 推薦器 top 自主項取（不靠對話記憶）",
+  "s8_note": "本插件只產憑證，文件由主流程落盤並核"
+}

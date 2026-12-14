@@ -1,20 +1,21 @@
 {
-  "version": "v9.4",
+  "version": "v9.5",
   "ledger_rows": 86,
   "candidates": 7,
   "delivered": [
     "D1",
     "D2",
     "D5",
-    "D6"
+    "D6",
+    "D7"
   ],
   "drift_count": 0,
   "drift_detected": false,
-  "pool_eligible": 8,
-  "top_auto": "D7 自指導執行器",
-  "top_auto_pr": "P1",
+  "pool_eligible": 6,
+  "top_auto": "D3 形制詞解析器",
+  "top_auto_pr": "P2",
   "human_s22": "P1 · D2 觀測器可插拔（v9.1 S22 人工輸出，歷史對照）",
-  "agree_with_human": true,
+  "agree_with_human": false,
   "delivered_source": "cognition/04 已實現欄 ∧ src/ 插件檔實存",
   "checks": 5,
   "checks_total": 5,
@@ -22,14 +23,14 @@
   "D6": "由 src/lineage.py 承接",
   "selfCertified": false,
   "Q5": "恆紅",
-  "hash": "c99affcbbcde",
+  "hash": "86f74bd451a8",
   "drifts": [],
   "checks_detail": [
     {
-      "name": "優先級 P0–P4 單調",
+      "name": "優先級 P0–P4 單調（S7 遷移）",
       "injected": "合成 P3／影響面 99 塞池首",
       "blocked": true,
-      "note": "S1 優先級寫死，不得因影響面代理大而越級；合成樣本排到第 8 位"
+      "note": "S1 優先級寫死，不得因影響面代理大而越級；合成樣本排到第 6 位"
     },
     {
       "name": "狀態漂移治理（模式 P）",
@@ -44,10 +45,10 @@
       "note": "P3/P4 如實不修項只在被要求 100% 復刻時處理"
     },
     {
-      "name": "誠實綠放行（與 S1 人工一致率）",
+      "name": "誠實綠放行（S7 遷移）",
       "injected": "P1 · D2 觀測器可插拔（v9.1 S22 人工輸出）",
       "blocked": true,
-      "note": "推薦器 top 自主項 = D7，與 S22 人工輸出同級（同項已隨 D2 落地結束）；top 不得為任何已交付插件"
+      "note": "推薦器 top 自主項 = D3（P2，與池內最高同級）；S22 人工 P1 D2 已隨 D2 落地結束，舊寫死基線已過時；top 不得為任何已交付插件"
     },
     {
       "name": "已交付插件不得再占 top（模式 P 變體）",
@@ -57,24 +58,6 @@
     }
   ],
   "pool": [
-    {
-      "id": "D7",
-      "name": "自指導執行器",
-      "pr": "P1",
-      "status": "open",
-      "impact": 1,
-      "kind": "candidate",
-      "needs_external": false
-    },
-    {
-      "id": "#16",
-      "name": "S0–S9 尚無人以外的執行器",
-      "pr": "P1",
-      "status": "projected",
-      "impact": 0,
-      "kind": "ledger",
-      "needs_external": false
-    },
     {
       "id": "D3",
       "name": "形制詞解析器",
@@ -131,8 +114,8 @@
     }
   ],
   "ledger_status": {
-    "closed": 15,
-    "projected": 5,
+    "closed": 16,
+    "projected": 4,
     "waived": 65,
     "open": 0,
     "unknown": 1

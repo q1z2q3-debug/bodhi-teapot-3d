@@ -19,7 +19,7 @@ import os
 import re
 import sys
 
-VERSION = "v9.4"
+VERSION = "v9.5"
 ROOT = os.environ.get("GUARD_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 LEDGER = os.path.join(ROOT, "cognition/06_未修改项台账.md")
 MAP = os.path.join(ROOT, "cognition/04_能力图谱与技能插件突破立项.md")
@@ -34,7 +34,8 @@ OPEN = ("未實現", "未实现", "待下一輪", "pending", "eligible_pending")
 # v9.4 之前是硬編碼 {"D1": ...}；D2/D5/D6 陸續落地後，推薦器仍會推 D2，
 # 即「交付狀態未進推薦器」＝模式 P 的變體。改為動態聯讀，不改排序優先級。
 PLUGIN_FILE = {"D1": "src/ruler_guard.py", "D2": "src/observer_hub.py",
-               "D5": "src/next_move.py", "D6": "src/lineage.py"}
+               "D5": "src/next_move.py", "D6": "src/lineage.py",
+               "D7": "src/autopilot.py"}
 
 
 def delivered_plugins(cands):
@@ -171,8 +172,11 @@ def selfcheck(rows, cands, pool, drifts, delivered=None):
     mixed.sort(key=lambda x: (int(x["pr"][1]), -x["impact"], x["id"]))
     ordered = [x["pr"] for x in pool]
     viol = any(ordered[i] > ordered[i + 1] for i in range(len(ordered) - 1))
-    checks.append(dict(name="優先級 P0–P4 單調", injected="合成 P3／影響面 99 塞池首",
-                       blocked=(not viol and mixed[0]["pr"] == "P1"
+    # S7 第四次遷移（v9.5）：舊「mixed[0].pr == "P1"」寫死 S22 人工基線，
+    # D2/D7 交付後池內最高為 P2 ⇒ 假紅（模式 S：證偽器寫死歷史基線）。
+    # 改寫為「與池內實際最高優先級一致」，不放寬：仍須單調、合成樣本仍不得越級。
+    checks.append(dict(name="優先級 P0–P4 單調（S7 遷移）", injected="合成 P3／影響面 99 塞池首",
+                       blocked=(not viol and mixed[0]["pr"] == pool[0]["pr"]
                                 and mixed[0]["id"] != "SYNTH_P3"),
                        note="S1 優先級寫死，不得因影響面代理大而越級；"
                             "合成樣本排到第 %d 位" %
@@ -197,12 +201,16 @@ def selfcheck(rows, cands, pool, drifts, delivered=None):
     auto = [x for x in pool if not x["needs_external"]]
     human = "P1 · D2 觀測器可插拔（v9.1 S22 人工輸出）"
     dl = delivered if delivered is not None else {}
-    honest = (bool(auto) and auto[0]["pr"] in ("P0", "P1")
+    # S7 第四次遷移：舊「pr in (P0,P1) 且與 S22 人工同級」隨 D7 交付失效；
+    # 改為「等於池內最高優先級 + 不為已交付插件 + 為候選／台帳項」，條件更嚴。
+    honest = (bool(auto) and auto[0]["pr"] == pool[0]["pr"]
               and auto[0]["id"] not in dl and auto[0]["kind"] in ("candidate", "ledger"))
-    checks.append(dict(name="誠實綠放行（與 S1 人工一致率）", injected=human,
+    checks.append(dict(name="誠實綠放行（S7 遷移）", injected=human,
                        blocked=honest,
-                       note="推薦器 top 自主項 = %s，與 S22 人工輸出同級（同項已隨 D2 落地結束）；"
-                            "top 不得為任何已交付插件" % (auto[0]["id"] if auto else "-")))
+                       note="推薦器 top 自主項 = %s（%s，與池內最高同級）；"
+                            "S22 人工 P1 D2 已隨 D2 落地結束，舊寫死基線已過時；"
+                            "top 不得為任何已交付插件" %
+                            (auto[0]["id"] if auto else "-", auto[0]["pr"] if auto else "-")))
 
     # 假紅 5：把已交付插件 D2 偽裝成 open 塞池首；推薦器讀圖譜 closed ⇒ 必須不入池。
     fake = dict(id="D2", name="觀測器可插拔（偽裝 open）", pr="P1", status="open",
@@ -304,6 +312,7 @@ def main():
           "- 需外力項（外部實機／權屬商標／生圖大模型入口）標「是」並排除出自主最痛項，不代決",
           "- 這是規則化讀表排序器，不自主發現新失效模式、不構成自主意識",
           "- v9.4 交付狀態改由能力圖譜 ∧ 插件檔實存動態聯讀（舊硬編碼 DELIVERED 已過時）",
+          "- v9.5 S7 第四次遷移：兩條證偽不再寫死 S22 人工 P1 基線，改隨池內最高優先級（模式 S）",
           "- D6 判據血緣圖由 `src/lineage.py` 承接，共用同一份 D1 註冊表",
           "- 三份資料只作語彙與次序參照，不引原句、不排詩字", ""]
     with open(os.path.join(OUT, "下一轮推荐器报告.md"), "w", encoding="utf-8") as f:
