@@ -144,7 +144,7 @@ def recommend(rows, cands):
     """P0→P4；同級按影響面代理降冪；排除 waived／closed；需外力項標記不代決。"""
     pool = [dict(id="#%d" % r["idx"], name=r["item"], pr=r["pr"],
                  status=r["status"], impact=impact_proxy(r["risk"]),
-                 kind="ledger") for r in rows
+                 risk=r["risk"], kind="ledger") for r in rows
             if r["status"] not in ("closed", "waived", "unknown")]
     PR = {"D7": "P1", "D1": "P2", "D2": "P1", "D3": "P2", "D4": "P2",
           "D5": "P2", "D6": "P2"}
@@ -153,9 +153,11 @@ def recommend(rows, cands):
             continue
         pool.append(dict(id=c["id"], name=c["name"], pr=PR.get(c["id"], "P2"),
                          status="open", impact=1, kind="candidate"))
-    ext = ("外部", "實機", "權屬", "商標", "大模型", "需用戶決策", "需外力")
+    ext = ("外部", "實機", "權屬", "商標", "大模型", "需用戶決策", "需外力",
+           "定奪", "不代決", "兩張參考圖衝突")
     for x in pool:
-        x["needs_external"] = any(k in x["name"] for k in ext)
+        x["needs_external"] = (any(k in x["name"] for k in ext) or
+                               any(k in (x.get("risk") or "") for k in ext))
     pool.sort(key=lambda x: (int(x["pr"][1]), -x["impact"], x["id"]))
     return pool
 
@@ -207,8 +209,16 @@ def selfcheck(rows, cands, pool, drifts, delivered=None):
     dl = delivered if delivered is not None else {}
     # S7 第四次遷移：舊「pr in (P0,P1) 且與 S22 人工同級」隨 D7 交付失效；
     # 改為「等於池內最高優先級 + 不為已交付插件 + 為候選／台帳項」，條件更嚴。
-    honest = (bool(auto) and auto[0]["pr"] == pool[0]["pr"]
-              and auto[0]["id"] not in dl and auto[0]["kind"] in ("candidate", "ledger"))
+    # S7 第七次遷移（v9.12）：#3 補「需用戶定奪」明文後 auto 為空，
+    #   舊「bool(auto) and ...」再度假紅（寫死池內必有自主項）。
+    #   改為兩分支：有自主項照舊核；無自主項時須池內全標需外力、不假造自主項。
+    honest_auto = (bool(auto) and auto[0]["pr"] == pool[0]["pr"]
+                   and auto[0]["id"] not in dl and auto[0]["kind"] in ("candidate", "ledger"))
+    honest_empty = (not auto and bool(pool) and
+                    all(x["needs_external"] for x in pool) and
+                    all(x["id"] not in dl for x in pool) and
+                    all(x["kind"] in ("candidate", "ledger") for x in pool))
+    honest = (honest_auto or honest_empty)
     checks.append(dict(name="誠實綠放行（S7 遷移）", injected=human,
                        blocked=honest,
                        note="推薦器 top 自主項 = %s（%s，與池內最高同級）；"

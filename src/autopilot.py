@@ -89,17 +89,19 @@ def s1_pick(st):
     delivered = nm.delivered_plugins(cands)
     pool = nm.recommend(rows, cands)
     auto = [x for x in pool if not x["needs_external"]]
-    if not auto:
-        raise AutopilotError("S1 無可自主項")
-    return dict(top=auto[0], pool=pool, rows=rows, cands=cands,
+    # v9.12 收卷：池內僅剩需用戶定奪項時，如實返回空 top，不假造方向、不崩潰
+    no_auto = (not auto)
+    return dict(top=(auto[0] if auto else None), pool=pool, rows=rows, cands=cands,
                 delivered=delivered, drifts=nm.drift_check(rows, cands, delivered),
+                s1_no_auto=no_auto, s1_verdict=("無可自主項（收卷）；餘項需外力定奪，不代決"
+                                               if no_auto else "取池內最高自主項"),
                 step="S1")
 
 
 # ── S2 / S3：本輪無新形制詞、不改幾何（如實記 skipped） ────────
 def s2_s3(st, pick):
     law = st["loc"]["laws"]
-    new_form_word = pick["top"]["kind"] == "formword"   # 台帳／圖譜目前無此類別
+    new_form_word = (pick.get("top") or {}).get("kind") == "formword"   # 台帳／圖譜目前無此類別
     return dict(new_form_word=new_form_word,
                 s2=("立詞→判據（本輪無新形制詞，跳過並留痕）" if not new_form_word else "需人工確認後落 LOC.form"),
                 s3="≥3 圖互證＋逐行像素掃描本輪不觸發（不改幾何、不讀新圖）",
@@ -371,8 +373,11 @@ def main():
     steps = ["S0", "S1", "S2/S3", "S4", "S5", "S6", "S7", "S8", "S9"]
     payload = dict(version=VERSION, engine="src/autopilot.py", steps=steps, steps_run=len(steps),
                    s0_input_clean=st["input_clean"], changelog_head=st["changelog_head"],
-                   s1_top=pick["top"]["id"] + " " + pick["top"]["name"],
-                   s1_top_pr=pick["top"]["pr"], s1_from="next_move.py recommend（複用，不重造）",
+                   s1_top=((pick["top"]["id"] + " " + pick["top"]["name"]) if pick.get("top")
+                           else "無可自主項（收卷）"),
+                   s1_top_pr=(pick["top"]["pr"] if pick.get("top") else None),
+                   s1_no_auto=pick.get("s1_no_auto", False),
+                   s1_from="next_move.py recommend（複用，不重造）",
                    s23=s23, patch_count=len(patch["patches"]), patch_applied=patch["applied"],
                    patch_auto_derived=True, patch_verified_landed=patch["verified_landed"],
                    ledger_coverage_gap=patch.get("ledger_coverage_gap", []),

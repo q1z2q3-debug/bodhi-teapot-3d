@@ -36,11 +36,11 @@
   "plugin_hashes": {
     "ruler_guard_report.json": "ec88d788a416",
     "observer_hub_report.json": "9f617a077770",
-    "next_move_report.json": "136c13071040",
+    "next_move_report.json": "88a585e027bd",
     "lineage_report.json": "dfcc22a871f1",
     "fusion_omni_report.json": "8c92e74145b5",
-    "form_parser_report.json": "ab11d3e04ef4",
-    "autopilot_report.json": "d2adf787237b",
+    "form_parser_report.json": "33843d6f7859",
+    "autopilot_report.json": "11c939fb71a4",
     "design_landing_report.json": "cffb2f6283d2"
   },
   "A": "23→27",
@@ -103,5 +103,5 @@
   "node_check": 0,
   "already_applied": true,
   "preview": "src/soul_transfer_preview.html",
-  "hash": "d3c916929e55"
+  "hash": "9d06e26b086f"
 }

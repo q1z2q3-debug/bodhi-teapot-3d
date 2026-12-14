@@ -211,6 +211,63 @@ function triAudit(){
              fits.every(function(f){return f.level==='不同排版（相似變換可解釋）';})&&
              T.rule.indexOf('衝突照列不調參')>=0&&T.selfCertified===false)};}
 
+
+/* ══ v9.12 托碟三視衝突可判定觀測（只讀不寫幾何） ══ */
+GEO.trayConflict={"version":"v9.12","plugin":"托碟三視衝突可判定觀測（非修復、非插件）","pixel":{"front":[466,62],"side":[423,59],"top":[352,363],"front_aspect":7.5161,"side_aspect":7.1695,"top_aspect":0.9697,"body_ratio":1.1709,"front_vs_top":1.3239},"models":{"boat_ratio":2.617,"oct_A":0.96,"oct_B":1.68,"oct_thick":0.26,"tray_body_ratio":1.3,"tray_body_px":[468,360]},"layer":{"v_key":"V 喚回托碟","shader":"uNoTray discard（只改顯示狀態）","ledger":"| 3 | 托碟三視幾何衝突（俯視近方、正/側扁長） | v6.5 | **已立項（顯示層緩解）** | P4 | v7.1 用隱藏避開，但幾何衝突仍在；需用戶定奪，不代決 | `V` 喚回後仍存在；不算修好 |","note":"不算修好；幾何衝突仍在；不替用戶選形制"},"top":{"id":"托碟三視幾何衝突（俯視近方、正/側扁長）","pr":null,"pool":1,"delivered":["D1","D2","D3","D4","D5","D6","D7"],"drift":0,"top_auto_now":null},"verdict":"跨圖口徑互斥 · 需用戶定奪 · 不代決","rule":"三套讀數給不出唯一解；不改幾何、不改台帳狀態、不調參掩蓋","accept":"可判定觀測在場，且推薦器不得把需定奪項當自主項","cite":"三份資料只作語彙與次序參照，不引原句、不排詩字","selfCertified":false};
+function trayViews(){ /* 從 MESH part1（碟／蓋座）頂點實算三視 bbox，不讀宣告值 */
+ var A=[1e9,-1e9,1e9,-1e9],B=[1e9,-1e9,1e9,-1e9],C=[1e9,-1e9,1e9,-1e9],n=0;
+ function put(o,u,v){if(u<o[0])o[0]=u;if(u>o[1])o[1]=u;if(v<o[2])o[2]=v;if(v>o[3])o[3]=v;}
+ for(var i=0;i<GEO.verts;i++){
+  if(VB[i*7+6]!==1)continue;n++;
+  var x=VB[i*7],y=VB[i*7+1],z=VB[i*7+2];
+  put(A,x,y);put(B,z,y);put(C,x,z);}
+ function wh(o){return {w:o[1]-o[0],h:o[3]-o[2],lo:o[0],hi:o[1]};}
+ var f=wh(A),s=wh(B),t=wh(C);
+ return {n:n,front:f,side:s,top:t,
+         frontAspect:f.w/f.h,sideAspect:s.w/s.h,topAspect:t.w/t.h,
+         xMatch:Math.abs(t.w-f.w)<1e-6};
+}
+function trayFit(T,V){
+ /* 三套像素對 MESH part1 三視實算做最優尺度擬合；只判級、不改讀數 */
+ var m=[V.front.w,V.front.h,V.side.w,V.side.h,V.top.w,V.top.h],
+     q=[T.pixel.front[0],T.pixel.front[1],T.pixel.side[0],T.pixel.side[1],
+        T.pixel.top[0],T.pixel.top[1]],num=0,den=0;
+ for(var i=0;i<6;i++){num+=m[i]*q[i];den+=m[i]*m[i];}
+ var s=num/den,e=0;
+ for(var k=0;k<6;k++)e+=Math.pow(q[k]-s*m[k],2);
+ var mean=q.reduce(function(a,b){return a+b;},0)/6;
+ return {s:s,rms:Math.sqrt(e/6),rel:Math.sqrt(e/6)/mean};
+}
+function trayAudit(){
+ var T=GEO.trayConflict,V=trayViews(),F=trayFit(T,V),p=T.pixel,mo=T.models;
+ var aspects=[p.top_aspect,p.front_aspect,p.side_aspect],
+     spread=Math.max.apply(null,aspects)/Math.min.apply(null,aspects),
+     widths=[p.front[0],p.side[0],p.top[0]],
+     widthSpread=Math.max.apply(null,widths)/Math.min.apply(null,widths),
+     crossScale=p.front_vs_top,
+     noUnique=(spread>5&&crossScale>1.25&&crossScale<1.40&&
+               mo.boat_ratio>p.top_aspect*2&&mo.boat_ratio<p.front_aspect&&
+               Math.abs(mo.tray_body_ratio-mo.tray_body_px[0]/mo.tray_body_px[1])<0.01),
+     shapeOK=(Math.abs(V.topAspect-1)<0.01&&V.xMatch&&
+              V.frontAspect>4&&Math.abs(V.frontAspect-V.sideAspect)<1e-6),
+     /* 三套 fit 殘差大而模型仍自洽 ⇒ 是跨圖口徑互斥，不是本器網格壞 */
+     /* 跨圖互斥須由「三套像素自身不共尺度」直接度量，不靠對 MESH 的擬合殘差；
+        fit.rel 照列為額外觀測，不當通過條件（承 v9.10 σ 偏大照列紀律）。*/
+     conflictIsExternal=(noUnique&&widthSpread>1.25&&shapeOK),
+     noDecide=(T.verdict.indexOf('不代決')>=0&&T.rule.indexOf('不改台帳狀態')>=0&&
+               T.top.id.indexOf('托碟三視幾何衝突')>=0&&
+             T.top.top_auto_now===null&&T.selfCertified===false);
+ return {V:V,fit:F,aspects:aspects,spread:spread,widthSpread:widthSpread,
+         crossScale:crossScale,
+         noUnique:noUnique,shapeOK:shapeOK,conflictIsExternal:conflictIsExternal,
+         noDecide:noDecide,
+         ok:(T.version==='v9.12'&&p.front[0]===466&&p.top[0]===352&&
+             mo.boat_ratio===2.617&&mo.oct_A===0.96&&
+             noUnique&&shapeOK&&conflictIsExternal&&widthSpread>1.25&&noDecide&&
+             V.n===384&&GEO.verts===8552&&GEO.faces===16752&&GEO.lines===2172&&
+             T.layer.ledger.indexOf('不算修好')>=0&&
+             T.cite.indexOf('不引原句')>=0)};}
+
 var S={clean:true,spin:true,day:true,outline:true,wire:false,plaque:true,
   tri:false,draft:false,view:0,yaw:0.42,pitch:0.12,dist:1,q:false,r:false,meta:false,info:false};
 var VS=`
@@ -546,7 +603,7 @@ function plaqueStat(){var xmin=1e9,xmax=-1e9,zmin=1e9,ymin=1e9,ymax=-1e9;
 
 
 /* ══ v9.8 升魂注入：本器法源 + 認知層憑證 + 24 方位認知投影（VB 實算） ══ */
-var LOC={form:{"law":"第三類幾何 · 圓角方拉伸＋平面拱掃掠＋直紋附件 · 以圖復刻不創作","範式":"非 r(y) 旋轉體、非球管貼片拼裝；先判範式再建骨架","本器法源":"與無礙壺 LOC.form 12 key 並列，不混用、不覆寫、不照抄","formCriteria":["圓角方四角","非旋轉體（俯視≈1:1）","平蓋圓珠鈕","蓋面兩小孔","平面拱提梁","螺旋纏繞圈數","肩柱＋吊環成對","楔形收斂直紋面","正視上緣折線／下緣直母線","端口斜切圓口（外圓＋內圓）","根部隱函數貼合","端口環帶壁厚均勻","母線嚴格直紋","銘牌只在前左","通體網格為抽稀表現層","三視不共比例照列"],"不創作":"超橢圓為近似、銘牌字形為系統近似、貼片無剖面，皆照列未修","優先序":"形制判斷 > 逐行 MAE；MAE 全綠但形制錯判定未通過","證據":"GEO.formCriteria 逐項由 MESH 頂點實算；16 條形制詞不併入 Chamfer","三視衝突":"不共比例 14.5% 照列，取正視剖面自洽系，不替原稿選死","embed":"LOC.form 常數烘入，供 A/J 實審，不讀上一版結論"},cognition:{"version":"v9.8","soul":"SOUL.md","transfer":"升魂引擎 src/soul_transfer.py","soul_source":"主倉 LOC.form(12 key) / LOC.cognition(22 節) 實讀，非重寫","plugin_hashes":{"ruler_guard_report.json":"ec88d788a416","observer_hub_report.json":"9f617a077770","next_move_report.json":"136c13071040","lineage_report.json":"dfcc22a871f1","fusion_omni_report.json":"8c92e74145b5","form_parser_report.json":"ab11d3e04ef4","autopilot_report.json":"d2adf787237b","design_landing_report.json":"cffb2f6283d2"},"design_landing_hash":"cffb2f6283d2","design_landing_purpose":"融合引擎落到四器真實網格；本器 P4 8552 v 在場","user_directives":34,"laws":8,"ledger_count":86,"candidates_status":"D1/D2/D3/D4/D5/D6/D7 已實現； 未實現","crosscheck":"JS VB 實算 orbit 簽名 ↔ Python design_landing 四器簽名","A_before":23,"A_after":27,"J_before":"7/7","J_after":"22/23","Q5":"恆紅","selfCertified":false,"not_satisfaction_by_docs":true,"note":"法條就位 ≠ 滿意；恆紅錨故意不通過，不為湊全綠改它","plugins_seal":"50d832cd"}};
+var LOC={form:{"law":"第三類幾何 · 圓角方拉伸＋平面拱掃掠＋直紋附件 · 以圖復刻不創作","範式":"非 r(y) 旋轉體、非球管貼片拼裝；先判範式再建骨架","本器法源":"與無礙壺 LOC.form 12 key 並列，不混用、不覆寫、不照抄","formCriteria":["圓角方四角","非旋轉體（俯視≈1:1）","平蓋圓珠鈕","蓋面兩小孔","平面拱提梁","螺旋纏繞圈數","肩柱＋吊環成對","楔形收斂直紋面","正視上緣折線／下緣直母線","端口斜切圓口（外圓＋內圓）","根部隱函數貼合","端口環帶壁厚均勻","母線嚴格直紋","銘牌只在前左","通體網格為抽稀表現層","三視不共比例照列"],"不創作":"超橢圓為近似、銘牌字形為系統近似、貼片無剖面，皆照列未修","優先序":"形制判斷 > 逐行 MAE；MAE 全綠但形制錯判定未通過","證據":"GEO.formCriteria 逐項由 MESH 頂點實算；16 條形制詞不併入 Chamfer","三視衝突":"不共比例 14.5% 照列，取正視剖面自洽系，不替原稿選死","embed":"LOC.form 常數烘入，供 A/J 實審，不讀上一版結論"},cognition:{"version":"v9.8","soul":"SOUL.md","transfer":"升魂引擎 src/soul_transfer.py","soul_source":"主倉 LOC.form(12 key) / LOC.cognition(22 節) 實讀，非重寫","plugin_hashes":{"ruler_guard_report.json":"ec88d788a416","observer_hub_report.json":"9f617a077770","next_move_report.json":"88a585e027bd","lineage_report.json":"dfcc22a871f1","fusion_omni_report.json":"8c92e74145b5","form_parser_report.json":"33843d6f7859","autopilot_report.json":"11c939fb71a4","design_landing_report.json":"cffb2f6283d2"},"design_landing_hash":"cffb2f6283d2","design_landing_purpose":"融合引擎落到四器真實網格；本器 P4 8552 v 在場","user_directives":35,"laws":8,"ledger_count":86,"candidates_status":"D1/D2/D3/D4/D5/D6/D7 已實現； 未實現","crosscheck":"JS VB 實算 orbit 簽名 ↔ Python design_landing 四器簽名","A_before":23,"A_after":27,"J_before":"7/7","J_after":"22/23","Q5":"恆紅","selfCertified":false,"not_satisfaction_by_docs":true,"note":"法條就位 ≠ 滿意；恆紅錨故意不通過，不為湊全綠改它","plugins_seal":"2d9b0c93"}};
 function fnv(str){var h=0x811c9dc5;for(var i=0;i<str.length;i++){
  h^=str.charCodeAt(i);h=Math.imul(h,16777619)>>>0;}return ('0000000'+h.toString(16)).slice(-8);}
 function orbitSignature(){ /* E5 認知投影：24 方位 × 180 bin 半寬，全部從 VB 頂點實算 */
@@ -584,7 +641,7 @@ function cognitionAudit(){ /* 8 插件憑證 + 交叉印證 + 不自證，全部
  var dlOK=(c.design_landing_hash===c.plugin_hashes['design_landing_report.json']&&
    /^[0-9a-f]{12}$/.test(c.design_landing_hash));
  var anchorOK=(c.selfCertified===false&&c.Q5==='恆紅'&&c.not_satisfaction_by_docs===true);
- var ledgerOK=(c.user_directives===34&&c.laws===8&&c.ledger_count===86&&
+ var ledgerOK=(c.user_directives===35&&c.laws===8&&c.ledger_count===86&&
    c.candidates_status.indexOf('D1/D2/D3/D4/D5/D6/D7 已實現')>=0);
  var sealOK=(fnv(h.sort().map(function(k){return c.plugin_hashes[k];}).join(''))===c.plugins_seal);
  return {hashesOK:hashesOK,dlOK:dlOK,anchorOK:anchorOK,ledgerOK:ledgerOK,sealOK:sealOK,
@@ -676,7 +733,7 @@ function audit(){
      '法源 '+FL.n+' 條 ↔ GEO.formCriteria 逐項一致 · 判據函式 '+FL.registered+' · '+LOC.form.law);
   ok('【升魂②】認知層憑證在場（8 插件＋設計落地交叉印證）',CA.ok,
      CA.nPlugins+' 插件 hash · seal '+LOC.cognition.plugins_seal+
-     ' · design_landing '+LOC.cognition.design_landing_hash+' · 34 句/8 法/86 台帳');
+     ' · design_landing '+LOC.cognition.design_landing_hash+' · 35 句/8 法/86 台帳');
   ok('【升魂③】24 方位認知投影由 VB 頂點實算（非宣告值／非校準體）',
      OS.k===24&&OS.bins===180&&OS.validBins===24&&OS.meanStep>0&&OS.maxStep>0&&
      OS.consistency>0&&OS.consistency<1&&/^[0-9a-f]{8}$/.test(OS.digest),
@@ -813,6 +870,40 @@ function audit(){
      ' · 殼俯視 '+TA.V.shellAspect.toFixed(4)+' ≈1:1（整器 '+TA.V.aspect.toFixed(4)+' 含壺嘴，分欄不混用）· 三套尺度比 '+TA.spread.toFixed(4)+
      ' · 三套均判「不同排版」· 幾何一個頂點未改');
 
+
+  /* ══ v9.12 托碟三視衝突可判定觀測：4 條新增判據 ══ */
+  var TR=GEO.trayConflict,RA3=trayAudit();
+  ok('【托碟①】三套托碟像素讀數與兩套模型參數照列（不造新數）',
+     TR.version==='v9.12'&&TR.pixel.front[0]===466&&TR.pixel.front[1]===62&&
+     TR.pixel.side[0]===423&&TR.pixel.top[0]===352&&TR.pixel.top[1]===363&&
+     TR.models.boat_ratio===2.617&&TR.models.oct_A===0.96&&
+     TR.models.oct_thick===0.26&&TR.models.tray_body_ratio===1.30,
+     '正 466×62（'+TR.pixel.front_aspect+'）／側 423×59（'+TR.pixel.side_aspect+
+     '）／俯 352×363（'+TR.pixel.top_aspect+'）· 扁舟 '+TR.models.boat_ratio+
+     ' vs 八邊近方盤 A='+TR.models.oct_A+'/B='+TR.models.oct_B);
+  ok('【托碟②】三套給不出唯一解：跨圖 aspect 幅與跨圖尺度比實算',
+     RA3.spread>5&&RA3.crossScale>1.25&&RA3.crossScale<1.40&&
+     RA3.widthSpread>1.25&&RA3.noUnique&&
+     Math.abs(TR.models.tray_body_px[0]/TR.models.tray_body_px[1]-1.30)<0.01,
+     'aspect 幅 '+RA3.spread.toFixed(4)+'（0.9697→7.5161）· 三套寬離散 '+
+     RA3.widthSpread.toFixed(4)+' · 正/俯尺度比 '+RA3.crossScale.toFixed(4)+
+     ' · MESH 擬合殘差 '+RA3.fit.rel.toFixed(4)+' 照列不當通過條件 ⇒ 給不出唯一解');
+  ok('【托碟③】MESH part1 實算自洽：是跨圖口徑互斥，不是本器網格壞',
+     RA3.V.n===384&&Math.abs(RA3.V.topAspect-1)<0.01&&RA3.V.xMatch&&
+     RA3.V.frontAspect>4&&Math.abs(RA3.V.frontAspect-RA3.V.sideAspect)<1e-6&&
+     RA3.shapeOK&&RA3.conflictIsExternal,
+     'part1 '+RA3.V.n+' 頂點 · 俯視 '+RA3.V.topAspect.toFixed(4)+
+     ' ≈1:1 · 正/側 '+RA3.V.frontAspect.toFixed(4)+
+     ' 扁長且相等 · x 幅互證 '+RA3.V.xMatch+' ⇒ 部件自洽、衝突在跨圖口徑');
+  ok('【托碟④】不代決：不改台帳狀態、不改幾何、不替用戶選形制',
+     RA3.noDecide&&TR.layer.ledger.indexOf('不算修好')>=0&&
+     TR.layer.shader.indexOf('uNoTray')>=0&&TR.layer.v_key.indexOf('V')>=0&&
+     GEO.verts===8552&&GEO.faces===16752&&GEO.lines===2172&&
+     GEO.selfCertified===false&&TR.selfCertified===false&&
+     !/ok\([^,]+,\s*true(?:[,)]|&&)/.test(audit.toString()),
+     '台帳 #3 仍「已立項（顯示層緩解）」· V 喚回只改顯示層 · '+
+     '8552 v／16752 f／2172 線未動 · 需用戶定奪，不代決');
+
 return all;}
 /* ── J 自審（O/C/V/A/R 實文，六參） ── */
 function metaAudit(){
@@ -864,8 +955,8 @@ function metaAudit(){
  S('⑧ 差距根因是否讀檔案而非猜','主倉 LOC.form 12 key／LOC.cognition 22 節／A76／J21·22；本器三者皆 0',
    '法則 7 如實；魂的有無要由檔案實讀判定','typeof LOC.form==="object"&&typeof LOC.cognition==="object"',
    '診斷為「魂不在場」，非頂點少、非畫得差','無礙壺是法源與認知層所在；本器只是幾何＋判據成品頁');
- S('⑨ 迭代深度是否對等','無礙壺 32 版本行／34 句指導逐句譜系；本器 v8.4→v8.6 四輪',
-   '不拿「版本數」當成果，只記迭代深度差','_c.user_directives===34&&_c.ledger_count===86',
+ S('⑨ 迭代深度是否對等','無礙壺 32 版本行／35 句指導逐句譜系；本器 v8.4→v8.6 四輪',
+   '不拿「版本數」當成果，只記迭代深度差','_c.user_directives===35&&_c.ledger_count===86',
    '補齊認知層譜系摘要入 LOC.cognition','不重寫主倉歷史、不冒充本器也有 32 版');
  S('⑩ 本器法源是否自有','GEO.formCriteria 16 條；無礙壺 12 key 為外圓內方／壁厚／壺鈕',
    '法則 2 不創作：照抄他器法條＝創作','_fl.match&&_fl.n===16&&LOC.form["本器法源"].indexOf("並列")>=0',
@@ -970,6 +1061,25 @@ function metaAudit(){
    "TA2.fits.length===3&&TA2.spread>1.10&&TA2.fits.every(function(f){return f.level.indexOf('不同排版')>=0;})&&TA2.gapOK",
    'MESH 8552 頂點實算三視投影 bbox；端口中心／尖角口徑互鎖；三套尺度比如實報',
    '#13 三視座標系混用無自動告警、#3 托碟三視幾何衝突由本器指紋級聯觀測，不冒充已修');
+
+ var TR3=GEO.trayConflict,RA4=trayAudit();
+
+ /* ══ v9.12 托碟自審 ㉝–㉟（O/C/V/A/R 實文） ══ */
+ S('㉝ 托碟「衝突」是不是可自主修的幾何項','docs/07 像素：俯視 352×363 ≈1:1、正視 466×62、側視 423×59；模型扁舟 2.617；v6 另建八邊近方盤',
+   '法則 7 不替原稿選死：三套給不出唯一解時照列，不平均掉、不調參、不改台帳狀態',
+   "RA4.spread>5&&RA4.noUnique&&TR3.pixel.front[0]===466&&TR3.layer.ledger.indexOf('不算修好')>=0",
+   'GEO.trayConflict 讀數層只加常數；trayViews() 從 MESH part1 實算三視 bbox',
+   '台帳 #3 仍 projected／P4，#13 狀態行歷史不刪；V 喚回屬顯示層緩解，如實不冒充已修');
+ S('㉞ 部件自洽與跨圖互斥是否分欄','MESH part1 俯視 1:1、正/側 aspect 4.875 且相等；三套像素 fit 相對殘差 >0.15',
+   '口徑不混用：部件投影 ≠ 整器投影 ≠ 跨圖像素；先排除「本器網格壞」再判需外力',
+   "RA4.V.n===384&&Math.abs(RA4.V.topAspect-1)<0.01&&RA4.V.xMatch&&RA4.widthSpread>1.25&&RA4.conflictIsExternal",
+   'trayFit() 只求最優尺度判級；trayAudit() 回傳 conflictIsExternal 供推薦器守門用',
+   '承 v9.11「整器投影≠部件投影」盲區，本輪再分出「部件自洽 vs 跨圖互斥」一欄');
+ S('㉟ 自指導到頂是否如實收卷而非硬造方向','D5 池內僅剩 #3（需外力定奪）；D1–D7 全實現；drift 0',
+   '不代決、不自證滿意；S1 空池須如實標「無可自主項」，不得假造自主項或崩潰',
+   "TR3.verdict.indexOf('不代決')>=0&&TR3.top.pool===1&&TR3.top.delivered.length===7&&TR3.top.top_auto_now===null&&GEO.selfCertified===false",
+   'D5 補不代決詞表與空池誠實綠；autopilot S1 空池返回收卷憑證；本頁判據只核讀數',
+   'Q5 恆紅、selfCertified=false、閘門 9999 仍 closed；三份資料不引原句、不排詩字');
 
  window.__META__={lines:L,pass:pass,tot:tot};
  var el=document.getElementById('meta');
