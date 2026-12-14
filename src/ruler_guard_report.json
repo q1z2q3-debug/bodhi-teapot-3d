@@ -10,10 +10,10 @@
   "honest_pass": true,
   "guard_self_falsify": true,
   "D1": "已實現（本輪）",
-  "others": "D3/D4/D7 未實現；D2 已實現（v9.4）",
+  "others": "D1–D7 已實現（D4 於 v9.11 落地）",
   "selfCertified": false,
   "Q5": "恆紅",
-  "hash": "9429e07d894d",
+  "hash": "ec88d788a416",
   "criteria": [
     {
       "idx": 1,

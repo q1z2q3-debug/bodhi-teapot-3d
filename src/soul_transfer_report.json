@@ -34,13 +34,13 @@
   "criteria": 16,
   "cog_keys": 21,
   "plugin_hashes": {
-    "ruler_guard_report.json": "9429e07d894d",
+    "ruler_guard_report.json": "ec88d788a416",
     "observer_hub_report.json": "9f617a077770",
-    "next_move_report.json": "bdf3cc206abd",
+    "next_move_report.json": "136c13071040",
     "lineage_report.json": "dfcc22a871f1",
     "fusion_omni_report.json": "8c92e74145b5",
-    "form_parser_report.json": "97c00ae07c62",
-    "autopilot_report.json": "7b6fbfcef770",
+    "form_parser_report.json": "ab11d3e04ef4",
+    "autopilot_report.json": "d2adf787237b",
     "design_landing_report.json": "cffb2f6283d2"
   },
   "A": "23→27",
@@ -95,6 +95,7 @@
   "mode_AC": "兩端 FNV 位移加和式不等價致 sealOK 恆紅 → 統一標準 FNV-1a 素數式（尺子壞）",
   "mode_AD": "seal 拼接 Python 按值排序／JS 按鍵排序（口徑混用）→ 統一按鍵排序",
   "mode_AE": "JS 浮點 h*16777619 超 2^53 失精確 → Math.imul 32 位整數乘法（尺子壞）",
+  "mode_AW": "證偽器注入寫死過期 guard hash（8 插件憑證變後未命中）→ 改從報告實讀；讀取常數誤用別引擎 OUT → 改 SRC（尺子壞）",
   "mode_AG": "引擎重跑對已升魂目標重複注入致證偽 1/7 → 從 demos 乾淨基線自舉（冪等）",
   "geometry_untouched": true,
   "selfCertified": false,
@@ -102,5 +103,5 @@
   "node_check": 0,
   "already_applied": true,
   "preview": "src/soul_transfer_preview.html",
-  "hash": "10ee11bd3f79"
+  "hash": "d3c916929e55"
 }

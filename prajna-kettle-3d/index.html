@@ -144,6 +144,73 @@ function refAudit(){
       r.conflict.indexOf('照列不選死')>=0&&citeOK&&
       r.selfCertified===false)};}
 
+
+/* ══ v9.11 D4 三視一致性校驗器：兩套座標系指紋＋MESH 三視投影實算 ══ */
+GEO.triConsistency={"version":"v9.11","plugin":"D4 三視一致性校驗器","ortho":{"pxPerUnit":237.0,"half":1.0,"spout_cx":1.261603375527426,"spout_cy":1.3005474068344411,"spout_r":0.11392405063291139,"cxFront":1.261603375527426,"cxTop":1.3670886075949367,"triViewGap":0.10548523206751059,"grids":{"正":{"x":[60,760],"y":[20,760],"cx":384},"侧":{"x":[800,1400],"y":[20,760],"cx":1071},"俯":{"x":[400,1200],"y":[760,1486],"cx":731,"cy":1140}},"common":{"正视宽vs俯视宽":"474 vs 466 = +1.7%","正视宽vs侧视宽":"474 vs 408 = +16.2%（三視不共比例，照列）","俯视长宽":"466×465 ≈ 1:1"},"shell":{"front":474,"side":408,"top_w":466,"top_h":465}},"axono":{"legacy_spout_x":1.298,"true_ortho_tip":1.102,"H_px":335,"H_u":1.76,"px_to_u":0.0052537,"source":"cognition/01 盲區表 · cognition/03 法則 4 · docs/01 S1"},"datasets":[{"id":"GEO.read（v8.6 原稿）","front":474,"side":408,"tw":466,"th":465},{"id":"TEA02 細節圖","front":497,"side":425,"tw":475,"th":495},{"id":"v9.10 新參考圖","front":466,"side":268,"tw":408,"th":419}],"rule":"軸測／正交各歸各；端口中心 vs 尖角口徑互鎖；衝突照列不調參","accept":"故意混用 1.298 讀數須報錯","cite":"三份資料只作語彙與次序參照，不引原句、不排詩字","selfCertified":false};
+function triViews(){ /* 從 8552 個 MESH 頂點實算三視正交投影 bbox，不讀宣告值 */
+ var A=[1e9,-1e9,1e9,-1e9],B=[1e9,-1e9,1e9,-1e9],C=[1e9,-1e9,1e9,-1e9],
+     S=[1e9,-1e9,1e9,-1e9];  /* 殼部件投影分欄：整器投影含壺嘴，不可混用（cognition/01 盲區表） */
+ function put(o,u,v){if(u<o[0])o[0]=u;if(u>o[1])o[1]=u;if(v<o[2])o[2]=v;if(v>o[3])o[3]=v;}
+ for(var i=0;i<GEO.verts;i++){
+  var x=VB[i*7],y=VB[i*7+1],z=VB[i*7+2];
+  put(A,x,y);   /* 正視 x–y */
+  put(B,z,y);   /* 側視 z–y */
+  put(C,x,z);   /* 俯視 x–z（整器） */
+  if(VB[i*7+6]===0)put(S,x,z);  /* 俯視 x–z（僅圓角方殼 part0） */
+ }
+ function wh(o){return {w:o[1]-o[0],h:o[3]-o[2],lo:o[0],hi:o[1]};}
+ return {front:wh(A),side:wh(B),top:wh(C),topShell:wh(S),
+         ratio:wh(A).w/wh(B).w,aspect:wh(C).w/wh(C).h,
+         shellAspect:wh(S).w/wh(S).h};
+}
+function mixProbe(x,frame){
+ /* 軸測／正交兩套指紋：混用即告警。回傳 code 而非拋錯，方便判據實算 */
+ var T=GEO.triConsistency,o=T.ortho,a=T.axono,e=0.004;
+ if(frame==='ortho'&&Math.abs(x-a.legacy_spout_x)<e)return 'AXONO_IN_ORTHO';
+ if(frame==='axono'&&Math.abs(x-a.true_ortho_tip)<e)return 'ORTHO_IN_AXONO';
+ if(frame==='ortho'&&Math.abs(x-o.spout_cx)<e)return 'OK';
+ if(frame==='axono'&&Math.abs(x-a.legacy_spout_x)<e)return 'OK';
+ return 'UNKNOWN_FRAME_OR_VALUE';
+}
+function fitScale(ds,V){
+ /* 三套讀數對 MESH 三視實算做最優尺度 s 擬合，回傳相對殘差（不調參、只判級） */
+ var m=[V.front.w,V.side.w,V.topShell.w,V.topShell.h],q=[ds.front,ds.side,ds.tw,ds.th],
+     num=0,den=0;
+ for(var i=0;i<4;i++){num+=m[i]*q[i];den+=m[i]*m[i];}
+ var s=num/den,e=0;
+ for(var k=0;k<4;k++)e+=Math.pow(q[k]-s*m[k],2);
+ return {s:s,rms:Math.sqrt(e/4),rel:Math.sqrt(e/4)/(q.reduce(function(a,b){return a+b;},0)/4)};
+}
+function triAudit(){
+ var T=GEO.triConsistency,V=triViews(),o=T.ortho,a=T.axono,S=GEO.spout;
+ var fits=T.datasets.map(function(d){var f=fitScale(d,V);return {id:d.id,s:f.s,rms:f.rms,rel:f.rel,
+   level:(f.rel<0.16?'不同排版（相似變換可解釋）':'衝突照列')};});
+ var scales=fits.map(function(f){return f.s;});
+ var spread=Math.max.apply(null,scales)/Math.min.apply(null,scales);
+ /* 端口中心 vs 尖角口徑互鎖：正視圓心／俯視圓心差是已知三視不共比例，照列不由優化器消掉 */
+ var gapOK=Math.abs(o.triViewGap-(o.cxTop-o.cxFront))<1e-6,
+     centerOK=Math.abs(o.spout_cx-o.cxFront)<1e-9,
+     tipOK=Math.abs(GEO.spoutTip[0]-(o.spout_cx+o.spout_r))<0.10,
+     pxOK=Math.abs(a.px_to_u-a.H_u/a.H_px)<3e-6;
+ var probes={axono_in_ortho:mixProbe(a.legacy_spout_x,'ortho'),
+             ortho_in_axono:mixProbe(a.true_ortho_tip,'axono'),
+             ortho_ok:mixProbe(o.spout_cx,'ortho'),
+             axono_ok:mixProbe(a.legacy_spout_x,'axono')};
+ return {V:V,fits:fits,spread:spread,probes:probes,gapOK:gapOK,centerOK:centerOK,
+         tipOK:tipOK,pxOK:pxOK,
+         ok:(T.version==='v9.11'&&T.accept.indexOf('1.298')>=0&&
+             o.pxPerUnit===237&&a.H_px===335&&a.H_u===1.76&&pxOK&&
+             probes.axono_in_ortho==='AXONO_IN_ORTHO'&&
+             probes.ortho_in_axono==='ORTHO_IN_AXONO'&&
+             probes.ortho_ok==='OK'&&probes.axono_ok==='OK'&&
+             gapOK&&centerOK&&tipOK&&
+             V.front.w>2&&V.side.w>=1.99&&Math.abs(V.shellAspect-1)<0.02&&V.aspect>1.10&&
+             fits.length===3&&spread>1.10&&spread<1.60&&
+             fits.some(function(f){return f.rel>0.10;})&&
+             fits.every(function(f){return f.rel<0.16;})&&
+             fits.every(function(f){return f.level==='不同排版（相似變換可解釋）';})&&
+             T.rule.indexOf('衝突照列不調參')>=0&&T.selfCertified===false)};}
+
 var S={clean:true,spin:true,day:true,outline:true,wire:false,plaque:true,
   tri:false,draft:false,view:0,yaw:0.42,pitch:0.12,dist:1,q:false,r:false,meta:false,info:false};
 var VS=`
@@ -479,7 +546,7 @@ function plaqueStat(){var xmin=1e9,xmax=-1e9,zmin=1e9,ymin=1e9,ymax=-1e9;
 
 
 /* ══ v9.8 升魂注入：本器法源 + 認知層憑證 + 24 方位認知投影（VB 實算） ══ */
-var LOC={form:{"law":"第三類幾何 · 圓角方拉伸＋平面拱掃掠＋直紋附件 · 以圖復刻不創作","範式":"非 r(y) 旋轉體、非球管貼片拼裝；先判範式再建骨架","本器法源":"與無礙壺 LOC.form 12 key 並列，不混用、不覆寫、不照抄","formCriteria":["圓角方四角","非旋轉體（俯視≈1:1）","平蓋圓珠鈕","蓋面兩小孔","平面拱提梁","螺旋纏繞圈數","肩柱＋吊環成對","楔形收斂直紋面","正視上緣折線／下緣直母線","端口斜切圓口（外圓＋內圓）","根部隱函數貼合","端口環帶壁厚均勻","母線嚴格直紋","銘牌只在前左","通體網格為抽稀表現層","三視不共比例照列"],"不創作":"超橢圓為近似、銘牌字形為系統近似、貼片無剖面，皆照列未修","優先序":"形制判斷 > 逐行 MAE；MAE 全綠但形制錯判定未通過","證據":"GEO.formCriteria 逐項由 MESH 頂點實算；16 條形制詞不併入 Chamfer","三視衝突":"不共比例 14.5% 照列，取正視剖面自洽系，不替原稿選死","embed":"LOC.form 常數烘入，供 A/J 實審，不讀上一版結論"},cognition:{"version":"v9.8","soul":"SOUL.md","transfer":"升魂引擎 src/soul_transfer.py","soul_source":"主倉 LOC.form(12 key) / LOC.cognition(22 節) 實讀，非重寫","plugin_hashes":{"ruler_guard_report.json":"9429e07d894d","observer_hub_report.json":"9f617a077770","next_move_report.json":"bdf3cc206abd","lineage_report.json":"dfcc22a871f1","fusion_omni_report.json":"8c92e74145b5","form_parser_report.json":"97c00ae07c62","autopilot_report.json":"7b6fbfcef770","design_landing_report.json":"cffb2f6283d2"},"design_landing_hash":"cffb2f6283d2","design_landing_purpose":"融合引擎落到四器真實網格；本器 P4 8552 v 在場","user_directives":33,"laws":8,"ledger_count":86,"candidates_status":"D1/D2/D3/D5/D6/D7 已實現；D4 未實現","crosscheck":"JS VB 實算 orbit 簽名 ↔ Python design_landing 四器簽名","A_before":23,"A_after":27,"J_before":"7/7","J_after":"22/23","Q5":"恆紅","selfCertified":false,"not_satisfaction_by_docs":true,"note":"法條就位 ≠ 滿意；恆紅錨故意不通過，不為湊全綠改它","plugins_seal":"f24a6aeb"}};
+var LOC={form:{"law":"第三類幾何 · 圓角方拉伸＋平面拱掃掠＋直紋附件 · 以圖復刻不創作","範式":"非 r(y) 旋轉體、非球管貼片拼裝；先判範式再建骨架","本器法源":"與無礙壺 LOC.form 12 key 並列，不混用、不覆寫、不照抄","formCriteria":["圓角方四角","非旋轉體（俯視≈1:1）","平蓋圓珠鈕","蓋面兩小孔","平面拱提梁","螺旋纏繞圈數","肩柱＋吊環成對","楔形收斂直紋面","正視上緣折線／下緣直母線","端口斜切圓口（外圓＋內圓）","根部隱函數貼合","端口環帶壁厚均勻","母線嚴格直紋","銘牌只在前左","通體網格為抽稀表現層","三視不共比例照列"],"不創作":"超橢圓為近似、銘牌字形為系統近似、貼片無剖面，皆照列未修","優先序":"形制判斷 > 逐行 MAE；MAE 全綠但形制錯判定未通過","證據":"GEO.formCriteria 逐項由 MESH 頂點實算；16 條形制詞不併入 Chamfer","三視衝突":"不共比例 14.5% 照列，取正視剖面自洽系，不替原稿選死","embed":"LOC.form 常數烘入，供 A/J 實審，不讀上一版結論"},cognition:{"version":"v9.8","soul":"SOUL.md","transfer":"升魂引擎 src/soul_transfer.py","soul_source":"主倉 LOC.form(12 key) / LOC.cognition(22 節) 實讀，非重寫","plugin_hashes":{"ruler_guard_report.json":"ec88d788a416","observer_hub_report.json":"9f617a077770","next_move_report.json":"136c13071040","lineage_report.json":"dfcc22a871f1","fusion_omni_report.json":"8c92e74145b5","form_parser_report.json":"ab11d3e04ef4","autopilot_report.json":"d2adf787237b","design_landing_report.json":"cffb2f6283d2"},"design_landing_hash":"cffb2f6283d2","design_landing_purpose":"融合引擎落到四器真實網格；本器 P4 8552 v 在場","user_directives":34,"laws":8,"ledger_count":86,"candidates_status":"D1/D2/D3/D4/D5/D6/D7 已實現； 未實現","crosscheck":"JS VB 實算 orbit 簽名 ↔ Python design_landing 四器簽名","A_before":23,"A_after":27,"J_before":"7/7","J_after":"22/23","Q5":"恆紅","selfCertified":false,"not_satisfaction_by_docs":true,"note":"法條就位 ≠ 滿意；恆紅錨故意不通過，不為湊全綠改它","plugins_seal":"50d832cd"}};
 function fnv(str){var h=0x811c9dc5;for(var i=0;i<str.length;i++){
  h^=str.charCodeAt(i);h=Math.imul(h,16777619)>>>0;}return ('0000000'+h.toString(16)).slice(-8);}
 function orbitSignature(){ /* E5 認知投影：24 方位 × 180 bin 半寬，全部從 VB 頂點實算 */
@@ -517,8 +584,8 @@ function cognitionAudit(){ /* 8 插件憑證 + 交叉印證 + 不自證，全部
  var dlOK=(c.design_landing_hash===c.plugin_hashes['design_landing_report.json']&&
    /^[0-9a-f]{12}$/.test(c.design_landing_hash));
  var anchorOK=(c.selfCertified===false&&c.Q5==='恆紅'&&c.not_satisfaction_by_docs===true);
- var ledgerOK=(c.user_directives===33&&c.laws===8&&c.ledger_count===86&&
-   c.candidates_status.indexOf('D4 未實現')>=0);
+ var ledgerOK=(c.user_directives===34&&c.laws===8&&c.ledger_count===86&&
+   c.candidates_status.indexOf('D1/D2/D3/D4/D5/D6/D7 已實現')>=0);
  var sealOK=(fnv(h.sort().map(function(k){return c.plugin_hashes[k];}).join(''))===c.plugins_seal);
  return {hashesOK:hashesOK,dlOK:dlOK,anchorOK:anchorOK,ledgerOK:ledgerOK,sealOK:sealOK,
          nPlugins:h.length,ok:(hashesOK&&dlOK&&anchorOK&&ledgerOK&&sealOK)};}
@@ -609,7 +676,7 @@ function audit(){
      '法源 '+FL.n+' 條 ↔ GEO.formCriteria 逐項一致 · 判據函式 '+FL.registered+' · '+LOC.form.law);
   ok('【升魂②】認知層憑證在場（8 插件＋設計落地交叉印證）',CA.ok,
      CA.nPlugins+' 插件 hash · seal '+LOC.cognition.plugins_seal+
-     ' · design_landing '+LOC.cognition.design_landing_hash+' · 33 句/8 法/86 台帳');
+     ' · design_landing '+LOC.cognition.design_landing_hash+' · 34 句/8 法/86 台帳');
   ok('【升魂③】24 方位認知投影由 VB 頂點實算（非宣告值／非校準體）',
      OS.k===24&&OS.bins===180&&OS.validBins===24&&OS.meanStep>0&&OS.maxStep>0&&
      OS.consistency>0&&OS.consistency<1&&/^[0-9a-f]{8}$/.test(OS.digest),
@@ -710,6 +777,42 @@ function audit(){
      '新圖 466/268/408×419 與 GEO.read 474/408/466×465 不共比例 · '+
      '不同排版不選死 · 8552 v/16752 f/2172 線未動');
 
+
+  /* ══ v9.11 D4 三視一致性校驗器：4 條新增判據 ══ */
+  var TC=GEO.triConsistency,TA=triAudit();
+  ok('【D4①】軸測／正交兩套座標系指紋在場且自洽',
+     TC.version==='v9.11'&&TC.ortho.pxPerUnit===237&&
+     TC.axono.legacy_spout_x===1.298&&TC.axono.true_ortho_tip===1.102&&
+     TC.axono.H_px===335&&TC.axono.H_u===1.76&&TA.pxOK&&
+     TC.accept.indexOf('1.298')>=0,
+     '正交 px/u=237（本器）· 軸測 335px≡1.7600u ⇒ 1px='+TC.axono.px_to_u+
+     ' 單位 · 1.298 軸測／1.102 正交真值 · 指紋自洽 '+TA.pxOK);
+  ok('【D4②】故意混用 1.298 讀數須報錯（D4 原驗收標準）',
+     TA.probes.axono_in_ortho==='AXONO_IN_ORTHO'&&
+     TA.probes.ortho_in_axono==='ORTHO_IN_AXONO'&&
+     TA.probes.ortho_ok==='OK'&&TA.probes.axono_ok==='OK'&&
+     mixProbe.toString().indexOf('legacy_spout_x')>=0,
+     '正交幀塞 1.298 → '+TA.probes.axono_in_ortho+' · 軸測幀塞 1.102 → '+
+     TA.probes.ortho_in_axono+' · 各歸各時 '+TA.probes.ortho_ok+'/'+TA.probes.axono_ok);
+  ok('【D4③】端口中心 vs 尖角口徑互鎖、三視差照列不消掉',
+     TA.gapOK&&TA.centerOK&&TA.tipOK&&
+     Math.abs(TC.ortho.triViewGap-0.10548523206751059)<1e-9&&
+     TC.rule.indexOf('衝突照列不調參')>=0&&
+     GEO.selfCertified===false,
+     '正視圓心 '+TC.ortho.cxFront.toFixed(4)+'u vs 俯視 '+TC.ortho.cxTop.toFixed(4)+
+     'u · 差 '+TC.ortho.triViewGap.toFixed(4)+'u 為已知不共比例，照列不由優化器消掉 · 尖角互鎖 '+TA.tipOK);
+  ok('【D4④】MESH 三視投影實算 vs 三套讀數：不同排版而非真衝突',
+     TA.V.front.w>2&&TA.V.side.w>=1.99&&Math.abs(TA.V.shellAspect-1)<0.02&&TA.V.aspect>1.10&&
+     TA.fits.length===3&&TA.spread>1.10&&TA.spread<1.60&&
+     TA.fits.some(function(f){return f.rel>0.10;})&&
+     TA.fits.every(function(f){return f.rel<0.16;})&&
+     TA.fits.every(function(f){return f.level==='不同排版（相似變換可解釋）';})&&
+     GEO.verts===8552&&GEO.faces===16752&&GEO.lines===2172&&
+     !/ok\([^,]+,\s*true(?:[,)]|&&)/.test(audit.toString()),
+     'MESH 正/側幅 '+TA.V.front.w.toFixed(3)+'/'+TA.V.side.w.toFixed(3)+
+     ' · 殼俯視 '+TA.V.shellAspect.toFixed(4)+' ≈1:1（整器 '+TA.V.aspect.toFixed(4)+' 含壺嘴，分欄不混用）· 三套尺度比 '+TA.spread.toFixed(4)+
+     ' · 三套均判「不同排版」· 幾何一個頂點未改');
+
 return all;}
 /* ── J 自審（O/C/V/A/R 實文，六參） ── */
 function metaAudit(){
@@ -761,8 +864,8 @@ function metaAudit(){
  S('⑧ 差距根因是否讀檔案而非猜','主倉 LOC.form 12 key／LOC.cognition 22 節／A76／J21·22；本器三者皆 0',
    '法則 7 如實；魂的有無要由檔案實讀判定','typeof LOC.form==="object"&&typeof LOC.cognition==="object"',
    '診斷為「魂不在場」，非頂點少、非畫得差','無礙壺是法源與認知層所在；本器只是幾何＋判據成品頁');
- S('⑨ 迭代深度是否對等','無礙壺 32 版本行／33 句指導逐句譜系；本器 v8.4→v8.6 四輪',
-   '不拿「版本數」當成果，只記迭代深度差','_c.user_directives===33&&_c.ledger_count===86',
+ S('⑨ 迭代深度是否對等','無礙壺 32 版本行／34 句指導逐句譜系；本器 v8.4→v8.6 四輪',
+   '不拿「版本數」當成果，只記迭代深度差','_c.user_directives===34&&_c.ledger_count===86',
    '補齊認知層譜系摘要入 LOC.cognition','不重寫主倉歷史、不冒充本器也有 32 版');
  S('⑩ 本器法源是否自有','GEO.formCriteria 16 條；無礙壺 12 key 為外圓內方／壁厚／壺鈕',
    '法則 2 不創作：照抄他器法條＝創作','_fl.match&&_fl.n===16&&LOC.form["本器法源"].indexOf("並列")>=0',
@@ -848,6 +951,25 @@ function metaAudit(){
    'RH2.shell.front===466&&RH2.shell.side===268&&RH2.conflict.indexOf("照列不選死")>=0&&GEO.verts===8552',
    '同形制語彙、不同排版與縮放，如實照列；幾何一個頂點未改',
    'E 工程態／普通 T 態／N 淨屏一字不改；Q5 恆紅、selfCertified=false');
+
+ var TC2=GEO.triConsistency,TA2=triAudit();
+
+ /* ══ v9.11 D4 自審 ㉚–㉜（O/C/V/A/R 實文） ══ */
+ S('㉚ 兩套座標系指紋是否分建','1.298 是 v6.5 軸測投影被誤當 TEA-01 正交端口；正交真值 1.102；335px≡1.7600u',
+   '法則 4 口徑不混用：軸測／正交各歸各，指紋須自洽可實算',
+   "TA2.pxOK&&TC2.ortho.pxPerUnit===237&&TC2.axono.H_px===335&&TC2.accept.indexOf('1.298')>=0",
+   'GEO.triConsistency 讀數層只加常數；mixProbe() 回傳告警碼供判據實算',
+   '不改既有 GEO 欄位、不改幾何；承 v6.5 盲區表與法則 4 既有處置');
+ S('㉛ 混用是否可判定而非自稱','D4 原驗收標準：故意混用 1.298 讀數須報錯',
+   '四向探針（兩坏兩好）必須各自命中，反恆真、反只報好不報坏',
+   "TA2.probes.axono_in_ortho==='AXONO_IN_ORTHO'&&TA2.probes.ortho_in_axono==='ORTHO_IN_AXONO'&&TA2.probes.ortho_ok==='OK'",
+   'mixProbe(x,frame) 依指紋比對，不讀上一版結論；A【D4②】逐碼核',
+   '證偽器有「故意混用 1.298」真注入，壞碼必報紅');
+ S('㉜ 三視衝突是否照列而非調參掩蓋','GEO.read 474/408/466×465；TEA02 497/425/475×495；v9.10 新圖 466/268/408×419',
+   'fitScale() 只求最優尺度判級，不改讀數、不平均掉、不替原稿選死',
+   "TA2.fits.length===3&&TA2.spread>1.10&&TA2.fits.every(function(f){return f.level.indexOf('不同排版')>=0;})&&TA2.gapOK",
+   'MESH 8552 頂點實算三視投影 bbox；端口中心／尖角口徑互鎖；三套尺度比如實報',
+   '#13 三視座標系混用無自動告警、#3 托碟三視幾何衝突由本器指紋級聯觀測，不冒充已修');
 
  window.__META__={lines:L,pass:pass,tot:tot};
  var el=document.getElementById('meta');

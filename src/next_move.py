@@ -35,7 +35,8 @@ OPEN = ("未實現", "未实现", "待下一輪", "pending", "eligible_pending")
 # 即「交付狀態未進推薦器」＝模式 P 的變體。改為動態聯讀，不改排序優先級。
 PLUGIN_FILE = {"D1": "src/ruler_guard.py", "D2": "src/observer_hub.py",
                "D5": "src/next_move.py", "D6": "src/lineage.py",
-               "D7": "src/autopilot.py", "D3": "src/form_parser.py"}
+               "D7": "src/autopilot.py", "D3": "src/form_parser.py",
+               "D4": "src/tri_consistency.py"}
 
 
 def delivered_plugins(cands):
@@ -172,15 +173,18 @@ def selfcheck(rows, cands, pool, drifts, delivered=None):
     mixed.sort(key=lambda x: (int(x["pr"][1]), -x["impact"], x["id"]))
     ordered = [x["pr"] for x in pool]
     viol = any(ordered[i] > ordered[i + 1] for i in range(len(ordered) - 1))
-    # S7 第四次遷移（v9.5）：舊「mixed[0].pr == "P1"」寫死 S22 人工基線，
-    # D2/D7 交付後池內最高為 P2 ⇒ 假紅（模式 S：證偽器寫死歷史基線）。
-    # 改寫為「與池內實際最高優先級一致」，不放寬：仍須單調、合成樣本仍不得越級。
-    checks.append(dict(name="優先級 P0–P4 單調（S7 遷移）", injected="合成 P3／影響面 99 塞池首",
-                       blocked=(not viol and mixed[0]["pr"] == pool[0]["pr"]
-                                and mixed[0]["id"] != "SYNTH_P3"),
+    # S7 第四次遷移（v9.5）：舊「mixed[0].pr == "P1"」寫死 S22 人工基線（已過時）。
+    # S7 第六次遷移（v9.11，模式 AX）：D4 交付後 D1–D7 全 closed、#13 狀態收口，
+    #   池內只剩 P4 一項 ⇒ 舊「mixed[0].pr == pool[0].pr」再度假紅（證偽器寫死池結構）。
+    #   改為「合成 P3 不得越過任何更優優先級項」的直接排序單測，不放寬、不刪舊錨。
+    si = next(i for i, x in enumerate(mixed) if x["id"] == "SYNTH_P3")
+    no_leap = (all(int(x["pr"][1]) <= 3 for x in mixed[:si]) and
+               all(int(x["pr"][1]) >= 3 for x in mixed[si+1:]))
+    checks.append(dict(name="優先級 P0–P4 單調（S7 第六次遷移）", injected="合成 P3／影響面 99 塞池首",
+                       blocked=(not viol and no_leap and mixed[si]["pr"] == "P3"),
                        note="S1 優先級寫死，不得因影響面代理大而越級；"
-                            "合成樣本排到第 %d 位" %
-                            (1 + next(i for i, x in enumerate(mixed) if x["id"] == "SYNTH_P3"))))
+                            "合成樣本排到第 %d 位（池內最高 %s，未越級=%s）" %
+                            (si + 1, pool[0]["pr"] if pool else "空", no_leap)))
 
     # 假紅 2：狀態漂移不報（模式 P）；治理後應為「無漂移」，故判據改成
     # 「治理前確曾抓到 2 處 + 治理後 0 處 + 回寫命中断言在場」三合一，不放寬成恆真。
