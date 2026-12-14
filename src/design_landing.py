@@ -39,8 +39,8 @@ PROJECTS = [
          note="3072 v / 2880 quads；50 環逐行實掃"),
     dict(id="P3", name="小鹿（v8.1 數學對齊）", file="deer-3d/index.html", kind="flat7",
          note="6278 v / 6138 quads；用戶曾言「差距還很大」"),
-    dict(id="P4", name="般若自在燒壺（v8.6/8.7）", file="prajna-kettle-3d/index.html", kind="flat7",
-         note="8552 v / 16752 faces；第三類幾何"),
+    dict(id="P4", name="般若自在燒壺（v8.6/8.7 / v9.14 八方托碟）", file="prajna-kettle-3d/index.html", kind="flat7",
+         note="8746 v / 16944 faces；第三類幾何；v9.14 起含 part7 八方托碟 194 v（原 8552 v 逐值未動）"),
 ]
 
 _spec = importlib.util.spec_from_file_location("ruler_guard", os.path.join(ROOT, "src/ruler_guard.py"))
@@ -266,7 +266,9 @@ def main():
     for p in PROJECTS:
         meshes[p["id"]] = load_mesh(p["kind"], os.path.join(ROOT, p["file"]))
 
-    declared = {"P1": 3588, "P2": 3072, "P3": 6278, "P4": 8552}
+    # S7 第九次遷移（v9.14）：P4 幾何升級（原 8552 v 逐值未動 + 八方托碟 194 v），
+    # 登記值跟上實讀，不刪「宣告 == 實讀」斷言、不放寬口徑。
+    declared = {"P1": 3588, "P2": 3072, "P3": 6278, "P4": 8746}
     real = {k: int(v.shape[0]) for k, v in meshes.items()}
     assert declared == real, ("宣告頂點數與 HTML 實讀不符", declared, real)
 

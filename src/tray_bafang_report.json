@@ -1,0 +1,139 @@
+{
+  "version": "v9.14",
+  "engine": "src/tray_bafang.py",
+  "plugin": "八方托碟幾何落地（第一次真的動幾何）",
+  "base_hash": "6e6603e6",
+  "geometry": {
+    "k": 1.3541666666666667,
+    "Aeff": 1.3,
+    "Beff": 2.275,
+    "thick": 0.35208333333333336,
+    "ytop": -0.002,
+    "ybot": -0.35408333333333336,
+    "rmax": 1.1981900745819731,
+    "rmax_new": 1.6225490593297553,
+    "axial_half": 1.3,
+    "basis": "原稿 468/360=1.30 為像素寬度口徑 ⇒ 縮放基準取軸向半寬 A=0.96；極徑最大 r_max 另欄照列（模式 BH）",
+    "eps": 0.002,
+    "ring_n": 48,
+    "new_verts": 194,
+    "new_faces": 192,
+    "new_lines": 104,
+    "part": 7,
+    "formula": "r(a)=min(A/max(|cos a|,|sin a|), B/(|cos a|+|sin a|))",
+    "sources": [
+      "GEO.bafang(v9.13)",
+      "docs/05_TEA01形制对齐报告.md",
+      "docs/07_比例核对报告.md"
+    ],
+    "minimal": [
+      "等截面直紋側壁（docs/05 提「上寬下略窄」但未給係數，不臆造）",
+      "防共面 ε=0.002",
+      "抽稀線框每 6 點一豎線"
+    ],
+    "verdict": "八方托碟已落網格 · 原 8552 頂點逐值未動 · 不算滿意",
+    "selfCertified": false
+  },
+  "S7": {
+    "migrated": "第九次",
+    "combo": 7,
+    "dual": 10,
+    "single": 13,
+    "note": "舊「核計數」斷言整體遷移為「逐值 FNV 核」，語義更強、不刪、不放寬"
+  },
+  "counts": {
+    "verts": 8746,
+    "faces": 16944,
+    "lines": 2276,
+    "part7": 194
+  },
+  "mode_BH": "把 v9.13 極徑最大 r_max 當成原稿像素寬度口徑，bbox 半寬只到 1.0416（應 1.30）致 3 條假紅 → 認出 468/360 是 bbox 寬度，縮放基準改取軸向半寬 A=0.96，極徑另欄照列（改尺子不改判據）",
+  "A": "47→53",
+  "J": "37/38→40/41",
+  "geometry_untouched": false,
+  "falsifier": "7/7",
+  "checks": [
+    {
+      "name": "篡改原網格一個頂點（R1 逐值核）",
+      "blocked": true,
+      "bad": [
+        9,
+        9,
+        9
+      ],
+      "J": "40/41",
+      "err": null
+    },
+    {
+      "name": "把一個 part7 tag 改成 6（R3 尾端互鎖）",
+      "blocked": true,
+      "bad": [
+        11,
+        11,
+        11
+      ],
+      "J": "40/41",
+      "err": null
+    },
+    {
+      "name": "恆真斷言注入（判據自己壞掉）",
+      "blocked": true,
+      "bad": [
+        6,
+        6,
+        6
+      ],
+      "J": "40/41",
+      "err": null
+    },
+    {
+      "name": "口徑混用：triViews 改回全頂點（R2 分欄失效）",
+      "blocked": true,
+      "bad": [
+        3,
+        3,
+        3
+      ],
+      "J": "40/41",
+      "err": null
+    },
+    {
+      "name": "模式 BH 重演：縮放基準改回極徑 r_max",
+      "blocked": true,
+      "bad": [
+        3,
+        3,
+        3
+      ],
+      "J": "40/41",
+      "err": null
+    },
+    {
+      "name": "引三份資料原句",
+      "blocked": true,
+      "bad": [
+        0,
+        1,
+        0
+      ],
+      "J": "40/41",
+      "err": null
+    },
+    {
+      "name": "誠實綠放行（正常檔）",
+      "blocked": true,
+      "bad": [
+        0,
+        0,
+        0
+      ],
+      "J": "40/41",
+      "err": null
+    }
+  ],
+  "mode_BJ": "新段 part tag 用 5 位小數格式與原網格整數 tag 不一致，證偽注入打不到（尺子壞）→ 格式化對齊整數 tag",
+  "mode_BI": "part7 沿用 FS 的「vPart>5.5 纏繞藤色」分支（口徑混用）→ 兩處 FS 新增 vPart>6.5 獨立托碟分色，纏繞色不改",
+  "node_check": 0,
+  "preview": "src/tray_bafang_preview.html",
+  "hash": "9e8823c95e98"
+}

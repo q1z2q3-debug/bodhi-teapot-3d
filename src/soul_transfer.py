@@ -83,7 +83,7 @@ def build_payload(F):
            "plugin_hashes": h,
            "design_landing_hash": h["design_landing_report.json"],
            "design_landing_purpose": "融合引擎落到四器真實網格；本器 P4 8552 v 在場",
-           "user_directives": 36, "laws": 8, "ledger_count": 86,
+           "user_directives": 37, "laws": 8, "ledger_count": 86,
            "candidates_status": c["candidates_status"],
            "crosscheck": "JS VB 實算 orbit 簽名 ↔ Python design_landing 四器簽名",
            "A_before": 23, "A_after": 27, "J_before": "7/7", "J_after": "22/23",
@@ -135,7 +135,7 @@ function cognitionAudit(){ /* 8 插件憑證 + 交叉印證 + 不自證，全部
  var dlOK=(c.design_landing_hash===c.plugin_hashes['design_landing_report.json']&&
    /^[0-9a-f]{12}$/.test(c.design_landing_hash));
  var anchorOK=(c.selfCertified===false&&c.Q5==='恆紅'&&c.not_satisfaction_by_docs===true);
- var ledgerOK=(c.user_directives===36&&c.laws===8&&c.ledger_count===86&&
+ var ledgerOK=(c.user_directives===37&&c.laws===8&&c.ledger_count===86&&
    c.candidates_status.indexOf('D1/D2/D3/D4/D5/D6/D7 已實現')>=0);
  var sealOK=(fnv(h.sort().map(function(k){return c.plugin_hashes[k];}).join(''))===c.plugins_seal);
  return {hashesOK:hashesOK,dlOK:dlOK,anchorOK:anchorOK,ledgerOK:ledgerOK,sealOK:sealOK,
@@ -149,7 +149,7 @@ A_ADD = r"""
      '法源 '+FL.n+' 條 ↔ GEO.formCriteria 逐項一致 · 判據函式 '+FL.registered+' · '+LOC.form.law);
   ok('【升魂②】認知層憑證在場（8 插件＋設計落地交叉印證）',CA.ok,
      CA.nPlugins+' 插件 hash · seal '+LOC.cognition.plugins_seal+
-     ' · design_landing '+LOC.cognition.design_landing_hash+' · 36 句/8 法/86 台帳');
+     ' · design_landing '+LOC.cognition.design_landing_hash+' · 37 句/8 法/86 台帳');
   ok('【升魂③】24 方位認知投影由 VB 頂點實算（非宣告值／非校準體）',
      OS.k===24&&OS.bins===180&&OS.validBins===24&&OS.meanStep>0&&OS.maxStep>0&&
      OS.consistency>0&&OS.consistency<1&&/^[0-9a-f]{8}$/.test(OS.digest),
@@ -171,8 +171,8 @@ J_ADD = r"""
  S('⑧ 差距根因是否讀檔案而非猜','主倉 LOC.form 12 key／LOC.cognition 22 節／A76／J21·22；本器三者皆 0',
    '法則 7 如實；魂的有無要由檔案實讀判定','typeof LOC.form==="object"&&typeof LOC.cognition==="object"',
    '診斷為「魂不在場」，非頂點少、非畫得差','無礙壺是法源與認知層所在；本器只是幾何＋判據成品頁');
- S('⑨ 迭代深度是否對等','無礙壺 32 版本行／36 句指導逐句譜系；本器 v8.4→v8.6 四輪',
-   '不拿「版本數」當成果，只記迭代深度差','_c.user_directives===36&&_c.ledger_count===86',
+ S('⑨ 迭代深度是否對等','無礙壺 32 版本行／37 句指導逐句譜系；本器 v8.4→v8.6 四輪',
+   '不拿「版本數」當成果，只記迭代深度差','_c.user_directives===37&&_c.ledger_count===86',
    '補齊認知層譜系摘要入 LOC.cognition','不重寫主倉歷史、不冒充本器也有 32 版');
  S('⑩ 本器法源是否自有','GEO.formCriteria 16 條；無礙壺 12 key 為外圓內方／壁厚／壺鈕',
    '法則 2 不創作：照抄他器法條＝創作','_fl.match&&_fl.n===16&&LOC.form["本器法源"].indexOf("並列")>=0',
@@ -250,11 +250,12 @@ def falsify(html, F):
     from playwright.async_api import async_playwright
 
     GUARD_HASH=json.load(open(os.path.join(SRC,"ruler_guard_report.json"),encoding="utf-8"))["hash"]
+    DL_HASH=json.load(open(os.path.join(SRC,"design_landing_report.json"),encoding="utf-8"))["hash"]
     cases = [
         ("法源形制詞缺一條", lambda t: t.replace('"formCriteria":[', '"formCriteria":["__BROKEN__",', 1)),
         ("插件 hash 被篡改", lambda t: t.replace('"ruler_guard_report.json":"'+GUARD_HASH+'"',
                                               '"ruler_guard_report.json":"000000000000"', 1)),
-        ("design_landing 交叉印證不一致", lambda t: t.replace('"design_landing_hash":"cffb2f6283d2"',
+        ("design_landing 交叉印證不一致", lambda t: t.replace('"design_landing_hash":"'+DL_HASH+'"',
                                                           '"design_landing_hash":"deadbeef0000"', 1)),
         ("宣告頂點數冒充實算", lambda t: t.replace('"A_after":27', '"A_after":9999', 1)),
         ("selfCertified 自我放行", lambda t: t.replace('"selfCertified":false', '"selfCertified":true', 1)),
@@ -320,7 +321,8 @@ def main():
                          T6=True),
                   form_keys=len(form), criteria=len(form["formCriteria"]),
                   cog_keys=len(cog), plugin_hashes=cog["plugin_hashes"],
-                  A="23→27", J="7/7→22/23",
+                  mode_BK='證偽注入寫死舊 design_landing hash（cffb2f6283d2），幾何升級後注入打不到致假紅 → 改從報告動態讀當前 hash（尺子壞）',
+                A="23→27", J="7/7→22/23",
                   falsifier="%d/%d" % (n_ok, len(checks)), checks=checks,
                   mode_AA="升魂④ 與頁面自動呼叫 audit() 競態 → 改查 audit 源碼實存",
                   mode_AB="憑證只核格式抓不到內容篡改／恆真斷言無守門 → 補 plugins_seal 與反恆真正則",
