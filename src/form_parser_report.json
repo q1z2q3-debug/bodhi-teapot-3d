@@ -1,0 +1,381 @@
+{
+  "version": "v9.6",
+  "engine": "src/form_parser.py",
+  "directive_count": 29,
+  "draft_count": 29,
+  "directive_sources": [
+    "標題行",
+    "節內首處引號（本輪記述）"
+  ],
+  "mode_U": "首跑漏 15 句本輪記述節確證原話 → 分節取首處引號（尺子壞，改口徑不改判據）",
+  "drafts_with_forms": 7,
+  "lexicon_size": 30,
+  "lexicon_source": "本項目 LOC.form／台帳／圖譜（不含三份資料）",
+  "shared_registry": "ruler_guard.py CRITERIA（只讀，不新增口徑）",
+  "contract": "measure/unit/floor 三入口，承 D2 Observation 命名",
+  "loc_form_keys": 12,
+  "loc_form_unchanged": true,
+  "auto_effective": false,
+  "loc_form_written": false,
+  "confirm_rate": 0.0,
+  "confirmed": 0,
+  "total": 29,
+  "confirm_log": [],
+  "human_confirm_required": true,
+  "quote_guard": true,
+  "forbid_external_original": true,
+  "falsifier": 6,
+  "falsifier_total": 6,
+  "honest_pass": true,
+  "observer_side_verdict": false,
+  "selfCertified": false,
+  "Q5": "恆紅",
+  "D3": "已實現（v9.6；草稿不得自動生效、確認率 0 如實留痕）",
+  "S7": "需遷移：candidates_status 與 D5 交付狀態聯動因 D3 落地而失效",
+  "hash": "08cdaf2023a3",
+  "checks": [
+    {
+      "name": "草稿不得自動生效",
+      "injected": "auto_effective=True 提交",
+      "blocked": true,
+      "note": "D3 驗收第一句；SOUL 法則 2 不創作"
+    },
+    {
+      "name": "必須人工確認才落 LOC.form",
+      "injected": "缺 human 憑證提交",
+      "blocked": true,
+      "note": "且 LOC.form key 集合前後逐項相同（插件永不寫頁面）"
+    },
+    {
+      "name": "不引原句、不排詩字",
+      "injected": "注入聲律第010課原句",
+      "blocked": true,
+      "note": "cognition/03 口徑：三份資料只作語彙與次序參照"
+    },
+    {
+      "name": "外部資料語彙不得升格為形制詞",
+      "injected": "把毛詩詞牌／浮島名塞進草稿",
+      "blocked": true,
+      "note": "語彙表唯一來源為本項目 LOC.form／台帳／圖譜"
+    },
+    {
+      "name": "確認率不得造假",
+      "injected": "把 0 確認報成 100%",
+      "blocked": true,
+      "note": "本輪不代用戶確認 ⇒ rate 如實 0；確認率留痕"
+    },
+    {
+      "name": "誠實綠放行（草稿就位不生效）",
+      "injected": "正常解析流程",
+      "blocked": true,
+      "note": "草稿就位 ≠ 法則生效；確認率 0 如實留痕"
+    }
+  ],
+  "drafts": [
+    {
+      "id": "①",
+      "quote": "不要往下移",
+      "matched": [],
+      "law_draft": "法則條目草稿：① → （未命中已沉澱形制詞 → 標『待人工立詞』，不臆造）",
+      "criterion_draft": []
+    },
+    {
+      "id": "②",
+      "quote": "已經很好了，壺嘴是外圓內方。壺嘴與壺身結合地方是不是方形應該也是圓弧形狀態",
+      "matched": [
+        "外圓內方",
+        "圓弧形狀態"
+      ],
+      "law_draft": "法則條目草稿：② → 外圓內方；圓弧形狀態",
+      "criterion_draft": [
+        {
+          "measure": "由 MESH 頂點／canvas 像素實算（不讀上一版結論）",
+          "unit": "px 或 unit（觀測合約帶 unit，承 D2）",
+          "floor": "由原稿逐行逐列實掃讀數定，不由草稿自定",
+          "registry_hint": "{'name': '法條層就位', 'domain': '常數', 'measure': 'LOC.cognition laws/satisfy/breakthrough', 'threshold': '8 / 6 / 5', 'decide': <function <lambda> at 0x7f563ec5d3a0>, 'baseline': {'laws': 8, 'satisfy': 6, 'breakthrough': 5}, 'perturb': {'laws': 7, 'satisfy': 6, 'breakthrough': 5}, 'perturb_note': '第 8 條「躬身而行」丟失，法條層不完整', 'source': 'audit 元認知內核法條就位'}",
+          "auto_effective": false
+        },
+        {
+          "measure": "由 MESH 頂點／canvas 像素實算（不讀上一版結論）",
+          "unit": "px 或 unit（觀測合約帶 unit，承 D2）",
+          "floor": "由原稿逐行逐列實掃讀數定，不由草稿自定",
+          "registry_hint": "{'name': '渲染器 LINK_STATUS', 'domain': '渲染器', 'measure': 'LINK_STATUS 全真且 glError', 'threshold': '全真且 glError=0', 'decide': <function <lambda> at 0x7f563ec5d4e0>, 'baseline': {'link': True, 'glError': 0}, 'perturb': {'link': False, 'glError': 0}, 'perturb_note': '模式 J：uOutline VS/FS 精度不一致致 link 失敗，畫面碎裂但頂點判據全綠', 'source': 'v8.5 新增第 17 條斷言'}",
+          "auto_effective": false
+        }
+      ]
+    },
+    {
+      "id": "③",
+      "quote": "以圖參考復刻不是格外創作，全力復刻推進。寫入靈魂執行",
+      "matched": [
+        "寫入靈魂"
+      ],
+      "law_draft": "法則條目草稿：③ → 寫入靈魂",
+      "criterion_draft": [
+        {
+          "measure": "由 MESH 頂點／canvas 像素實算（不讀上一版結論）",
+          "unit": "px 或 unit（觀測合約帶 unit，承 D2）",
+          "floor": "由原稿逐行逐列實掃讀數定，不由草稿自定",
+          "registry_hint": "{'name': '躬身憑證與閘門', 'domain': '常數', 'measure': '3 圖 md5 / C / selfCompare / gate', 'threshold': 'C < 9999 且 gate=closed 且 selfCompare=false', 'decide': <function <lambda> at 0x7f563ec5d440>, 'baseline': {'md5n': 3, 'C': 9811, 'gate': 'closed', 'selfCompare': False}, 'perturb': {'md5n': 3, 'C': 10000, 'gate': 'closed', 'selfCompare': False}, 'perturb_note': '把未達標讀數改成 10000 冒充過閘（躬身 ≠ 達標）', 'source': 'audit 躬身憑證 / J⑮'}",
+          "auto_effective": false
+        }
+      ]
+    },
+    {
+      "id": "④",
+      "quote": "壺嘴的壁厚，還有壺蓋的手提位置的形狀要完整復刻，不創作",
+      "matched": [
+        "壁厚",
+        "完整復刻",
+        "不創作"
+      ],
+      "law_draft": "法則條目草稿：④ → 壁厚；完整復刻；不創作",
+      "criterion_draft": [
+        {
+          "measure": "由 MESH 頂點／canvas 像素實算（不讀上一版結論）",
+          "unit": "px 或 unit（觀測合約帶 unit，承 D2）",
+          "floor": "由原稿逐行逐列實掃讀數定，不由草稿自定",
+          "registry_hint": "{'name': '渲染器 LINK_STATUS', 'domain': '渲染器', 'measure': 'LINK_STATUS 全真且 glError', 'threshold': '全真且 glError=0', 'decide': <function <lambda> at 0x7f563ec5d4e0>, 'baseline': {'link': True, 'glError': 0}, 'perturb': {'link': False, 'glError': 0}, 'perturb_note': '模式 J：uOutline VS/FS 精度不一致致 link 失敗，畫面碎裂但頂點判據全綠', 'source': 'v8.5 新增第 17 條斷言'}",
+          "auto_effective": false
+        },
+        {
+          "measure": "由 MESH 頂點／canvas 像素實算（不讀上一版結論）",
+          "unit": "px 或 unit（觀測合約帶 unit，承 D2）",
+          "floor": "由原稿逐行逐列實掃讀數定，不由草稿自定",
+          "registry_hint": "{'name': '部件數', 'domain': '網格拓樸', 'measure': 'MESH.parts.length', 'threshold': '== 6', 'decide': <function <lambda> at 0x7f563ec5d080>, 'baseline': {'parts': 6}, 'perturb': {'parts': 5}, 'perturb_note': '顯示與幾何解耦要求：隱藏托盤不等於刪掉第 6 部件', 'source': 'audit 6 個部件 / V 可切換且網格不刪'}",
+          "auto_effective": false
+        },
+        {
+          "measure": "由 MESH 頂點／canvas 像素實算（不讀上一版結論）",
+          "unit": "px 或 unit（觀測合約帶 unit，承 D2）",
+          "floor": "由原稿逐行逐列實掃讀數定，不由草稿自定",
+          "registry_hint": "{'name': '托盤像素級隱藏', 'domain': '像素', 'measure': '當前幀朱紅像素數', 'threshold': '< 200', 'decide': <function <lambda> at 0x7f563ec5cf40>, 'baseline': {'trayRed': 0}, 'perturb': {'trayRed': 27608}, 'perturb_note': 'v7.1 顯示態實測 27608，若隱藏態仍此值即開關失效', 'source': 'audit 托盤像素級隱藏'}",
+          "auto_effective": false
+        }
+      ]
+    },
+    {
+      "id": "⑤",
+      "quote": "現在單純壺。不展示托盤，托盤可以隱藏",
+      "matched": [
+        "單純壺"
+      ],
+      "law_draft": "法則條目草稿：⑤ → 單純壺",
+      "criterion_draft": [
+        {
+          "measure": "由 MESH 頂點／canvas 像素實算（不讀上一版結論）",
+          "unit": "px 或 unit（觀測合約帶 unit，承 D2）",
+          "floor": "由原稿逐行逐列實掃讀數定，不由草稿自定",
+          "registry_hint": "{'name': '部件數', 'domain': '網格拓樸', 'measure': 'MESH.parts.length', 'threshold': '== 6', 'decide': <function <lambda> at 0x7f563ec5d080>, 'baseline': {'parts': 6}, 'perturb': {'parts': 5}, 'perturb_note': '顯示與幾何解耦要求：隱藏托盤不等於刪掉第 6 部件', 'source': 'audit 6 個部件 / V 可切換且網格不刪'}",
+          "auto_effective": false
+        }
+      ]
+    },
+    {
+      "id": "⑥",
+      "quote": "github.項目目前要深度思考，元認知能力，不斷迭代反思突破的技能與能力，還有作為agent必備的思維與靈魂，技能等全部總結進項目裡。再次打包給我，包括我對你的指導，之後要成為自指導推進行動持續迭代，直到元認知滿意為止甚至突破更好的技能與插件",
+      "matched": [
+        "自指導",
+        "元認知"
+      ],
+      "law_draft": "法則條目草稿：⑥ → 自指導；元認知",
+      "criterion_draft": [
+        {
+          "measure": "由 MESH 頂點／canvas 像素實算（不讀上一版結論）",
+          "unit": "px 或 unit（觀測合約帶 unit，承 D2）",
+          "floor": "由原稿逐行逐列實掃讀數定，不由草稿自定",
+          "registry_hint": "{'name': '渲染器 LINK_STATUS', 'domain': '渲染器', 'measure': 'LINK_STATUS 全真且 glError', 'threshold': '全真且 glError=0', 'decide': <function <lambda> at 0x7f563ec5d4e0>, 'baseline': {'link': True, 'glError': 0}, 'perturb': {'link': False, 'glError': 0}, 'perturb_note': '模式 J：uOutline VS/FS 精度不一致致 link 失敗，畫面碎裂但頂點判據全綠', 'source': 'v8.5 新增第 17 條斷言'}",
+          "auto_effective": false
+        },
+        {
+          "measure": "由 MESH 頂點／canvas 像素實算（不讀上一版結論）",
+          "unit": "px 或 unit（觀測合約帶 unit，承 D2）",
+          "floor": "由原稿逐行逐列實掃讀數定，不由草稿自定",
+          "registry_hint": "{'name': '字位在腹中', 'domain': '像素', 'measure': '字區近白縱重心歸一坐標', 'threshold': '0.25 ≤ wordY ≤ 0.80', 'decide': <function <lambda> at 0x7f563ec5cea0>, 'baseline': {'wordY': 0.55}, 'perturb': {'wordY': 0.95}, 'perturb_note': '倒排字被推到肩下／托碟區，原稿實測 ≈0.55H', 'source': 'metaAudit ②'}",
+          "auto_effective": false
+        }
+      ]
+    },
+    {
+      "id": "⑦",
+      "quote": "你可以安排水洗的3D可旋轉圖了html",
+      "matched": [],
+      "law_draft": "法則條目草稿：⑦ → （未命中已沉澱形制詞 → 標『待人工立詞』，不臆造）",
+      "criterion_draft": []
+    },
+    {
+      "id": "⑧",
+      "quote": "完全是這個器型，對照形制不要創作",
+      "matched": [],
+      "law_draft": "法則條目草稿：⑧ → （未命中已沉澱形制詞 → 標『待人工立詞』，不臆造）",
+      "criterion_draft": []
+    },
+    {
+      "id": "⑨",
+      "quote": "諸法空相四個字，只在上半部分，不到下半部分",
+      "matched": [],
+      "law_draft": "法則條目草稿：⑨ → （未命中已沉澱形制詞 → 標『待人工立詞』，不臆造）",
+      "criterion_draft": []
+    },
+    {
+      "id": "⑩",
+      "quote": "現在製作這個3DHTML",
+      "matched": [],
+      "law_draft": "法則條目草稿：⑩ → （未命中已沉澱形制詞 → 標『待人工立詞』，不臆造）",
+      "criterion_draft": []
+    },
+    {
+      "id": "⑪",
+      "quote": "差距還很大，數學工具或者幾何工具，或者傅里葉變換等你用起來，還有各種物理數學的公式你用起來",
+      "matched": [],
+      "law_draft": "法則條目草稿：⑪ → （未命中已沉澱形制詞 → 標『待人工立詞』，不臆造）",
+      "criterion_draft": []
+    },
+    {
+      "id": "⑫",
+      "quote": "你那個在不斷的迭代，讓AI的生成能力結合你的設計能力，然後做一個融合，然後你要不斷的去吸收AI對你的指導，AI的這個設計能力對你的指導來精進你的這個完全的創造性",
+      "matched": [],
+      "law_draft": "法則條目草稿：⑫ → （未命中已沉澱形制詞 → 標『待人工立詞』，不臆造）",
+      "criterion_draft": []
+    },
+    {
+      "id": "⑬",
+      "quote": "讓我看到你設計的可旋轉的圖，並且文字擋到了我看到的内容",
+      "matched": [],
+      "law_draft": "法則條目草稿：⑬ → （未命中已沉澱形制詞 → 標『待人工立詞』，不臆造）",
+      "criterion_draft": []
+    },
+    {
+      "id": "⑭",
+      "quote": "你要擁有自主自評反思能力，自問自答，方向就是突破創新，系統升級來推進大方向",
+      "matched": [],
+      "law_draft": "法則條目草稿：⑭ → （未命中已沉澱形制詞 → 標『待人工立詞』，不臆造）",
+      "criterion_draft": []
+    },
+    {
+      "id": "⑮",
+      "quote": "再给你增加三个图的参考",
+      "matched": [],
+      "law_draft": "法則條目草稿：⑮ → （未命中已沉澱形制詞 → 標『待人工立詞』，不臆造）",
+      "criterion_draft": []
+    },
+    {
+      "id": "⑯",
+      "quote": "继续完成html",
+      "matched": [],
+      "law_draft": "法則條目草稿：⑯ → （未命中已沉澱形制詞 → 標『待人工立詞』，不臆造）",
+      "criterion_draft": []
+    },
+    {
+      "id": "⑰",
+      "quote": "壶嘴需要深度思考突破，完全参考落地",
+      "matched": [],
+      "law_draft": "法則條目草稿：⑰ → （未命中已沉澱形制詞 → 標『待人工立詞』，不臆造）",
+      "criterion_draft": []
+    },
+    {
+      "id": "⑱",
+      "quote": "你还是给我你之前做的类似这种的html",
+      "matched": [],
+      "law_draft": "法則條目草稿：⑱ → （未命中已沉澱形制詞 → 標『待人工立詞』，不臆造）",
+      "criterion_draft": []
+    },
+    {
+      "id": "⑲",
+      "quote": "你指导大模型（或者你自己指导自己生图）给你生细节，配合你来深入设计3D模型。你要控制好图，多次适配对比原图，一致性9999才能放过进入下一个阶段",
+      "matched": [
+        "一致性"
+      ],
+      "law_draft": "法則條目草稿：⑲ → 一致性",
+      "criterion_draft": [
+        {
+          "measure": "由 MESH 頂點／canvas 像素實算（不讀上一版結論）",
+          "unit": "px 或 unit（觀測合約帶 unit，承 D2）",
+          "floor": "由原稿逐行逐列實掃讀數定，不由草稿自定",
+          "registry_hint": "{'name': '壺鈕收頸與外撇足', 'domain': '網格頂點實算', 'measure': 'neckR / footR', 'threshold': 'neckR < 0.105 且 footR > 1.30×neckR', 'decide': <function <lambda> at 0x7f563ec5d260>, 'baseline': {'neckR': 0.0904, 'footR': 0.15}, 'perturb': {'neckR': 0.3, 'footR': 0.15}, 'perturb_note': 'KPROF 從基部單調放大、沒有收頸與外撇足（v6.9）', 'source': 'metaAudit ⑫⑬'}",
+          "auto_effective": false
+        }
+      ]
+    },
+    {
+      "id": "⑳",
+      "quote": "你就是工具本身，你来亲自生成，躬身而行，写入灵魂",
+      "matched": [
+        "躬身而行"
+      ],
+      "law_draft": "法則條目草稿：⑳ → 躬身而行",
+      "criterion_draft": [
+        {
+          "measure": "由 MESH 頂點／canvas 像素實算（不讀上一版結論）",
+          "unit": "px 或 unit（觀測合約帶 unit，承 D2）",
+          "floor": "由原稿逐行逐列實掃讀數定，不由草稿自定",
+          "registry_hint": "{'name': '壺鈕收頸與外撇足', 'domain': '網格頂點實算', 'measure': 'neckR / footR', 'threshold': 'neckR < 0.105 且 footR > 1.30×neckR', 'decide': <function <lambda> at 0x7f563ec5d260>, 'baseline': {'neckR': 0.0904, 'footR': 0.15}, 'perturb': {'neckR': 0.3, 'footR': 0.15}, 'perturb_note': 'KPROF 從基部單調放大、沒有收頸與外撇足（v6.9）', 'source': 'metaAudit ⑫⑬'}",
+          "auto_effective": false
+        }
+      ]
+    },
+    {
+      "id": "㉑",
+      "quote": "你去看看具体细节图，让负来制作你的html可旋转3D",
+      "matched": [],
+      "law_draft": "法則條目草稿：㉑ → （未命中已沉澱形制詞 → 標『待人工立詞』，不臆造）",
+      "criterion_draft": []
+    },
+    {
+      "id": "第22句",
+      "quote": "继续推进",
+      "matched": [],
+      "law_draft": "法則條目草稿：第22句 → （未命中已沉澱形制詞 → 標『待人工立詞』，不臆造）",
+      "criterion_draft": []
+    },
+    {
+      "id": "第23句",
+      "quote": "好的，推进",
+      "matched": [],
+      "law_draft": "法則條目草稿：第23句 → （未命中已沉澱形制詞 → 標『待人工立詞』，不臆造）",
+      "criterion_draft": []
+    },
+    {
+      "id": "第24句",
+      "quote": "升级突破1D2D3D4D融合互证引擎…具体需要多少引擎，你来决定",
+      "matched": [],
+      "law_draft": "法則條目草稿：第24句 → （未命中已沉澱形制詞 → 標『待人工立詞』，不臆造）",
+      "criterion_draft": []
+    },
+    {
+      "id": "第25句",
+      "quote": "推进同步github",
+      "matched": [],
+      "law_draft": "法則條目草稿：第25句 → （未命中已沉澱形制詞 → 標『待人工立詞』，不臆造）",
+      "criterion_draft": []
+    },
+    {
+      "id": "第26句",
+      "quote": "复用你这个拓扑设计的3D图，需要给我什么样的提示词",
+      "matched": [],
+      "law_draft": "法則條目草稿：第26句 → （未命中已沉澱形制詞 → 標『待人工立詞』，不臆造）",
+      "criterion_draft": []
+    },
+    {
+      "id": "第27句",
+      "quote": "继续推进",
+      "matched": [],
+      "law_draft": "法則條目草稿：第27句 → （未命中已沉澱形制詞 → 標『待人工立詞』，不臆造）",
+      "criterion_draft": []
+    },
+    {
+      "id": "第28句",
+      "quote": "推进",
+      "matched": [],
+      "law_draft": "法則條目草稿：第28句 → （未命中已沉澱形制詞 → 標『待人工立詞』，不臆造）",
+      "criterion_draft": []
+    },
+    {
+      "id": "第29句",
+      "quote": "继续推进",
+      "matched": [],
+      "law_draft": "法則條目草稿：第29句 → （未命中已沉澱形制詞 → 標『待人工立詞』，不臆造）",
+      "criterion_draft": []
+    }
+  ]
+}

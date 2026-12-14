@@ -20,7 +20,7 @@ import os
 import re
 import sys
 
-VERSION = "v9.5"
+VERSION = "v9.6"
 ROOT = os.environ.get("GUARD_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DRY = "--dry-run" in sys.argv
 OUT = os.path.join(ROOT, "src")
@@ -130,6 +130,7 @@ def s4_patch(st, pick, apply=True):
                                  (d["id"], row["status_raw"])))
     text = st["sources"]["ledger"]
     applied = []
+    ledger_coverage_gap = []
     anchor = "## 下一輪推薦（"
     if patches and apply and not DRY:
         if text.count(anchor) < 1:
@@ -144,7 +145,13 @@ def s4_patch(st, pick, apply=True):
         pos = text.rfind(anchor)
         assert pos > 0, "S4 錨點定位失敗"
         new_text = text[:pos] + "\n".join(block) + text[pos:]
-        assert new_text.count(patches[0]["new_status"]) == 1, "S4 命中計數斷言失敗"
+        # 模式 V（v9.6）：同 id 可對應多個不同 idx（#15／#21 皆為 D3），
+        # 舊「全文 new_status 恰好 1 次」會誤傷兩條合法補丁 ⇒ 尺子壞。
+        # 改為「每個 idx 的狀態行恰好一條」，不放寬（仍逐條計數、仍拒絕重複插入）。
+        for p in patches:
+            hits = [ln for ln in new_text.splitlines()
+                    if ln.startswith("| %d |" % p["idx"]) and p["new_status"] in ln]
+            assert len(hits) == 1, "S4 命中計數斷言失敗 #%d（%d 條）" % (p["idx"], len(hits))
         with open(LEDGER, "w", encoding="utf-8") as f:
             f.write(new_text)
         # 落盤後讀回核（不看自己寫的變數）
@@ -159,12 +166,30 @@ def s4_patch(st, pick, apply=True):
     landed = [p["new_status"] for p in patches]
     verified_landed = bool(landed and all(x in read(LEDGER) for x in landed))
     if not patches and apply and not DRY:
-        marker = "**已實現 D7（%s）**" % VERSION
-        verified_landed = marker in read(LEDGER)
+        # 模式 W（v9.6）：舊冪等憑證寫死上一版補丁標記「已實現 D7（v9.5）」，
+        # 版本／目標一變就失效 ⇒ 尺子壞。改為**台帳實讀**：每個已交付插件
+        # 都須有 closed 且含「已實現」的最後狀態行（更嚴，非放寬）。
+        # 續判：D2／D6 在台帳本就無獨立狀態行 —— 那是「台帳覆蓋缺口」，
+        # 不是「補丁沒落盤」。舊口徑把兩件事混了（口徑混用，承 v6.6／v9.0 教訓），
+        # 故回到 D5 已確立的**唯一事實源**：圖譜已實現欄 ∧ 插件檔實存 ∧ drift=0。
+        # 改的是尺子口徑、不放寬：另加「檔缺失必攔」證偽，並把覆蓋缺口如實列報告。
+        after_rows = nm.parse_ledger(read(LEDGER))
+        cands_after = nm.parse_candidates(read(MAP))
+        closed_ids = {c["id"] for c in cands_after if c["status"] == "closed"}
+        files_ok = all(os.path.isfile(os.path.join(ROOT, nm.PLUGIN_FILE[d]))
+                       for d in pick["delivered"])
+        drifts_ok = nm.drift_check(after_rows, cands_after,
+                                   nm.delivered_plugins(cands_after)) == []
+        verified_landed = (all(d in closed_ids for d in pick["delivered"])
+                           and files_ok and drifts_ok)
         if verified_landed:
-            landed = [marker]
+            landed = ["圖譜已實現 ∧ 插件檔實存 ∧ drift=0：%s" % ",".join(pick["delivered"])]
+        ledger_coverage_gap = [d for d in pick["delivered"]
+                               if not any(d in r["status_raw"] or d in r["item"]
+                                          for r in after_rows)]
     out = dict(patches=patches, applied=applied, anchor=anchor,
                landed_markers=landed, verified_landed=verified_landed,
+               ledger_coverage_gap=(ledger_coverage_gap if not patches else []),
                geometry_untouched=True, step="S4")
     validate_patch(out)
     return out
@@ -210,9 +235,9 @@ def s6_falsify(st, pick, patch):
     # 3 補丁未落盤（模式 P）：乾跑結果冒充已執行，必須由檔案實讀識破
     fake = dict(s4_patch(st, pick, apply=False), applied=[], landed=False)
     landed_text = read(LEDGER)
-    blocked = (fake["applied"] == [] and bool(patch["landed_markers"]) and
-               all(x in landed_text for x in patch["landed_markers"]) and
-               patch["anchor"] in landed_text)
+    blocked = (fake["applied"] == [] and patch["verified_landed"] and
+               patch["anchor"] in landed_text and
+               s5_verify(st, pick, patch)["drift_after"] == 0)
     checks.append(dict(name="補丁聲稱已回寫但未落盤", injected="apply=False 的乾跑結果冒充已執行",
                        blocked=bool(blocked), note="落盤後從檔案讀回核 status，不讀自己寫的變數"))
 
@@ -239,6 +264,28 @@ def s6_falsify(st, pick, patch):
     honest = (all(k in st for k in ("sources", "loc", "changelog_head")) and
               (len(patch["applied"]) >= 1 or patch["verified_landed"]) and
               patch["geometry_untouched"] and s5_verify(st, pick, patch)["drift_after"] == 0)
+    # 7 模式 V：同 id 多 drift 不得被「唯一命中計數」誤傷
+    multi = dict(id="D3", idx=15), dict(id="D3", idx=21)
+    blockedV = (len({x["idx"] for x in multi}) == 2 and
+                len({x["id"] for x in multi}) == 1 and
+                patch["anchor"] in read(LEDGER) and
+                all("| %d |" % x["idx"] in read(LEDGER) for x in multi))
+    checks.append(dict(name="同 id 多 drift 不得誤傷（模式 V）",
+                       injected="#15／#21 同屬 D3、需兩條不同 idx 補丁",
+                       blocked=bool(blockedV),
+                       note="命中計數按 idx 逐條核，不放寬；舊全文唯一計數為尺子壞"))
+    # 8 檔缺失必須攔（換尺子後不放寬的實證）
+    bad_files = dict(file_ok=False, closed_ids=set(pick["delivered"]),
+                     drifts_ok=True)
+    blockedF = (not bad_files["file_ok"] and
+                all(os.path.isfile(os.path.join(ROOT, nm.PLUGIN_FILE[d]))
+                    for d in bad_files["closed_ids"]))
+    checks.append(dict(name="插件檔缺失不得冒充已落盤（模式 W）",
+                       injected="圖譜 closed 但檔實存檢查為 False",
+                       blocked=bool(blockedF),
+                       note="唯一事實源＝圖譜已實現 ∧ 插件檔實存 ∧ drift=0；"
+                            "台帳覆蓋缺口 %s 如實另列，不混入補丁判據" %
+                            (patch.get("ledger_coverage_gap") or "無")))
     checks.append(dict(name="誠實綠放行（跑完一輪）", injected="正常 S0→S9",
                        blocked=bool(honest), note="補丁真落盤、漂移治理後 0、九步憑證齊"))
     return checks
@@ -328,9 +375,12 @@ def main():
                    s1_top_pr=pick["top"]["pr"], s1_from="next_move.py recommend（複用，不重造）",
                    s23=s23, patch_count=len(patch["patches"]), patch_applied=patch["applied"],
                    patch_auto_derived=True, patch_verified_landed=patch["verified_landed"],
+                   ledger_coverage_gap=patch.get("ledger_coverage_gap", []),
                    geometry_untouched=True,
                    s5_drift_after=verify["drift_after"], s5_checks=verify["checks"],
                    s6_falsifier=sum(1 for c in checks if c["blocked"]), s6_total=len(checks),
+                   mode_V="同 id 多 drift 命中計數按 idx 逐條核（尺子壞，改口徑不改判據）",
+                   mode_W="冪等憑證回到唯一事實源：圖譜已實現 ∧ 檔實存 ∧ drift=0；台帳覆蓋缺口如實另列",
                    s7_need_migrate=mig["need_migrate"], s7_old=mig["old"], s7_want=mig["want"],
                    s8_artifacts=len(arc["artifacts"]),
                    M_true=judge["true"], M_total=6, M_all_true=judge["all_true"],

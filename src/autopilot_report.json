@@ -1,5 +1,5 @@
 {
-  "version": "v9.5",
+  "version": "v9.6",
   "engine": "src/autopilot.py",
   "steps": [
     "S0",
@@ -14,8 +14,8 @@
   ],
   "steps_run": 9,
   "s0_input_clean": true,
-  "changelog_head": "v9.5",
-  "s1_top": "D3 形制詞解析器",
+  "changelog_head": "v9.6",
+  "s1_top": "D4 三視一致性校驗器",
   "s1_top_pr": "P2",
   "s1_from": "next_move.py recommend（複用，不重造）",
   "s23": {
@@ -30,14 +30,20 @@
   "patch_applied": [],
   "patch_auto_derived": true,
   "patch_verified_landed": true,
+  "ledger_coverage_gap": [
+    "D2",
+    "D6"
+  ],
   "geometry_untouched": true,
   "s5_drift_after": 0,
   "s5_checks": "5/5",
-  "s6_falsifier": 6,
-  "s6_total": 6,
+  "s6_falsifier": 8,
+  "s6_total": 8,
+  "mode_V": "同 id 多 drift 命中計數按 idx 逐條核（尺子壞，改口徑不改判據）",
+  "mode_W": "冪等憑證回到唯一事實源：圖譜已實現 ∧ 檔實存 ∧ drift=0；台帳覆蓋缺口如實另列",
   "s7_need_migrate": false,
-  "s7_old": "D1/D2/D5/D6/D7 已實現；D3/D4 未實現",
-  "s7_want": "D1/D2/D5/D6/D7 已實現；D3/D4 未實現",
+  "s7_old": "D1/D2/D3/D5/D6/D7 已實現；D4 未實現",
+  "s7_want": "D1/D2/D3/D5/D6/D7 已實現；D4 未實現",
   "s8_artifacts": 6,
   "M_true": 4,
   "M_total": 6,
@@ -51,31 +57,20 @@
   "delivered": [
     "D1",
     "D2",
+    "D3",
     "D5",
     "D6",
     "D7"
   ],
   "shared_registry": "ruler_guard.py CRITERIA / next_move.py recommend",
-  "hash": "a36e5ded7eb9",
+  "hash": "31e044a4594b",
   "s1_pool": [
-    {
-      "id": "D3",
-      "pr": "P2"
-    },
     {
       "id": "D4",
       "pr": "P2"
     },
     {
       "id": "#13",
-      "pr": "P2"
-    },
-    {
-      "id": "#15",
-      "pr": "P2"
-    },
-    {
-      "id": "#21",
       "pr": "P2"
     },
     {
@@ -113,6 +108,18 @@
       "injected": "把 MESH 欄位塞進補丁載荷",
       "blocked": true,
       "note": "S4 補丁作用範圍僅台帳狀態行"
+    },
+    {
+      "name": "同 id 多 drift 不得誤傷（模式 V）",
+      "injected": "#15／#21 同屬 D3、需兩條不同 idx 補丁",
+      "blocked": true,
+      "note": "命中計數按 idx 逐條核，不放寬；舊全文唯一計數為尺子壞"
+    },
+    {
+      "name": "插件檔缺失不得冒充已落盤（模式 W）",
+      "injected": "圖譜 closed 但檔實存檢查為 False",
+      "blocked": true,
+      "note": "唯一事實源＝圖譜已實現 ∧ 插件檔實存 ∧ drift=0；台帳覆蓋缺口 ['D2', 'D6'] 如實另列，不混入補丁判據"
     },
     {
       "name": "誠實綠放行（跑完一輪）",

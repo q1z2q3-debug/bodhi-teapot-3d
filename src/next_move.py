@@ -35,7 +35,7 @@ OPEN = ("未實現", "未实现", "待下一輪", "pending", "eligible_pending")
 # 即「交付狀態未進推薦器」＝模式 P 的變體。改為動態聯讀，不改排序優先級。
 PLUGIN_FILE = {"D1": "src/ruler_guard.py", "D2": "src/observer_hub.py",
                "D5": "src/next_move.py", "D6": "src/lineage.py",
-               "D7": "src/autopilot.py"}
+               "D7": "src/autopilot.py", "D3": "src/form_parser.py"}
 
 
 def delivered_plugins(cands):
