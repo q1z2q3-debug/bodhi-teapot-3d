@@ -2,6 +2,27 @@
 
 版本行格式：`## vX.Y — YYYY-MM-DD — 一句話`（可解析）。
 
+## v9.4 — 2026-12-14 — D2 观测器可插拔 + D5 交付状态联动（第 27 句「继续推进」）
+
+- S1 自动取最痛项 **P1 · D2 觀測器可插拔**（D5 推荐器 top、E8 达标准则独立佐证），非靠对话记忆
+- **D2** `src/observer_hub.py`：统一 `observe(sample)->Observation(value/unit/frame/digest/raw_hash)`；
+  四观测器 `PixelScan／VermilionMask／GlyphDice／DepthReadback` 经 Hub `register/unregister/swap` 可插拔；
+  **换观测器不改判据代码**由 `inspect.getsource(judge)` hash `a6d34954e0af` 前后一致＋AST 不引用观测器名实證
+- 真绿／已知坏样本 **4/4** 对判对、证伪 **6/6**（恒值观测器／未注册／口径混用／越权自造结论／不符合约注册／诚实绿）；
+  共用 D1 的 12 条 CRITERIA 作单一注册源（只读）
+- **D5 状态联动升级**：交付集合由硬编码 `{"D1"}` 改为「能力图谱已实现栏 ∧ src/ 插件档实存」动态联读，
+  加第 5 条证伪「已交付插件不得再占 top」；升级后 top 自主项由 D2 变为 **D7 自指導執行器**，checks **5/5**、drift **0**
+- 升级观测面变宽后**抓到旧遗漏**：台账 #14 仍写「已立項 D5」但 D5 已交付（模式 P 变体），补状态行治理；
+  能力图谱 D2 改「已實現（v9.4）」
+- **S7 第三次判据迁移**：`candidates_status` → `D1/D2/D5/D6 已實現；D3/D4/D7 未實現`；
+  D1 插件 `others`、页面 guard hash `931d3d7b7289`→`9429e07d894d`、D5 hash `ad4a7ad96b63`→`c99affcbbcde`
+  与验收脚本全部同步；旧断言改写标已过时、不删、不放宽
+- **模式 R**：PixelScan 首版量法「行峰 − 半列峰」自相消得负值，真绿被判红 → 尺子坏，改量法不改判据
+- 验收：双端 **A 73/73、J 18/19**（唯一红为法则 5 恒红锚 ⑮）、glError 0、零报错、`node --check 0`、
+  compileall 0、零外链、五插件链 hash 无漂移；**几何一个顶点未改**
+- 如实：不冒充突破（D2 是规则化量法适配器，非自主发现新模式）；闸门 9999 仍 closed、
+  D3/D4/D7 未实现、Q5 恒红、`LICENSE.md` 仍待确认
+
 ## v9.3.2 — 2026-12-14 — 拓扑 3D 图复用提示词（第 26 句）
 
 - 新增 `prompts/11_拓扑3D图复用提示词.md`：主提示词（可直接复制）＋槽位表＋

@@ -1,0 +1,86 @@
+{
+  "version": "v9.4",
+  "interface": "observe(sample)->Observation(value/unit/frame/digest/raw_hash)",
+  "observers": [
+    "PixelScan",
+    "VermilionMask",
+    "GlyphDice",
+    "DepthReadback"
+  ],
+  "observer_count": 4,
+  "registered_criteria": 12,
+  "registered_source": "ruler_guard.py CRITERIA（只讀共用）",
+  "judge_hash": "a6d34954e0af",
+  "judge_unchanged": true,
+  "judge_free_of_observers": true,
+  "swappable": true,
+  "green_pairs": 4,
+  "falsifier": 6,
+  "falsifier_total": 6,
+  "honest_pass": true,
+  "observer_side_verdict": false,
+  "selfCertified": false,
+  "Q5": "恆紅",
+  "S7": "需遷移：candidates_status 與 D5 交付狀態聯動因 D2 落地而失效",
+  "hash": "9f617a077770",
+  "checks": [
+    {
+      "name": "恆值觀測器（自身回喂）",
+      "injected": "換上固定回傳 9999 的觀測器",
+      "blocked": true,
+      "note": "真綠與壞樣本 raw_hash 相同 ⇒ 不得放行；對應模式 M 復讀機"
+    },
+    {
+      "name": "未註冊觀測器",
+      "injected": "呼叫不存在的觀測器名",
+      "blocked": true,
+      "note": "Hub 不靜默回退到預設觀測器"
+    },
+    {
+      "name": "口徑混用守門",
+      "injected": "unit 觀測交給 px 判據",
+      "blocked": true,
+      "note": "觀測合約帶 unit；不靠呼叫方自覺"
+    },
+    {
+      "name": "越權自造結論",
+      "injected": "觀測器直接回傳 verdict/selfCertified",
+      "blocked": true,
+      "note": "觀測側不得自判；合約缺 digest/raw_hash 即攔"
+    },
+    {
+      "name": "不符合約的註冊",
+      "injected": "把 dict 當觀測器註冊",
+      "blocked": true,
+      "note": "註冊入口校驗 issubclass(Observer)"
+    },
+    {
+      "name": "誠實綠放行（4/4 可插拔）",
+      "injected": "四觀測器各一對真綠／壞樣本",
+      "blocked": true,
+      "note": "換觀測器不改判據；判據源碼 hash a6d34954e0af"
+    }
+  ],
+  "green_detail": [
+    {
+      "observer": "PixelScan",
+      "green": true,
+      "bad_red": true
+    },
+    {
+      "observer": "VermilionMask",
+      "green": true,
+      "bad_red": true
+    },
+    {
+      "observer": "GlyphDice",
+      "green": true,
+      "bad_red": true
+    },
+    {
+      "observer": "DepthReadback",
+      "green": true,
+      "bad_red": true
+    }
+  ]
+}

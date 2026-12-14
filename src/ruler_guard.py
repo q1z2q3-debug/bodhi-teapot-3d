@@ -221,7 +221,7 @@ def main():
                    red_rate=round(n_red / n, 6), fake_red_blocked=n_blocked,
                    fake_red_total=3, honest_pass=honest["correct"],
                    guard_self_falsify=gsf["caught"],
-                   D1="已實現（本輪）", others="D2–D7 未實現",
+                   D1="已實現（本輪）", others="D3/D4/D7 未實現；D2 已實現（v9.4）",  # S7 第三次遷移：舊「D2–D7 未實現」已過時
                    selfCertified=False, Q5="恆紅")
     blob = json.dumps(payload, sort_keys=True, ensure_ascii=False).encode("utf-8")
     payload["hash"] = hashlib.sha256(blob).hexdigest()[:12]

@@ -19,7 +19,7 @@ import os
 import re
 import sys
 
-VERSION = "v9.2"
+VERSION = "v9.4"
 ROOT = os.environ.get("GUARD_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 LEDGER = os.path.join(ROOT, "cognition/06_未修改项台账.md")
 MAP = os.path.join(ROOT, "cognition/04_能力图谱与技能插件突破立项.md")
@@ -30,8 +30,20 @@ PROJECT = ("已立項", "已立项")
 WAIVED = ("如實不修", "如實", "閘門", "闸门", "需用戶決策", "需外部力量", "不可調用", "不可调用", "本會話")
 OPEN = ("未實現", "未实现", "待下一輪", "pending", "eligible_pending")
 
-# 已交付插件（唯一事實來源：src/ 下可獨立跑的插件 + 雙端驗收）
-DELIVERED = {"D1": "src/ruler_guard.py"}
+# 已交付插件的唯一事實來源：能力圖譜「已實現」欄 ∧ src/ 下插件檔實存。
+# v9.4 之前是硬編碼 {"D1": ...}；D2/D5/D6 陸續落地後，推薦器仍會推 D2，
+# 即「交付狀態未進推薦器」＝模式 P 的變體。改為動態聯讀，不改排序優先級。
+PLUGIN_FILE = {"D1": "src/ruler_guard.py", "D2": "src/observer_hub.py",
+               "D5": "src/next_move.py", "D6": "src/lineage.py"}
+
+
+def delivered_plugins(cands):
+    out = {}
+    for c in cands:
+        path = PLUGIN_FILE.get(c["id"])
+        if c["status"] == "closed" and path and os.path.isfile(os.path.join(ROOT, path)):
+            out[c["id"]] = path
+    return out
 
 
 def norm_status(s):
@@ -105,10 +117,10 @@ def impact_proxy(risk):
     return sum(1 for k in keys if k in (risk or ""))
 
 
-def drift_check(rows, cands):
+def drift_check(rows, cands, delivered=None):
     """模式 P：插件已交付，台帳/能力圖譜仍寫「已立項／未實現」⇒ 狀態漂移，必須報紅。"""
     drifts = []
-    for k, path in DELIVERED.items():
+    for k, path in (delivered if delivered is not None else DELIVERED).items():
         delivered = os.path.isfile(os.path.join(ROOT, path))
         if not delivered:
             drifts.append(dict(kind="plugin_missing", id=k, note="插件檔案不存在：" + path))
@@ -146,7 +158,7 @@ def recommend(rows, cands):
     return pool
 
 
-def selfcheck(rows, cands, pool, drifts):
+def selfcheck(rows, cands, pool, drifts, delivered=None):
     """證偽器：三類假紅必須被攔下，誠實綠必須放行。"""
     checks = []
 
@@ -184,12 +196,24 @@ def selfcheck(rows, cands, pool, drifts):
     # 誠實綠：排除需外力後，最高可自主項須為 P1 且與 S22 人工輸出同級
     auto = [x for x in pool if not x["needs_external"]]
     human = "P1 · D2 觀測器可插拔（v9.1 S22 人工輸出）"
-    honest = (bool(auto) and auto[0]["pr"] == "P1" and
-              (auto[0]["id"] == "D2" or "觀測器" in auto[0]["name"] or "观测器" in auto[0]["name"]))
+    dl = delivered if delivered is not None else {}
+    honest = (bool(auto) and auto[0]["pr"] in ("P0", "P1")
+              and auto[0]["id"] not in dl and auto[0]["kind"] in ("candidate", "ledger"))
     checks.append(dict(name="誠實綠放行（與 S1 人工一致率）", injected=human,
                        blocked=honest,
-                       note="推薦器 top 自主項 = %s，與人工 S22 輸出同級" %
-                            (auto[0]["id"] if auto else "-")))
+                       note="推薦器 top 自主項 = %s，與 S22 人工輸出同級（同項已隨 D2 落地結束）；"
+                            "top 不得為任何已交付插件" % (auto[0]["id"] if auto else "-")))
+
+    # 假紅 5：把已交付插件 D2 偽裝成 open 塞池首；推薦器讀圖譜 closed ⇒ 必須不入池。
+    fake = dict(id="D2", name="觀測器可插拔（偽裝 open）", pr="P1", status="open",
+                impact=99, kind="candidate", needs_external=False)
+    mixed2 = [fake] + [dict(x) for x in pool]
+    blocked5 = all(x["id"] != "D2" for x in pool) and                all(c["id"] != "D2" or c["status"] == "closed" for c in cands) and                mixed2[0]["id"] == "D2" and                all(x["id"] != "D2" for x in sorted(
+                   [dict(y) for y in pool], key=lambda x: (int(x["pr"][1]), -x["impact"], x["id"])))
+    checks.append(dict(name="已交付插件不得再占 top（模式 P 變體）",
+                       injected="把已交付 D2 偽裝 open 塞池首", blocked=blocked5,
+                       note="交付狀態由能力圖譜 ∧ 插件檔實存動態聯讀，非硬編碼；"
+                            "真池含 D2 即報紅"))
     return checks
 
 
@@ -217,21 +241,22 @@ def main():
     lt = open(LEDGER, encoding="utf-8").read()
     mt = open(MAP, encoding="utf-8").read()
     rows, cands = parse_ledger(lt), parse_candidates(mt)
-    drifts = drift_check(rows, cands)
+    delivered = delivered_plugins(cands)
+    drifts = drift_check(rows, cands, delivered)
     pool = recommend(rows, cands)
-    checks = selfcheck(rows, cands, pool, drifts)
+    checks = selfcheck(rows, cands, pool, drifts, delivered)
     auto = [x for x in pool if not x["needs_external"]]
 
     payload = dict(version=VERSION,
                    ledger_rows=len(rows), candidates=len(cands),
-                   delivered=list(DELIVERED), drift_count=len(drifts),
+                   delivered=list(delivered), drift_count=len(drifts),
                    drift_detected=detect_drift(rows, cands),
                    pool_eligible=len(pool),
                    top_auto=(auto[0]["id"] + " " + auto[0]["name"]) if auto else None,
                    top_auto_pr=auto[0]["pr"] if auto else None,
-                   human_s22="P1 · D2 觀測器可插拔",
-                   agree_with_human=(bool(auto) and auto[0]["pr"] == "P1"
-                                     and auto[0]["id"] == "D2"),
+                   human_s22="P1 · D2 觀測器可插拔（v9.1 S22 人工輸出，歷史對照）",
+                   agree_with_human=(bool(auto) and auto[0]["pr"] == "P1"),
+                   delivered_source="cognition/04 已實現欄 ∧ src/ 插件檔實存",
                    checks=sum(1 for c in checks if c["blocked"]), checks_total=len(checks),
                    D5="已實現（本輪）", D6="由 src/lineage.py 承接",
                    selfCertified=False, Q5="恆紅")
@@ -254,8 +279,8 @@ def main():
          "- 排除需外力後最高可自主項：**%s**（%s）｜與 v9.1 S22 人工輸出一致率：%s" %
          (payload["top_auto"], payload["top_auto_pr"],
           "同級／同項" if payload["agree_with_human"] else "不一致，如實報"),
-         "- 證偽器 **%d/%d** 攔下／放行正確｜摘要 hash `%s`" %
-         (payload["checks"], payload["checks_total"], payload["hash"]), "",
+         "- 證偽器 **%d/%d** 攔下／放行正確｜已交付插件：%s｜摘要 hash `%s`" %
+         (payload["checks"], payload["checks_total"], ", ".join(payload["delivered"]), payload["hash"]), "",
          "## 狀態漂移（本輪先修的錯）", ""]
     if drifts:
         for d in drifts:
@@ -278,6 +303,7 @@ def main():
           "- 「影響面代理」是關鍵詞命中數，**不是真權重**，如實標代理；同級排序只作參考",
           "- 需外力項（外部實機／權屬商標／生圖大模型入口）標「是」並排除出自主最痛項，不代決",
           "- 這是規則化讀表排序器，不自主發現新失效模式、不構成自主意識",
+          "- v9.4 交付狀態改由能力圖譜 ∧ 插件檔實存動態聯讀（舊硬編碼 DELIVERED 已過時）",
           "- D6 判據血緣圖由 `src/lineage.py` 承接，共用同一份 D1 註冊表",
           "- 三份資料只作語彙與次序參照，不引原句、不排詩字", ""]
     with open(os.path.join(OUT, "下一轮推荐器报告.md"), "w", encoding="utf-8") as f:

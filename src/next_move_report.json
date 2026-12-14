@@ -1,31 +1,35 @@
 {
-  "version": "v9.2",
+  "version": "v9.4",
   "ledger_rows": 86,
   "candidates": 7,
   "delivered": [
-    "D1"
+    "D1",
+    "D2",
+    "D5",
+    "D6"
   ],
   "drift_count": 0,
   "drift_detected": false,
-  "pool_eligible": 10,
-  "top_auto": "D2 觀測器可插拔",
+  "pool_eligible": 8,
+  "top_auto": "D7 自指導執行器",
   "top_auto_pr": "P1",
-  "human_s22": "P1 · D2 觀測器可插拔",
+  "human_s22": "P1 · D2 觀測器可插拔（v9.1 S22 人工輸出，歷史對照）",
   "agree_with_human": true,
-  "checks": 4,
-  "checks_total": 4,
+  "delivered_source": "cognition/04 已實現欄 ∧ src/ 插件檔實存",
+  "checks": 5,
+  "checks_total": 5,
   "D5": "已實現（本輪）",
   "D6": "由 src/lineage.py 承接",
   "selfCertified": false,
   "Q5": "恆紅",
-  "hash": "ad4a7ad96b63",
+  "hash": "c99affcbbcde",
   "drifts": [],
   "checks_detail": [
     {
       "name": "優先級 P0–P4 單調",
       "injected": "合成 P3／影響面 99 塞池首",
       "blocked": true,
-      "note": "S1 優先級寫死，不得因影響面代理大而越級；合成樣本排到第 10 位"
+      "note": "S1 優先級寫死，不得因影響面代理大而越級；合成樣本排到第 8 位"
     },
     {
       "name": "狀態漂移治理（模式 P）",
@@ -43,19 +47,16 @@
       "name": "誠實綠放行（與 S1 人工一致率）",
       "injected": "P1 · D2 觀測器可插拔（v9.1 S22 人工輸出）",
       "blocked": true,
-      "note": "推薦器 top 自主項 = D2，與人工 S22 輸出同級"
+      "note": "推薦器 top 自主項 = D7，與 S22 人工輸出同級（同項已隨 D2 落地結束）；top 不得為任何已交付插件"
+    },
+    {
+      "name": "已交付插件不得再占 top（模式 P 變體）",
+      "injected": "把已交付 D2 偽裝 open 塞池首",
+      "blocked": true,
+      "note": "交付狀態由能力圖譜 ∧ 插件檔實存動態聯讀，非硬編碼；真池含 D2 即報紅"
     }
   ],
   "pool": [
-    {
-      "id": "D2",
-      "name": "觀測器可插拔",
-      "pr": "P1",
-      "status": "open",
-      "impact": 1,
-      "kind": "candidate",
-      "needs_external": false
-    },
     {
       "id": "D7",
       "name": "自指導執行器",
@@ -102,15 +103,6 @@
       "needs_external": false
     },
     {
-      "id": "#14",
-      "name": "未修改項台帳靠手更新、無下一輪推薦器",
-      "pr": "P2",
-      "status": "projected",
-      "impact": 0,
-      "kind": "ledger",
-      "needs_external": false
-    },
-    {
       "id": "#15",
       "name": "形制詞→判據仍靠人拆",
       "pr": "P2",
@@ -139,8 +131,8 @@
     }
   ],
   "ledger_status": {
-    "closed": 14,
-    "projected": 6,
+    "closed": 15,
+    "projected": 5,
     "waived": 65,
     "open": 0,
     "unknown": 1
