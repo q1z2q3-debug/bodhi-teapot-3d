@@ -39,8 +39,8 @@
     "next_move_report.json": "bdf3cc206abd",
     "lineage_report.json": "dfcc22a871f1",
     "fusion_omni_report.json": "8c92e74145b5",
-    "form_parser_report.json": "138d0068c4e1",
-    "autopilot_report.json": "c208faef8fc9",
+    "form_parser_report.json": "6efb5b069e74",
+    "autopilot_report.json": "65dd8fde469d",
     "design_landing_report.json": "cffb2f6283d2"
   },
   "A": "23→27",
@@ -102,5 +102,5 @@
   "node_check": 0,
   "already_applied": true,
   "preview": "src/soul_transfer_preview.html",
-  "hash": "937c3375ea3b"
+  "hash": "f38849dcda2c"
 }
