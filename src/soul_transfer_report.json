@@ -1,0 +1,106 @@
+{
+  "version": "v9.8",
+  "engine": "src/soul_transfer.py",
+  "diagnosis": {
+    "wuai": {
+      "LOC_form": 12,
+      "LOC_cognition": 22,
+      "A": 76,
+      "J": "21/22",
+      "plugins": 8,
+      "directives": 30,
+      "versions": 32
+    },
+    "zizai": {
+      "LOC_form": 0,
+      "LOC_cognition": 0,
+      "SOUL": 0,
+      "A": 23,
+      "J": "7/7",
+      "plugins": 0,
+      "directives": 0
+    },
+    "root_cause": "魂不在場：法源／認知層／插件憑證／交叉印證未烘入本頁，迭代深度 4 輪 vs 32 版，判據密度 23 vs 76；第三類幾何為超橢圓近似、最小推定，非畫得差"
+  },
+  "T": {
+    "T1": true,
+    "T2": true,
+    "T3": true,
+    "T4": true,
+    "T5": true,
+    "T6": true
+  },
+  "form_keys": 9,
+  "criteria": 16,
+  "cog_keys": 21,
+  "plugin_hashes": {
+    "ruler_guard_report.json": "9429e07d894d",
+    "observer_hub_report.json": "9f617a077770",
+    "next_move_report.json": "bdf3cc206abd",
+    "lineage_report.json": "dfcc22a871f1",
+    "fusion_omni_report.json": "8c92e74145b5",
+    "form_parser_report.json": "138d0068c4e1",
+    "autopilot_report.json": "c208faef8fc9",
+    "design_landing_report.json": "cffb2f6283d2"
+  },
+  "A": "23→27",
+  "J": "7/7→22/23",
+  "falsifier": "7/7",
+  "checks": [
+    {
+      "name": "法源形制詞缺一條",
+      "blocked": true,
+      "A_ok": 26,
+      "A_bad": 1
+    },
+    {
+      "name": "插件 hash 被篡改",
+      "blocked": true,
+      "A_ok": 26,
+      "A_bad": 1
+    },
+    {
+      "name": "design_landing 交叉印證不一致",
+      "blocked": true,
+      "A_ok": 26,
+      "A_bad": 1
+    },
+    {
+      "name": "宣告頂點數冒充實算",
+      "blocked": true,
+      "A_ok": 26,
+      "A_bad": 1
+    },
+    {
+      "name": "selfCertified 自我放行",
+      "blocked": true,
+      "A_ok": 25,
+      "A_bad": 2
+    },
+    {
+      "name": "恆真斷言注入（判據自己壞掉）",
+      "blocked": true,
+      "A_ok": 26,
+      "A_bad": 1
+    },
+    {
+      "name": "誠實綠放行（正常檔）",
+      "blocked": true,
+      "A_ok": 27,
+      "A_bad": 0
+    }
+  ],
+  "mode_AA": "升魂④ 與頁面自動呼叫 audit() 競態 → 改查 audit 源碼實存",
+  "mode_AB": "憑證只核格式抓不到內容篡改／恆真斷言無守門 → 補 plugins_seal 與反恆真正則",
+  "mode_AC": "兩端 FNV 位移加和式不等價致 sealOK 恆紅 → 統一標準 FNV-1a 素數式（尺子壞）",
+  "mode_AD": "seal 拼接 Python 按值排序／JS 按鍵排序（口徑混用）→ 統一按鍵排序",
+  "mode_AE": "JS 浮點 h*16777619 超 2^53 失精確 → Math.imul 32 位整數乘法（尺子壞）",
+  "mode_AG": "引擎重跑對已升魂目標重複注入致證偽 1/7 → 從 demos 乾淨基線自舉（冪等）",
+  "geometry_untouched": true,
+  "selfCertified": false,
+  "Q5": "恆紅",
+  "node_check": 0,
+  "already_applied": true,
+  "preview": "src/soul_transfer_preview.html",
+  "hash": "937c3375ea3b"
+}
