@@ -192,6 +192,7 @@ A_ADD = r"""
        if(rs[0][3]>cv.height*.81||rs[0][1]<cv.height*.09)ok=false;
       }else{rs.forEach(function(r){if(r[1]<0||r[1]+r[3]>cv.height)ok=false;});
        if(S.draft){   /* #englabels 只在 E 態由 engFrame 同步，非 E 態不核專屬 DOM */
+        syncEngLabels(DL);   /* 让观测在采样前就绪（幂等），避免首帧未绘的竞态 */
         var lb=document.querySelectorAll('#englabels span');
         if(lb.length!==3)ok=false;
         for(var q=0;q<lb.length&&q<3;q++){
