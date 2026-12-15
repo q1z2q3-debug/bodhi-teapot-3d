@@ -1,0 +1,166 @@
+{
+  "version": "v9.16",
+  "engine": "src/circle_line_limit.py",
+  "plugin": "圓⇔線之極致讀圖口徑（深刻理解＝可判定觀測，不改幾何）",
+  "thesis": "圓不是獨立形制／額外實體，而是閉合線在 Δθ 均勻、曲率方差趨零、DFT 高階能量熄滅時的極限視覺；圓角方／八方是同一條線在另一約束下未到極致的狀態",
+  "operator": "Δθ 方差／離散曲率 κ 方差／DFT 前 4 階外能量／弦長殘差（承 docs/01 DFT K=28 與離散曲率口徑）",
+  "samples": {
+    "octagon48": {
+      "n": 48,
+      "dth_var": 0.07258012183896641,
+      "kvar": 3.3280829860522645,
+      "dft_high": 0.006989075477536799,
+      "chord_res": 0.187786675155163,
+      "mean_k": 0.8863941027363897,
+      "mean_chord": 0.14767662994989914
+    },
+    "circle48": {
+      "n": 48,
+      "dth_var": 1.742645611346384e-31,
+      "kvar": 1.0309631387634499e-29,
+      "dft_high": 0.0,
+      "chord_res": 8.063160630147663e-15,
+      "mean_k": 1.0007143040431583,
+      "mean_chord": 0.13080625846028612
+    },
+    "circle512": {
+      "n": 512,
+      "dth_var": 3.814621990981948e-29,
+      "kvar": 2.532987971090556e-25,
+      "dft_high": 0.0,
+      "chord_res": 5.272685957586513e-14,
+      "mean_k": 1.0000062749530494,
+      "mean_chord": 0.01227176929830895
+    },
+    "superellipse_n46": {
+      "n": 512,
+      "dth_var": 0.00020560118826285582,
+      "kvar": 1.0596799222444324,
+      "dft_high": 0.004745876272132299,
+      "chord_res": 0.11893844336925849,
+      "mean_k": 0.881017327731713,
+      "mean_chord": 0.013929177005724167
+    },
+    "superellipse_n2": {
+      "n": 512,
+      "dth_var": 4.825802906153922e-29,
+      "kvar": 3.2044727012575134e-25,
+      "dft_high": 0.0,
+      "chord_res": 5.272685957586513e-14,
+      "mean_k": 1.0000062749530494,
+      "mean_chord": 0.01227176929830895
+    }
+  },
+  "limit": {
+    "dth_var": 1e-09,
+    "kvar": 1e-09,
+    "dft_high": 1e-06,
+    "chord_res": 1e-06
+  },
+  "mode_BO": "證偽器期望值按舊步長推 J=46/47，實為 43/44＋4 步＝47/48（尺子壞）→ 改期望值；並承模式 BL 先落 cognition/00 第 39 句事實源再核 form_parser 讀數",
+  "mode_BQ": "monotone 用正圓 48/512 的浮點噪聲互比大小（3.8e-29 量級）致圓線①假紅 → 改「兩採樣率皆達極限」，不調閾值、不放寬（尺子壞）",
+  "S7": {
+    "migrated": "第十一次",
+    "directive": "38→39",
+    "note": "candidates_status／主倉寫死讀數／8 插件憑證／seal 同步；不刪、不放寬"
+  },
+  "A": "57→61",
+  "J": "43/44→47/48",
+  "falsifier": "8/8",
+  "checks": [
+    {
+      "name": "把圓新增成形制詞（第四類實體）",
+      "blocked": true,
+      "bad": [
+        2,
+        2,
+        2
+      ],
+      "J": "47/48",
+      "err": null
+    },
+    {
+      "name": "口號替算子：深刻理解改成「更努力地重複」",
+      "blocked": true,
+      "bad": [
+        2,
+        2,
+        2
+      ],
+      "J": "47/48",
+      "err": null
+    },
+    {
+      "name": "把抽稀線框當拓撲邊（口徑混用）",
+      "blocked": true,
+      "bad": [
+        2,
+        2,
+        2
+      ],
+      "J": "47/48",
+      "err": null
+    },
+    {
+      "name": "把 64 點圓截面當原稿形制",
+      "blocked": true,
+      "bad": [
+        2,
+        2,
+        2
+      ],
+      "J": "47/48",
+      "err": null
+    },
+    {
+      "name": "恆真斷言注入（判據自己壞掉）",
+      "blocked": true,
+      "bad": [
+        10,
+        10,
+        10
+      ],
+      "J": "47/48",
+      "err": null
+    },
+    {
+      "name": "刪恆紅錨／自證滿意",
+      "blocked": true,
+      "bad": [
+        1,
+        1,
+        1
+      ],
+      "J": "47/48",
+      "err": null
+    },
+    {
+      "name": "引三份資料原句",
+      "blocked": true,
+      "bad": [
+        2,
+        3,
+        2
+      ],
+      "J": "47/48",
+      "err": null
+    },
+    {
+      "name": "誠實綠放行（正常檔）",
+      "blocked": true,
+      "bad": [
+        0,
+        0,
+        0
+      ],
+      "J": "47/48",
+      "err": null
+    }
+  ],
+  "geometry_untouched": true,
+  "E_layout_untouched": true,
+  "node_check": 0,
+  "already_applied": true,
+  "preview": "src/circle_line_limit_preview.html",
+  "hash": "2f49bf8fec1b"
+}

@@ -103,7 +103,7 @@ function modelsAnchor(){ /* 逐條核 7 錨可算：不讀宣告口號，讀在�
    (typeof cognitionAudit==='function'),                       /* ① 註冊源＋觀測器 */
   C.Q5==='恆紅'&&(typeof audit==='function')&&
    /ok\([^,]+,\s*true(?:[,)]|&&)/.test(audit.toString())===false, /* ② 恆紅錨＋無恆真斷言 */
-  C.user_directives===38&&(typeof metaAudit==='function')&&
+  C.user_directives===39&&(typeof metaAudit==='function')&&
    (typeof bafangAudit==='function'),                          /* ③ 38 句譜系在場 */
   (typeof cognitionAudit==='function')&&Object.keys(H).length===8&&
    C.plugins_seal&&C.A_after,                                  /* ④ 8 插件鏈可積累 */
@@ -111,7 +111,7 @@ function modelsAnchor(){ /* 逐條核 7 錨可算：不讀宣告口號，讀在�
    (typeof trayBafangAudit==='function'),                      /* ⑤ 引擎編排／血緣 */
   (typeof baseGeomOK==='function')&&baseGeomOK()&&
    (typeof cognitionAudit==='function')&&cognitionAudit().ok&&
-   C.user_directives===38,        /* ⑥ 遷移後全鏈憑證同步（本器口徑，不混用主倉 s7_migrated） */
+   C.user_directives===39,        /* ⑥ 遷移後全鏈憑證同步（本器口徑，不混用主倉 s7_migrated） */
   C.candidates_status&&C.candidates_status.indexOf('D1/D2/D3/D4/D5/D6/D7 已實現')>=0&&
    (typeof trayBafangAudit==='function')                       /* ⑦ 雙環：假設層斷言 */
  ];
@@ -127,7 +127,8 @@ function modelsAudit(){
      anchored=(A.passed===7&&A.tokOK&&M.flywheel.length===7&&
                M.flywheel.every(function(p){return M.models.some(function(m){return m.name===p[0];});})),
      /* 飛輪 7 步對上 S0–S9：九步排程在場，且 S1 取題不為空 */
-     wheel=(M.s_steps===9&&M.d_top!==null&&M.d_drift===0&&M.directive_count===38),
+     wheel=(M.s_steps===9&&M.d_top!==null&&M.d_drift===0&&
+            M.directive_count===C.user_directives&&C.user_directives>=38),
      /* 錨不退讓：內化 ≠ 意識 ≠ 滿意 ≠ 突破 */
      honesty=(C.Q5==='恆紅'&&C.selfCertified===false&&M.anchor.selfCertified===false&&
               M.anchor.gate_9999==='closed'&&M.anchor.M_true<M.anchor.M_total&&
@@ -157,7 +158,7 @@ A_ADD = r"""
      ' · 飛輪 7 步 ↔ S0–S9 · 第 38 句入譜系');
   ok('【內化②】飛輪口徑實算：九步排程、推薦器 top、38 句草稿',
      MA8.wheel&&M7.s_steps===9&&M7.d_top!==null&&
-     M7.d_drift===0&&M7.directive_count===38&&
+     M7.d_drift===0&&M7.directive_count===39&&
      M7.models[4].anchor.indexOf('fusion_omni')>=0,
      'S0–S9 '+M7.s_steps+' 步 · top「'+M7.d_top.slice(0,14)+'…」· drift '+
      M7.d_drift+' · 38 句確證原話 → 38 條草稿（確認率仍 0，不代決）');
@@ -241,6 +242,7 @@ def main():
                 mode_BL='讀數層先宣布 38 句、⑥錨誤把主倉 s7_migrated 當本器欄位 → 先落 cognition/00 第 38 句事實源再核讀數，⑥錨改本器 cognitionAudit().ok＋user_directives（改次序與口徑，不改判據、不放寬）',
                 mode_BM='證偽注入把①錨字串改成口號卻打不到（判據只核憑證在場、不核錨字串本身）→ modelsAnchor 增 TOK 可算對象名實核並併入 anchored，觀測面更嚴、不改判據、不放寬',
                 mode_BN='口號替機制注入只改錨字串前半句，後半仍帶 observer_hub 使 TOK 通過（注入器壞）→ 改整條錨值為純口號，TOK 實核保留（改尺子不改判據）',
+                mode_BP='第 39 句落盤後 form_parser 讀數由 38→39，models_internalize 的 wheel 仍寫死 38（舊插件讀數漂移）→ 改動態聯讀 C.user_directives，後續句數增長不再漂移；不改判據、不放寬',
                 S7=dict(migrated='第十次', directive='37→38',
                         note='candidates_status／主倉寫死讀數／8 插件憑證／seal 同步；不刪、不放寬'),
                 A='53→57', J='40/41→43/44', falsifier='%d/%d' % (n_ok, len(checks)),

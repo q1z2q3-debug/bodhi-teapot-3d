@@ -53,6 +53,7 @@
   "mode_BL": "讀數層先宣布 38 句、⑥錨誤把主倉 s7_migrated 當本器欄位 → 先落 cognition/00 第 38 句事實源再核讀數，⑥錨改本器 cognitionAudit().ok＋user_directives（改次序與口徑，不改判據、不放寬）",
   "mode_BM": "證偽注入把①錨字串改成口號卻打不到（判據只核憑證在場、不核錨字串本身）→ modelsAnchor 增 TOK 可算對象名實核並併入 anchored，觀測面更嚴、不改判據、不放寬",
   "mode_BN": "口號替機制注入只改錨字串前半句，後半仍帶 observer_hub 使 TOK 通過（注入器壞）→ 改整條錨值為純口號，TOK 實核保留（改尺子不改判據）",
+  "mode_BP": "第 39 句落盤後 form_parser 讀數由 38→39，models_internalize 的 wheel 仍寫死 38（舊插件讀數漂移）→ 改動態聯讀 C.user_directives，後續句數增長不再漂移；不改判據、不放寬",
   "S7": {
     "migrated": "第十次",
     "directive": "37→38",
@@ -145,5 +146,5 @@
   "node_check": 0,
   "already_applied": true,
   "preview": "src/models_internalize_preview.html",
-  "hash": "1bf8f2461aba"
+  "hash": "ceb53673a2cd"
 }
