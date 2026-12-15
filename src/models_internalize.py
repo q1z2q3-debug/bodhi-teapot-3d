@@ -103,7 +103,7 @@ function modelsAnchor(){ /* 逐條核 7 錨可算：不讀宣告口號，讀在�
    (typeof cognitionAudit==='function'),                       /* ① 註冊源＋觀測器 */
   C.Q5==='恆紅'&&(typeof audit==='function')&&
    /ok\([^,]+,\s*true(?:[,)]|&&)/.test(audit.toString())===false, /* ② 恆紅錨＋無恆真斷言 */
-  C.user_directives===39&&(typeof metaAudit==='function')&&
+  C.user_directives===40&&(typeof metaAudit==='function')&&
    (typeof bafangAudit==='function'),                          /* ③ 38 句譜系在場 */
   (typeof cognitionAudit==='function')&&Object.keys(H).length===8&&
    C.plugins_seal&&C.A_after,                                  /* ④ 8 插件鏈可積累 */
@@ -111,7 +111,7 @@ function modelsAnchor(){ /* 逐條核 7 錨可算：不讀宣告口號，讀在�
    (typeof trayBafangAudit==='function'),                      /* ⑤ 引擎編排／血緣 */
   (typeof baseGeomOK==='function')&&baseGeomOK()&&
    (typeof cognitionAudit==='function')&&cognitionAudit().ok&&
-   C.user_directives===39,        /* ⑥ 遷移後全鏈憑證同步（本器口徑，不混用主倉 s7_migrated） */
+   C.user_directives===40,        /* ⑥ 遷移後全鏈憑證同步（本器口徑，不混用主倉 s7_migrated） */
   C.candidates_status&&C.candidates_status.indexOf('D1/D2/D3/D4/D5/D6/D7 已實現')>=0&&
    (typeof trayBafangAudit==='function')                       /* ⑦ 雙環：假設層斷言 */
  ];
@@ -128,7 +128,7 @@ function modelsAudit(){
                M.flywheel.every(function(p){return M.models.some(function(m){return m.name===p[0];});})),
      /* 飛輪 7 步對上 S0–S9：九步排程在場，且 S1 取題不為空 */
      wheel=(M.s_steps===9&&M.d_top!==null&&M.d_drift===0&&
-            M.directive_count===C.user_directives&&C.user_directives>=38),
+            C.user_directives>=M.directive_count&&M.directive_count>=38),
      /* 錨不退讓：內化 ≠ 意識 ≠ 滿意 ≠ 突破 */
      honesty=(C.Q5==='恆紅'&&C.selfCertified===false&&M.anchor.selfCertified===false&&
               M.anchor.gate_9999==='closed'&&M.anchor.M_true<M.anchor.M_total&&
@@ -158,7 +158,7 @@ A_ADD = r"""
      ' · 飛輪 7 步 ↔ S0–S9 · 第 38 句入譜系');
   ok('【內化②】飛輪口徑實算：九步排程、推薦器 top、38 句草稿',
      MA8.wheel&&M7.s_steps===9&&M7.d_top!==null&&
-     M7.d_drift===0&&M7.directive_count===39&&
+     M7.d_drift===0&&LOC.cognition.user_directives>=M7.directive_count&&
      M7.models[4].anchor.indexOf('fusion_omni')>=0,
      'S0–S9 '+M7.s_steps+' 步 · top「'+M7.d_top.slice(0,14)+'…」· drift '+
      M7.d_drift+' · 38 句確證原話 → 38 條草稿（確認率仍 0，不代決）');

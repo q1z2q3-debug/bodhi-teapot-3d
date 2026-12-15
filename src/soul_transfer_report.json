@@ -39,9 +39,9 @@
     "next_move_report.json": "136c13071040",
     "lineage_report.json": "dfcc22a871f1",
     "fusion_omni_report.json": "8c92e74145b5",
-    "form_parser_report.json": "1c4c6ab4e89a",
-    "autopilot_report.json": "5e672b8c008b",
-    "design_landing_report.json": "7c665828b966"
+    "form_parser_report.json": "39565aa70a1e",
+    "autopilot_report.json": "048190c0d3fe",
+    "design_landing_report.json": "ba7a0d8caea9"
   },
   "mode_BK": "證偽注入寫死舊 design_landing hash（cffb2f6283d2），幾何升級後注入打不到致假紅 → 改從報告動態讀當前 hash（尺子壞）",
   "A": "23→27",
@@ -104,5 +104,5 @@
   "node_check": 0,
   "already_applied": true,
   "preview": "src/soul_transfer_preview.html",
-  "hash": "bd2d73741a25"
+  "hash": "679da420d96d"
 }

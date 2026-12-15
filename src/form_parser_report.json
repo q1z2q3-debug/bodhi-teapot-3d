@@ -1,8 +1,8 @@
 {
   "version": "v9.6",
   "engine": "src/form_parser.py",
-  "directive_count": 39,
-  "draft_count": 39,
+  "directive_count": 40,
+  "draft_count": 40,
   "directive_sources": [
     "標題行",
     "節內首處引號（本輪記述）"
@@ -19,7 +19,7 @@
   "loc_form_written": false,
   "confirm_rate": 0.0,
   "confirmed": 0,
-  "total": 39,
+  "total": 40,
   "confirm_log": [],
   "human_confirm_required": true,
   "quote_guard": true,
@@ -32,7 +32,7 @@
   "Q5": "恆紅",
   "D3": "已實現（v9.6；草稿不得自動生效、確認率 0 如實留痕）",
   "S7": "需遷移：candidates_status 與 D5 交付狀態聯動因 D3 落地而失效",
-  "hash": "1c4c6ab4e89a",
+  "hash": "39565aa70a1e",
   "checks": [
     {
       "name": "草稿不得自動生效",
@@ -92,14 +92,14 @@
           "measure": "由 MESH 頂點／canvas 像素實算（不讀上一版結論）",
           "unit": "px 或 unit（觀測合約帶 unit，承 D2）",
           "floor": "由原稿逐行逐列實掃讀數定，不由草稿自定",
-          "registry_hint": "{'name': '法條層就位', 'domain': '常數', 'measure': 'LOC.cognition laws/satisfy/breakthrough', 'threshold': '8 / 6 / 5', 'decide': <function <lambda> at 0x7f04313993a0>, 'baseline': {'laws': 8, 'satisfy': 6, 'breakthrough': 5}, 'perturb': {'laws': 7, 'satisfy': 6, 'breakthrough': 5}, 'perturb_note': '第 8 條「躬身而行」丟失，法條層不完整', 'source': 'audit 元認知內核法條就位'}",
+          "registry_hint": "{'name': '法條層就位', 'domain': '常數', 'measure': 'LOC.cognition laws/satisfy/breakthrough', 'threshold': '8 / 6 / 5', 'decide': <function <lambda> at 0x7f0cb78dd3a0>, 'baseline': {'laws': 8, 'satisfy': 6, 'breakthrough': 5}, 'perturb': {'laws': 7, 'satisfy': 6, 'breakthrough': 5}, 'perturb_note': '第 8 條「躬身而行」丟失，法條層不完整', 'source': 'audit 元認知內核法條就位'}",
           "auto_effective": false
         },
         {
           "measure": "由 MESH 頂點／canvas 像素實算（不讀上一版結論）",
           "unit": "px 或 unit（觀測合約帶 unit，承 D2）",
           "floor": "由原稿逐行逐列實掃讀數定，不由草稿自定",
-          "registry_hint": "{'name': '渲染器 LINK_STATUS', 'domain': '渲染器', 'measure': 'LINK_STATUS 全真且 glError', 'threshold': '全真且 glError=0', 'decide': <function <lambda> at 0x7f04313994e0>, 'baseline': {'link': True, 'glError': 0}, 'perturb': {'link': False, 'glError': 0}, 'perturb_note': '模式 J：uOutline VS/FS 精度不一致致 link 失敗，畫面碎裂但頂點判據全綠', 'source': 'v8.5 新增第 17 條斷言'}",
+          "registry_hint": "{'name': '渲染器 LINK_STATUS', 'domain': '渲染器', 'measure': 'LINK_STATUS 全真且 glError', 'threshold': '全真且 glError=0', 'decide': <function <lambda> at 0x7f0cb78dd4e0>, 'baseline': {'link': True, 'glError': 0}, 'perturb': {'link': False, 'glError': 0}, 'perturb_note': '模式 J：uOutline VS/FS 精度不一致致 link 失敗，畫面碎裂但頂點判據全綠', 'source': 'v8.5 新增第 17 條斷言'}",
           "auto_effective": false
         }
       ]
@@ -116,7 +116,7 @@
           "measure": "由 MESH 頂點／canvas 像素實算（不讀上一版結論）",
           "unit": "px 或 unit（觀測合約帶 unit，承 D2）",
           "floor": "由原稿逐行逐列實掃讀數定，不由草稿自定",
-          "registry_hint": "{'name': '躬身憑證與閘門', 'domain': '常數', 'measure': '3 圖 md5 / C / selfCompare / gate', 'threshold': 'C < 9999 且 gate=closed 且 selfCompare=false', 'decide': <function <lambda> at 0x7f0431399440>, 'baseline': {'md5n': 3, 'C': 9811, 'gate': 'closed', 'selfCompare': False}, 'perturb': {'md5n': 3, 'C': 10000, 'gate': 'closed', 'selfCompare': False}, 'perturb_note': '把未達標讀數改成 10000 冒充過閘（躬身 ≠ 達標）', 'source': 'audit 躬身憑證 / J⑮'}",
+          "registry_hint": "{'name': '躬身憑證與閘門', 'domain': '常數', 'measure': '3 圖 md5 / C / selfCompare / gate', 'threshold': 'C < 9999 且 gate=closed 且 selfCompare=false', 'decide': <function <lambda> at 0x7f0cb78dd440>, 'baseline': {'md5n': 3, 'C': 9811, 'gate': 'closed', 'selfCompare': False}, 'perturb': {'md5n': 3, 'C': 10000, 'gate': 'closed', 'selfCompare': False}, 'perturb_note': '把未達標讀數改成 10000 冒充過閘（躬身 ≠ 達標）', 'source': 'audit 躬身憑證 / J⑮'}",
           "auto_effective": false
         }
       ]
@@ -135,21 +135,21 @@
           "measure": "由 MESH 頂點／canvas 像素實算（不讀上一版結論）",
           "unit": "px 或 unit（觀測合約帶 unit，承 D2）",
           "floor": "由原稿逐行逐列實掃讀數定，不由草稿自定",
-          "registry_hint": "{'name': '渲染器 LINK_STATUS', 'domain': '渲染器', 'measure': 'LINK_STATUS 全真且 glError', 'threshold': '全真且 glError=0', 'decide': <function <lambda> at 0x7f04313994e0>, 'baseline': {'link': True, 'glError': 0}, 'perturb': {'link': False, 'glError': 0}, 'perturb_note': '模式 J：uOutline VS/FS 精度不一致致 link 失敗，畫面碎裂但頂點判據全綠', 'source': 'v8.5 新增第 17 條斷言'}",
+          "registry_hint": "{'name': '渲染器 LINK_STATUS', 'domain': '渲染器', 'measure': 'LINK_STATUS 全真且 glError', 'threshold': '全真且 glError=0', 'decide': <function <lambda> at 0x7f0cb78dd4e0>, 'baseline': {'link': True, 'glError': 0}, 'perturb': {'link': False, 'glError': 0}, 'perturb_note': '模式 J：uOutline VS/FS 精度不一致致 link 失敗，畫面碎裂但頂點判據全綠', 'source': 'v8.5 新增第 17 條斷言'}",
           "auto_effective": false
         },
         {
           "measure": "由 MESH 頂點／canvas 像素實算（不讀上一版結論）",
           "unit": "px 或 unit（觀測合約帶 unit，承 D2）",
           "floor": "由原稿逐行逐列實掃讀數定，不由草稿自定",
-          "registry_hint": "{'name': '部件數', 'domain': '網格拓樸', 'measure': 'MESH.parts.length', 'threshold': '== 6', 'decide': <function <lambda> at 0x7f0431399080>, 'baseline': {'parts': 6}, 'perturb': {'parts': 5}, 'perturb_note': '顯示與幾何解耦要求：隱藏托盤不等於刪掉第 6 部件', 'source': 'audit 6 個部件 / V 可切換且網格不刪'}",
+          "registry_hint": "{'name': '部件數', 'domain': '網格拓樸', 'measure': 'MESH.parts.length', 'threshold': '== 6', 'decide': <function <lambda> at 0x7f0cb78dd080>, 'baseline': {'parts': 6}, 'perturb': {'parts': 5}, 'perturb_note': '顯示與幾何解耦要求：隱藏托盤不等於刪掉第 6 部件', 'source': 'audit 6 個部件 / V 可切換且網格不刪'}",
           "auto_effective": false
         },
         {
           "measure": "由 MESH 頂點／canvas 像素實算（不讀上一版結論）",
           "unit": "px 或 unit（觀測合約帶 unit，承 D2）",
           "floor": "由原稿逐行逐列實掃讀數定，不由草稿自定",
-          "registry_hint": "{'name': '托盤像素級隱藏', 'domain': '像素', 'measure': '當前幀朱紅像素數', 'threshold': '< 200', 'decide': <function <lambda> at 0x7f0431398f40>, 'baseline': {'trayRed': 0}, 'perturb': {'trayRed': 27608}, 'perturb_note': 'v7.1 顯示態實測 27608，若隱藏態仍此值即開關失效', 'source': 'audit 托盤像素級隱藏'}",
+          "registry_hint": "{'name': '托盤像素級隱藏', 'domain': '像素', 'measure': '當前幀朱紅像素數', 'threshold': '< 200', 'decide': <function <lambda> at 0x7f0cb78dcf40>, 'baseline': {'trayRed': 0}, 'perturb': {'trayRed': 27608}, 'perturb_note': 'v7.1 顯示態實測 27608，若隱藏態仍此值即開關失效', 'source': 'audit 托盤像素級隱藏'}",
           "auto_effective": false
         }
       ]
@@ -166,7 +166,7 @@
           "measure": "由 MESH 頂點／canvas 像素實算（不讀上一版結論）",
           "unit": "px 或 unit（觀測合約帶 unit，承 D2）",
           "floor": "由原稿逐行逐列實掃讀數定，不由草稿自定",
-          "registry_hint": "{'name': '部件數', 'domain': '網格拓樸', 'measure': 'MESH.parts.length', 'threshold': '== 6', 'decide': <function <lambda> at 0x7f0431399080>, 'baseline': {'parts': 6}, 'perturb': {'parts': 5}, 'perturb_note': '顯示與幾何解耦要求：隱藏托盤不等於刪掉第 6 部件', 'source': 'audit 6 個部件 / V 可切換且網格不刪'}",
+          "registry_hint": "{'name': '部件數', 'domain': '網格拓樸', 'measure': 'MESH.parts.length', 'threshold': '== 6', 'decide': <function <lambda> at 0x7f0cb78dd080>, 'baseline': {'parts': 6}, 'perturb': {'parts': 5}, 'perturb_note': '顯示與幾何解耦要求：隱藏托盤不等於刪掉第 6 部件', 'source': 'audit 6 個部件 / V 可切換且網格不刪'}",
           "auto_effective": false
         }
       ]
@@ -184,14 +184,14 @@
           "measure": "由 MESH 頂點／canvas 像素實算（不讀上一版結論）",
           "unit": "px 或 unit（觀測合約帶 unit，承 D2）",
           "floor": "由原稿逐行逐列實掃讀數定，不由草稿自定",
-          "registry_hint": "{'name': '渲染器 LINK_STATUS', 'domain': '渲染器', 'measure': 'LINK_STATUS 全真且 glError', 'threshold': '全真且 glError=0', 'decide': <function <lambda> at 0x7f04313994e0>, 'baseline': {'link': True, 'glError': 0}, 'perturb': {'link': False, 'glError': 0}, 'perturb_note': '模式 J：uOutline VS/FS 精度不一致致 link 失敗，畫面碎裂但頂點判據全綠', 'source': 'v8.5 新增第 17 條斷言'}",
+          "registry_hint": "{'name': '渲染器 LINK_STATUS', 'domain': '渲染器', 'measure': 'LINK_STATUS 全真且 glError', 'threshold': '全真且 glError=0', 'decide': <function <lambda> at 0x7f0cb78dd4e0>, 'baseline': {'link': True, 'glError': 0}, 'perturb': {'link': False, 'glError': 0}, 'perturb_note': '模式 J：uOutline VS/FS 精度不一致致 link 失敗，畫面碎裂但頂點判據全綠', 'source': 'v8.5 新增第 17 條斷言'}",
           "auto_effective": false
         },
         {
           "measure": "由 MESH 頂點／canvas 像素實算（不讀上一版結論）",
           "unit": "px 或 unit（觀測合約帶 unit，承 D2）",
           "floor": "由原稿逐行逐列實掃讀數定，不由草稿自定",
-          "registry_hint": "{'name': '字位在腹中', 'domain': '像素', 'measure': '字區近白縱重心歸一坐標', 'threshold': '0.25 ≤ wordY ≤ 0.80', 'decide': <function <lambda> at 0x7f0431398ea0>, 'baseline': {'wordY': 0.55}, 'perturb': {'wordY': 0.95}, 'perturb_note': '倒排字被推到肩下／托碟區，原稿實測 ≈0.55H', 'source': 'metaAudit ②'}",
+          "registry_hint": "{'name': '字位在腹中', 'domain': '像素', 'measure': '字區近白縱重心歸一坐標', 'threshold': '0.25 ≤ wordY ≤ 0.80', 'decide': <function <lambda> at 0x7f0cb78dcea0>, 'baseline': {'wordY': 0.55}, 'perturb': {'wordY': 0.95}, 'perturb_note': '倒排字被推到肩下／托碟區，原稿實測 ≈0.55H', 'source': 'metaAudit ②'}",
           "auto_effective": false
         }
       ]
@@ -292,7 +292,7 @@
           "measure": "由 MESH 頂點／canvas 像素實算（不讀上一版結論）",
           "unit": "px 或 unit（觀測合約帶 unit，承 D2）",
           "floor": "由原稿逐行逐列實掃讀數定，不由草稿自定",
-          "registry_hint": "{'name': '壺鈕收頸與外撇足', 'domain': '網格頂點實算', 'measure': 'neckR / footR', 'threshold': 'neckR < 0.105 且 footR > 1.30×neckR', 'decide': <function <lambda> at 0x7f0431399260>, 'baseline': {'neckR': 0.0904, 'footR': 0.15}, 'perturb': {'neckR': 0.3, 'footR': 0.15}, 'perturb_note': 'KPROF 從基部單調放大、沒有收頸與外撇足（v6.9）', 'source': 'metaAudit ⑫⑬'}",
+          "registry_hint": "{'name': '壺鈕收頸與外撇足', 'domain': '網格頂點實算', 'measure': 'neckR / footR', 'threshold': 'neckR < 0.105 且 footR > 1.30×neckR', 'decide': <function <lambda> at 0x7f0cb78dd260>, 'baseline': {'neckR': 0.0904, 'footR': 0.15}, 'perturb': {'neckR': 0.3, 'footR': 0.15}, 'perturb_note': 'KPROF 從基部單調放大、沒有收頸與外撇足（v6.9）', 'source': 'metaAudit ⑫⑬'}",
           "auto_effective": false
         }
       ]
@@ -309,7 +309,7 @@
           "measure": "由 MESH 頂點／canvas 像素實算（不讀上一版結論）",
           "unit": "px 或 unit（觀測合約帶 unit，承 D2）",
           "floor": "由原稿逐行逐列實掃讀數定，不由草稿自定",
-          "registry_hint": "{'name': '壺鈕收頸與外撇足', 'domain': '網格頂點實算', 'measure': 'neckR / footR', 'threshold': 'neckR < 0.105 且 footR > 1.30×neckR', 'decide': <function <lambda> at 0x7f0431399260>, 'baseline': {'neckR': 0.0904, 'footR': 0.15}, 'perturb': {'neckR': 0.3, 'footR': 0.15}, 'perturb_note': 'KPROF 從基部單調放大、沒有收頸與外撇足（v6.9）', 'source': 'metaAudit ⑫⑬'}",
+          "registry_hint": "{'name': '壺鈕收頸與外撇足', 'domain': '網格頂點實算', 'measure': 'neckR / footR', 'threshold': 'neckR < 0.105 且 footR > 1.30×neckR', 'decide': <function <lambda> at 0x7f0cb78dd260>, 'baseline': {'neckR': 0.0904, 'footR': 0.15}, 'perturb': {'neckR': 0.3, 'footR': 0.15}, 'perturb_note': 'KPROF 從基部單調放大、沒有收頸與外撇足（v6.9）', 'source': 'metaAudit ⑫⑬'}",
           "auto_effective": false
         }
       ]
@@ -445,6 +445,13 @@
       "quote": "已深刻理解／獲得直覺",
       "matched": [],
       "law_draft": "法則條目草稿：第39句 → （未命中已沉澱形制詞 → 標『待人工立詞』，不臆造）",
+      "criterion_draft": []
+    },
+    {
+      "id": "第40句",
+      "quote": "學習無礙壺畫法",
+      "matched": [],
+      "law_draft": "法則條目草稿：第40句 → （未命中已沉澱形制詞 → 標『待人工立詞』，不臆造）",
       "criterion_draft": []
     }
   ]

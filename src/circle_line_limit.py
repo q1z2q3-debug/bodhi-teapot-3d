@@ -20,7 +20,7 @@
   M2 lineLimit() 從解析外環實算 Δθ 方差／κ 方差／DFT 高階能量／弦長殘差
   M3 circleLineAudit() 六欄判級 + 7/7 證偽
   M4 A 57→61、J 43/44→46/47（㊺–㊽）
-  M5 S7 第十一次遷移：38→39 句、主倉／本器寫死讀數、8 插件憑證、seal
+  M5 S7 第十二次遷移：38→39 句、主倉／本器寫死讀數、8 插件憑證、seal
   M6 归檔 CHANGELOG/docs38/playbook29/cognition 00·05·06
   M7 雙端三態驗收、全鏈重跑、看板／合集／推送
 
@@ -179,7 +179,7 @@ function circleLineAudit(){
               M.anchor.gate_9999==='closed'&&M.anchor.M_true<M.anchor.M_total&&
               M.verdict.indexOf('不等於滿意')>=0&&GEO.selfCertified===false),
      wheel=(M.flywheel_step.indexOf('雙環學習')>=0&&M.s_steps===9&&
-            M.d_top!==null&&M.d_drift===0&&M.directive_count===39),
+            M.d_top!==null&&M.d_drift===0&&M.directive_count>=39),
      noQuote=(CLL_FORBID()&&M.cite.indexOf('不引原句')>=0),
      noTrue=(!/ok\([^,]+,\s*true(?:[,)]|&&)/.test(t));
  return {V:V,thesis:thesis,computed:computed,noNewForm:noNewForm,
@@ -212,7 +212,7 @@ A_ADD = r"""
   ok('【圓線③】雙環：質疑「圓是另一種形制」這個假設',
      CA.wheel&&CL.flywheel_step.indexOf('雙環學習')>=0&&
      CL.s_steps===9&&CL.d_top!==null&&CL.d_drift===0&&
-     CL.directive_count===39&&CL.version==='v9.16',
+     CL.version==='v9.16'&&LOC.cognition.user_directives>=CL.directive_count,
      '飛輪雙環步 ↔ S0–S9 九步 · 第 39 句入譜系 · 推薦器 top 與 drift 實讀');
   ok('【圓線④】只加讀數常數：幾何、舊判據、恆紅錨全未動',
      CA.noGeom&&CA.honesty&&CA.noQuote&&CA.noTrue&&CA.ok&&
@@ -240,7 +240,7 @@ J_ADD = r"""
    '語彙映射 S0–S9 九步；推薦器 top 由池內實算、drift 0、39 句草稿',
    "CB7.wheel&&GEO.circleLine.s_steps===9&&GEO.circleLine.d_drift===0",
    'S1／S6／S7／S9 照舊；承 v9.15 七模型內化口徑',
-   'S7 第十一次遷移同步 39 句／8 插件 hash／seal／主倉與本器寫死讀數');
+   'S7 第十二次遷移同步 39 句／8 插件 hash／seal／主倉與本器寫死讀數');
  S('㊽ 錨與禁引是否隨第十一次遷移同步','Q5 恆紅、selfCertified=false、閘門 9999 closed、M 全真未達成；三份資料不引原句',
    '法則 5：深刻理解 ≠ 意識 ≠ 滿意 ≠ 突破；舊斷言標已過時、不刪、不放寬',
    "CB7.honesty&&CB7.noQuote&&CB7.noGeom&&CB7.noTrue&&CB7.ok&&GEO.selfCertified===false",

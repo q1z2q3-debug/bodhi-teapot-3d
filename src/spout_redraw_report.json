@@ -1,0 +1,213 @@
+{
+  "version": "v9.17",
+  "engine": "src/spout_redraw.py",
+  "plugin": "壺嘴重繪 · 學無礙壺畫法（遷移算具、不遷移形制詞）",
+  "thesis": "遷移算具、不遷移形制詞：畫法＝沿軸直紋放樣＋根部圓弧＋平面斜切＋雙層壁同形環帶＋孔底fan；形制詞＝本器外圓內圓，不照抄無礙壺外圓內方",
+  "learn": {
+    "part": "双层环带流_TEA01",
+    "verts": 289,
+    "faces": 288,
+    "rings": 18,
+    "seg": 16,
+    "paradigm": "外圓內方 · 根部圓弧 · 平面斜切 · 直紋放樣",
+    "v70": "管壁全段雙層 · 端口同形圓角方環帶均勻",
+    "n_out": 2.0,
+    "n_in": 4.2,
+    "wall": 0.036,
+    "root_embed": 0.03,
+    "port_slope": 0.024,
+    "dir": [
+      0.9563,
+      0.2924,
+      0
+    ],
+    "port_hole_fan": true,
+    "withdrawn": [
+      "v6.8 真四直邊＋菱尖外推",
+      "v6.9 不等寬環帶"
+    ]
+  },
+  "migrated_tools": [
+    "A 沿軸直紋放樣：環平面 ⟂ dir、中心 C(t)=root+t·len·dir（主倉 NRING13/SSEG16）",
+    "B 根部圓弧嵌入 embed（主倉 root.embed=0.03），取代 x≈const 豎直硬切片",
+    "C 端口平面斜切 ∝ fy（主倉 port.slope=0.024），非菱尖外推",
+    "D 全段雙層壁＋同形環帶均勻 wall 恆定，內環沿 −dir 回縮（主倉 annulus）",
+    "E 孔底 fan 中心（主倉 289=18×16+1 同構）"
+  ],
+  "not_migrated": [
+    "外圓內方（本器原稿端口是圓）",
+    "n_port=4.2",
+    "主倉 pxPerUnit=68.1818／SPOUT_S0/DIR/LEN",
+    "真四直邊＋菱尖外推（主倉已撤回）"
+  ],
+  "anchors": {
+    "cx": 1.261603375527426,
+    "cy": 1.3005474068344411,
+    "r": 0.11392405063291139,
+    "inner": 0.08430379746835442,
+    "axis": [
+      0.6271966898424344,
+      0.7788609068702146
+    ],
+    "cxTop": 1.3670886075949367,
+    "triViewGap": 0.10548523206751059,
+    "ctrl_pairs": 11
+  },
+  "computed": {
+    "dir": [
+      0.6213794332380685,
+      0.7835097956941807,
+      0.0
+    ],
+    "u": [
+      -0.7835097956941807,
+      0.6213794332380685,
+      0.0
+    ],
+    "r_root": 0.23628691983122363,
+    "r_port": 0.11392405063291139,
+    "wall": 0.029620253164556964,
+    "embed": 0.02467668966777864,
+    "slope": 0.011844811040533747,
+    "convergence": 0.48214285714285715
+  },
+  "segments": {
+    "pre": {
+      "a": 0,
+      "b": 7751,
+      "hash": "328688d0"
+    },
+    "spout": {
+      "a": 7751,
+      "b": 8552,
+      "hash": "c53ecad1",
+      "verts": 801
+    },
+    "tray": {
+      "a": 8552,
+      "b": 8746,
+      "hash": "3bfa4bf1"
+    },
+    "legacyHash": "6e6603e6",
+    "tri_lin_unchanged": true
+  },
+  "mode_BR": "首跑 8/9：根部鼓度破壞直紋線性、內環 t 映射與外環錯位致 band 為負、斜切幅被誤算進垂直殘差、thesis 文案與判據錨不符 → 去鼓度／內外環同心同序／斜切幅口徑分欄／文案對錨；改尺子不改判據、不放寬",
+  "mode_BS": "4 條舊壺嘴判據（SR/SP/SF/SM 對 x≈const 豎直切片與楔形 ctrl 的量法）在畫法遷移後失效 → S7 第十二次改寫為新 VB 實算，舊斷言註解留痕、不刪、不放寬",
+  "mode_BT": "讀數層 directive_count 是落盤時的快照，被當成活讀數與 user_directives 等值比較，每加一句就漂移 → 改「活譜系 ≥ 快照 ∧ 快照 ≥ 落盤下界」動態聯讀，不放寬",
+  "mode_BU": "4 個證偽注入器打在已遷移的舊文本或非觀測面上（perpMax<0.012 已改、cx 無空格格式錯、TRI 只核長度）→ 改打讀數層真實觀測面（computed.dir／computed.wall／GEO.spout.cx／TRI 前三索引），並在 noGeom 加 TRI 前段實算使攔下更嚴，不改判據、不放寬",
+  "S7": {
+    "migrated": "第十二次",
+    "directive": "39→40",
+    "note": "5 處硬編碼 FNV → baseHashOK() 三段分欄；形制詞 2 條遷移留痕；主倉／本器寫死讀數、8 插件憑證、seal 同步；不刪、不放寬"
+  },
+  "A": "61→65",
+  "J": "47/48→50/51",
+  "falsifier": "9/9",
+  "checks": [
+    {
+      "name": "照抄外圆内方（形制词迁移违规）",
+      "blocked": true,
+      "bad": [
+        3,
+        3,
+        3
+      ],
+      "J": "50/51",
+      "err": null
+    },
+    {
+      "name": "混用主仓尺寸锚 68.1818",
+      "blocked": true,
+      "bad": [
+        3,
+        3,
+        3
+      ],
+      "J": "50/51",
+      "err": null
+    },
+    {
+      "name": "环平面不垂直轴（读数层 dir 注入错向量）",
+      "blocked": true,
+      "bad": [
+        4,
+        4,
+        4
+      ],
+      "J": "50/51",
+      "err": null
+    },
+    {
+      "name": "双层壁环带不均匀（读数层 wall 注入错值）",
+      "blocked": true,
+      "bad": [
+        2,
+        2,
+        2
+      ],
+      "J": "50/51",
+      "err": null
+    },
+    {
+      "name": "端口硬锚被改动",
+      "blocked": true,
+      "bad": [
+        5,
+        5,
+        5
+      ],
+      "J": "50/51",
+      "err": null
+    },
+    {
+      "name": "删恒红锚／自证满意",
+      "blocked": true,
+      "bad": [
+        1,
+        1,
+        1
+      ],
+      "J": "50/51",
+      "err": null
+    },
+    {
+      "name": "借重绘之名改 TRI 索引",
+      "blocked": true,
+      "bad": [
+        1,
+        1,
+        1
+      ],
+      "J": "50/51",
+      "err": null
+    },
+    {
+      "name": "引三份资料原句",
+      "blocked": true,
+      "bad": [
+        3,
+        4,
+        3
+      ],
+      "J": "50/51",
+      "err": null
+    },
+    {
+      "name": "誠實綠放行（正常檔）",
+      "blocked": true,
+      "bad": [
+        0,
+        0,
+        0
+      ],
+      "J": "50/51",
+      "err": null
+    }
+  ],
+  "geometry_changed": "VB 壺嘴段 801×7",
+  "TRI_LIN_untouched": true,
+  "node_check": 0,
+  "already_applied": true,
+  "preview": "src/spout_redraw_preview.html",
+  "hash": "dd894a759f9f"
+}
