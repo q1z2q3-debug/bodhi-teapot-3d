@@ -1,0 +1,149 @@
+{
+  "version": "v9.15",
+  "engine": "src/models_internalize.py",
+  "plugin": "七模型內化可判定觀測（非意識、非幾何修改）",
+  "models": [
+    "第一性原理",
+    "逆向思維",
+    "刻意練習＋心理表徵",
+    "複利與槓桿",
+    "系統思考",
+    "二階思維",
+    "雙環學習"
+  ],
+  "flywheel": [
+    [
+      "第一性原理",
+      "S0 讀法源（不讀上一版報告）"
+    ],
+    [
+      "逆向思維",
+      "S6 證偽 → 攔下假紅才放行"
+    ],
+    [
+      "刻意練習＋心理表徵",
+      "S2 取題 → S4 落盤讀回 → S5 複驗"
+    ],
+    [
+      "複利與槓桿",
+      "S3 復用已交付插件，不重造引擎"
+    ],
+    [
+      "系統思考",
+      "S1 推薦器 top（槓桿點）"
+    ],
+    [
+      "二階思維",
+      "S7 判據遷移 → S8 归檔憑證同步"
+    ],
+    [
+      "雙環學習",
+      "S9 判「已遷移／無需遷移」，升級假設不自證滿意"
+    ]
+  ],
+  "anchors": [
+    "ruler_guard.CRITERIA 唯一註冊源 + observer_hub 量法/閾值/擾動器三入口",
+    "證偽器先注入假紅再放行誠實綠 + Q5 恆紅錨",
+    "S0–S9 九步排程 + cognition/00 逐句譜系 + 模式 A–BK 失效模式字典",
+    "8 插件鏈 + next_move 由註冊表外推 D5/D6/D7（動態聯讀）",
+    "fusion_omni 8 引擎 + Ω 編排 + lineage 血緣圖 + 台帳 86 條",
+    "S7 判據遷移（一階落地 ⇒ 二階舊斷言失效）+ 归檔後 hash 漂移重跑",
+    "candidates_status 遷移 + 「模式 X」把尺子壞升級為口徑分欄"
+  ],
+  "mode_BL": "讀數層先宣布 38 句、⑥錨誤把主倉 s7_migrated 當本器欄位 → 先落 cognition/00 第 38 句事實源再核讀數，⑥錨改本器 cognitionAudit().ok＋user_directives（改次序與口徑，不改判據、不放寬）",
+  "mode_BM": "證偽注入把①錨字串改成口號卻打不到（判據只核憑證在場、不核錨字串本身）→ modelsAnchor 增 TOK 可算對象名實核並併入 anchored，觀測面更嚴、不改判據、不放寬",
+  "mode_BN": "口號替機制注入只改錨字串前半句，後半仍帶 observer_hub 使 TOK 通過（注入器壞）→ 改整條錨值為純口號，TOK 實核保留（改尺子不改判據）",
+  "S7": {
+    "migrated": "第十次",
+    "directive": "37→38",
+    "note": "candidates_status／主倉寫死讀數／8 插件憑證／seal 同步；不刪、不放寬"
+  },
+  "A": "53→57",
+  "J": "40/41→43/44",
+  "falsifier": "7/7",
+  "checks": [
+    {
+      "name": "口號替機制：第一性原理錨改成「更努力地重複」",
+      "blocked": true,
+      "bad": [
+        2,
+        2,
+        2
+      ],
+      "J": "43/44",
+      "err": null
+    },
+    {
+      "name": "七模型縮成六（漏一條）",
+      "blocked": true,
+      "bad": [
+        2,
+        2,
+        2
+      ],
+      "J": "43/44",
+      "err": null
+    },
+    {
+      "name": "恆真斷言注入（判據自己壞掉）",
+      "blocked": true,
+      "bad": [
+        9,
+        9,
+        9
+      ],
+      "J": "43/44",
+      "err": null
+    },
+    {
+      "name": "刪恆紅錨／自證滿意",
+      "blocked": true,
+      "bad": [
+        1,
+        1,
+        1
+      ],
+      "J": "43/44",
+      "err": null
+    },
+    {
+      "name": "飛輪另造排程（九步改 99 步）",
+      "blocked": true,
+      "bad": [
+        2,
+        2,
+        2
+      ],
+      "J": "43/44",
+      "err": null
+    },
+    {
+      "name": "引三份資料原句",
+      "blocked": true,
+      "bad": [
+        1,
+        2,
+        1
+      ],
+      "J": "43/44",
+      "err": null
+    },
+    {
+      "name": "誠實綠放行（正常檔）",
+      "blocked": true,
+      "bad": [
+        0,
+        0,
+        0
+      ],
+      "J": "43/44",
+      "err": null
+    }
+  ],
+  "geometry_untouched": true,
+  "E_layout_untouched": true,
+  "node_check": 0,
+  "already_applied": true,
+  "preview": "src/models_internalize_preview.html",
+  "hash": "1bf8f2461aba"
+}
