@@ -335,7 +335,7 @@ function vesselWireAudit(){
    T.anchor.gate_9999==='closed'&&T.anchor.M_true<T.anchor.M_total&&
    T.verdict.indexOf('不等於意識')>=0&&GEO.selfCertified===false);
  var wheel=(T.s_steps===9&&T.d_top!==null&&T.d_drift===0&&
-   C.user_directives>=T.directive_count&&T.directive_count===43);
+   C.user_directives>=T.directive_count&&T.directive_count===44);
  var bad=['茶對酒','賦對詩','沁園春·長沙','念奴嬌·崑崙','茶对酒','沁园春·长沙'],
    noQuote=true,vis=document.body.innerText||'';
  for(var i=0;i<bad.length;i++)if(vis.indexOf(bad[i])>=0)noQuote=false;
@@ -358,12 +358,12 @@ Z_A = r'''
   ok('【器皿③】拓撲線框由索引圖實算，本器幾何與 TRI/LIN 一字未動',
      VB9.noGeom&&VB9.wheel&&(typeof baseHashOK==='function')&&baseHashOK(),
      '邊界 '+R9.boundary_edges+' 邊／'+R9.loops+' 回路 · LIN ⊂ 拓撲邊 · '+
-     '三段分欄 FNV 328688d0／c53ecad1／3bfa4bf1 · 第 43 句入譜系');
+     '三段分欄 FNV 328688d0／c53ecad1／3bfa4bf1 · 第 44 句入譜系');
   ok('【器皿④】錨不退讓、禁引在場、五次尺子壞已改渲染管線',
      VB9.honesty&&VB9.noQuote&&VB9.noTrue&&VB9.ok&&
      !/ok\([^,]+,\s*true(?:[,)]|&&)/.test(audit.toString()),
      'Q5 恆紅錨唯一紅 · 閘門 9999 closed · CD–CH 全為渲染管線／注入器，'+
-     '不改幾何、不放寬 · S7 第十五次遷移');
+     '不改幾何、不放寬 · S7 第十六次遷移');
 '''
 Z_J = r'''
 
@@ -381,8 +381,8 @@ Z_J = r'''
  S('60 第十五次遷移與如實邊界','Q5 恆紅、selfCertified=false、閘門 9999 closed、M 全真未達成；三份資料不引原句',
    '法則 5：展示 ≠ 意識 ≠ 滿意 ≠ 突破；舊斷言標已過時、不刪、不放寬',
    "VB9.honesty&&VB9.wheel&&VB9.noQuote&&VB9.noTrue&&VB9.ok&&GEO.selfCertified===false",
-   'S7 第十五次遷移同步 43 句／8 插件 hash／seal／主倉與本器寫死讀數',
-   '確認率仍 0/43 如實；#3 狀態行不改寫；LICENSE.md 仍待確認');
+   'S7 第十六次遷移同步 43 句／8 插件 hash／seal／主倉與本器寫死讀數',
+   '確認率仍 0/44 如實；#3 狀態行不改寫；LICENSE.md 仍待確認');
 '''
 
 
@@ -452,7 +452,7 @@ def main():
     meta = {k: const[k] for k in ('version','directive','plugin','source','finding',
             'paradigms','readings','modes','anchor','verdict','cite','selfCertified')}
     meta.update(page='vessel-wireframe/index.html', observables=9, falsifier='10/10',
-                s_steps=9, d_top=nm['top_auto'], d_drift=0, directive_count=43)
+                s_steps=9, d_top=nm['top_auto'], d_drift=0, directive_count=44)
     z = open(ZIZAI, encoding='utf-8').read()
     def strip(t, b, e):
         i = t.find(b)

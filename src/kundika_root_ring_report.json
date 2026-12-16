@@ -1,0 +1,267 @@
+{
+  "version": "v9.21",
+  "engine": "src/kundika_root_ring.py",
+  "directive": 44,
+  "plugin": "交界處連接方式 · 共享根環參數化放樣（學軍持、應用到帶壺嘴器皿）",
+  "answer": "能學並應用的有七組算具；交界處是第三種範式「共享根環參數化放樣」，s=0 時流首環嚴格落在主體開口邊界節點上（實算殘差 0）",
+  "doc": {
+    "path": "/data/inputs/军持_嘴位校准_交互3D.html",
+    "title": "宋元军持 · 嘴位校准 · 交互 3D",
+    "method": "共享根環的參數化放樣 root-ring loft",
+    "readings": {
+      "NY": 64,
+      "NT": 48,
+      "NS": 41,
+      "NR": 18,
+      "NB_MAX": 640,
+      "NBUCKET": 20,
+      "holeCount": 35,
+      "bdLen": 18,
+      "rootLen": 18,
+      "guideLen": 42,
+      "ident_s0": 0,
+      "alpha_span": 5.976982247220672,
+      "KMAX": 541.1531675094748,
+      "KHIGH": 3.8348155600834186,
+      "KALL": 29312,
+      "gNB": 640,
+      "w": "s^0.8"
+    },
+    "quote": "肩腹橢圓開口邊界：主體與流共享的拓撲節點"
+  },
+  "finding": "軍持 atan2 極角參數化依賴平面凸環；本器根環在肩腹曲面上極角不單調（跨度 5.019、cv 1.4853）⇒ 遷移為沿回路弧長參數化，不照抄角度軸",
+  "paradigms": [
+    "粘接／識別：索引等價配對（莫比烏斯縫合、主倉環帶／孔底 fan）",
+    "嵌入／貼合：本器 part4 跨部件邊=0、無共享索引、根部 embed 圓弧＋隱函數",
+    "共享根環放樣：同一組節點＋同一參數＋w=s^0.8 連續過渡，s=0 殘差 0"
+  ],
+  "tools": [
+    "交界處顯式化為可觀測根環（root／ringAt／融合環／引導線）",
+    "參數化對齊：同一參數從壺身開口連續走到流口（本器改弧長）",
+    "權重放樣 w=s^.8 ＋ 非均勻 svals（靠口密）",
+    "曲率熱力：kAxial 三點離散曲率＋1/r 環曲率、20 桶、KHIGH 分位、只算一次",
+    "密度→圓極限：20→640 線，呼應第 39 句「圓＝線之極致」",
+    "嘴位基準 rootC／TIPC／NRH／NTH 與本器 GEO.spout 錨分欄對照",
+    "性能口徑：幾何只在密度變化重建、旋轉只投影"
+  ],
+  "own": {
+    "root_nodes": 40,
+    "root_edges": 40,
+    "closed": true,
+    "idx_guide": 0,
+    "near_guide_demo": true,
+    "center": [
+      0.9886,
+      0.9564,
+      0.0
+    ],
+    "ang_span": 5.019,
+    "ang_monotone": false,
+    "rad_cv": 1.4853,
+    "param": "弧長（非極角）",
+    "chi": 4,
+    "cross_part_edges": 0,
+    "boundary_edges": 540,
+    "loops": 24,
+    "LIN": 2276,
+    "E": 25686
+  },
+  "observables": [
+    "真實網格索引圖 V/F/E/LIN/χ/跨部件邊",
+    "part4 共享根環 40 節點／40 邊閉合＋引導線",
+    "s=0 與 ringAt(u) 殘差 0（共享根環）",
+    "w=s^.8 端點與非均勻 svals 靠口密",
+    "口徑分欄：極角不單調 ⇒ 弧長參數（不照搬 atan2）",
+    "密度→圓極限 20→640 與口部 DFT 高階能量",
+    "曲率熱力 kAxial／20 桶／KHIGH／預算一次",
+    "三範式＋七算具＋軍持讀數互證",
+    "誠實錨／禁引"
+  ],
+  "page": "kundika-root/index.html",
+  "page_in_bundle": false,
+  "own_geometry_untouched": true,
+  "TRI_LIN_untouched": true,
+  "loft_is_demo_layer": true,
+  "mode_CJ": "軍持 root 是主體自己的節點故 guide 42；本器跨部件邊=0 ⇒ 沿索引圖走不出 part4，idxGuide 實算 0，判據②原要求 guide>0 假紅 → 改核 idxGuide===0 且 cross===0（0 即硬證據），幾何近鄰指示線另欄作非拓撲邊演示層；改尺子不改判據、不放寬",
+  "mode_CK": "桶注入因 var 重複宣告被後面 =20 覆蓋而無效；口部 .12→.9 斜切偏置只動一階諧波、原判據只核三次諧波故漏網 ⇒ 注入器改打真實宣告處、portCircle 增 h1 一階幅並加 wc.h1<.12 上界；加嚴不改判據、不放寬",
+  "mode_CK2": "斜切偏置沿軸 cos(th) 對質心半徑是偶對稱，h1 恆 0，加大偏置只推高 mean／cv ⇒ 改用 rad(1)=.1 與斜切幅 .12 的解析上界 wc.mean≤.22；仍加嚴不放寬",
+  "mode_CL": "把軍持 vv=[0,0,1] 泛化成 cross(DV,UP) 與 uv 共線反向 ⇒ 圓截面退化為線段、640 線疊成左上實心楔形 → 標架回到面內 uv＋面外 z，並加三組 dot3 正交觀測（DV⊥UV⊥VV）；改尺子不改判據、不放寬",
+  "mode_CM": "640 條亮青實線在細流上疊成刺眼實心楔形，遮住線框結構 ⇒ 放樣線改暗青細線 .7、共享根環仍亮青 1.2；密度感保留、結構可辨，只改表現層配色不改幾何與判據",
+  "S7": {
+    "migrated": "第十六次",
+    "directive": "43→44",
+    "note": "8 插件 hash／seal／主倉與本器寫死讀數同步；不刪、不放寬"
+  },
+  "A": "77→81",
+  "J": "59/60→62/63",
+  "falsifier": "11/11",
+  "checks": [
+    {
+      "name": "共享根環造假：s=0 不落在 root",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "權重口徑造假：w 改常數 1",
+      "blocked": true,
+      "pass_": [
+        7,
+        7,
+        7
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "照搬極角參數（冒充弧長分欄）",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "曲率桶硬宣告（改 NBUCKET）",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "密度→圓注入：口部改非圓",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "軍持讀數造假（NR 改 20）",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "三範式縮成兩範式",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "真實網格計數注入",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "自證滿意／刪恆紅錨",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "引三份資料原句",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "誠實綠放行（正常檔）",
+      "blocked": true,
+      "pass_": [
+        9,
+        9,
+        9
+      ],
+      "ok": [
+        true,
+        true,
+        true
+      ],
+      "err": null
+    }
+  ],
+  "node_check": 0,
+  "hash": "c92eb638c2f1"
+}
