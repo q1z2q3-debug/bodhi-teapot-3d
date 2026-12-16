@@ -1,0 +1,224 @@
+{
+  "version": "v9.19",
+  "engine": "src/seam_wireframe.py",
+  "directive": 42,
+  "plugin": "連接處 · 拓撲線框的識別與實作（粘接／識別 vs 嵌入／貼合）",
+  "answer": "連接處不是座標相等，而是索引的等價配對；線框三張表 V／TRI／LIN 分欄",
+  "finding": "mbGeom 的 V 為 (NT+1)(NV+1)=4097，t=0 與 t=2π 各存一份 ⇒ 幾何縫合、拓撲未識別",
+  "implementation": "把 F 中 ≥ NT(NV+1) 的索引重定向到 pair(j)=NV−j（k 奇）或 j（k 偶）",
+  "paradigms": [
+    "粘接／識別：莫比烏斯縫合、主倉端口環帶四邊形、孔底 fan 三角扇",
+    "嵌入／貼合：壺嘴根部圓弧 embed、隱函數貼合、裙線交線，無額外面"
+  ],
+  "family": [
+    {
+      "k": 0,
+      "name": "圓柱帶",
+      "flip": 1.0,
+      "pair": "j",
+      "loops": 2,
+      "chi": 0,
+      "boundaries": 2
+    },
+    {
+      "k": 1,
+      "name": "莫比烏斯帶",
+      "flip": -1.0,
+      "pair": "NV−j",
+      "loops": 1,
+      "chi": 0,
+      "boundaries": 1
+    },
+    {
+      "k": 2,
+      "name": "整扭轉帶",
+      "flip": 1.0,
+      "pair": "j",
+      "loops": 2,
+      "chi": 0,
+      "boundaries": 2
+    },
+    {
+      "k": 3,
+      "name": "三半扭帶",
+      "flip": -1.0,
+      "pair": "NV−j",
+      "loops": 1,
+      "chi": 0,
+      "boundaries": 1
+    }
+  ],
+  "wuai": {
+    "verts": 289,
+    "faces": 288,
+    "outer": 192,
+    "inner": 64,
+    "band": 16,
+    "fan": 16,
+    "center": 288
+  },
+  "observables": [
+    "識別式 P(2π,v)=P(0,∓v) 解析殘差",
+    "末環↔首環 pair(j) 配對殘差",
+    "重定向後索引上界（無額外一環）",
+    "無向邊計數只含 {1,2}",
+    "歐拉示性數 χ=V−E+F=0",
+    "邊界回路 DFS 實算 1/2/1/2",
+    "BL 閉合 ↔ 索引圖回路條數",
+    "抽稀線框表現層與拓撲邊分欄",
+    "誠實錨／禁引"
+  ],
+  "page": "mobius/index.html",
+  "page_in_bundle": false,
+  "own_geometry_untouched": true,
+  "TRI_LIN_untouched": true,
+  "A": "69→73",
+  "J": "53/54→56/57",
+  "mode_CB": "識別式只看 P(2π,v)=P(0,∓v)，整數頻波紋因 C(0)=C(2π) 漏網；χ 正常檔就是 0，硬宣告與實算同值不可辨 ⇒ ①補中心線 DFT 高階能量（承第 39 句）②χ 須等於 V−E+F 重算值，注入器同時篡改邊數；加嚴不改判據、不放寬",
+  "mode_CC": "引擎首跑已注入頁面，二次執行重複插入 ⇒ 用塊標記 strip 後重建（幂等），不改既有幾何與判據",
+  "S7": {
+    "migrated": "第十四次",
+    "directive": "41→42",
+    "note": "8 插件 hash／seal／主倉與本器寫死讀數同步；不刪、不放寬"
+  },
+  "falsifier": "9/9",
+  "checks": [
+    {
+      "name": "識別配對冒充偶拓撲（奇 k 用 pair=j）",
+      "blocked": true,
+      "pass_": [
+        6,
+        6,
+        6
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "識別式注入波紋中心線（接縫不再重合）",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "不做閉環重定向（保留額外一環）",
+      "blocked": true,
+      "pass_": [
+        7,
+        7,
+        7
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "索引圖注入重邊（邊計數出現 3）",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "χ 硬宣告 0 且篡改邊數（實算應≠0）",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "邊界回路硬宣告 1（偶拓撲應 2）",
+      "blocked": true,
+      "pass_": [
+        7,
+        7,
+        7
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "抽稀線框混進 seam 判定",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "自證滿意／刪恆紅錨",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "誠實綠放行（正常檔）",
+      "blocked": true,
+      "pass_": [
+        9,
+        9,
+        9
+      ],
+      "ok": [
+        true,
+        true,
+        true
+      ],
+      "err": null
+    }
+  ],
+  "node_check": 0,
+  "hash": "5dec345d7f82"
+}

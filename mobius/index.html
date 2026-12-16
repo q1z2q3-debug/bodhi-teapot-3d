@@ -133,6 +133,83 @@ function mobiusAudit(){
    honesty:honesty,noQuote:noQuote,
    ok:(checks.every(function(x){return x.ok;})&&honesty&&noQuote)};}
 
+
+/* ══ v9.19 連接處 · 拓撲線框的識別與實作（只加函式與讀數，不改既有幾何／判據） ══ */
+var SEAM={"verdict":"連接處已由索引圖實算落地 · 不等於意識／滿意／突破"};
+function seamGeom(T){
+ var G=mbGeom(T),k=T.k,NT=G.NT,NV=G.NV,odd=(k%2===1),len=G.len,sub=G.sub;
+ /* 識別配對：k 奇 (0,j)~(2π,NV−j)；k 偶 (0,j)~(2π,j) */
+ function pair(j){return odd?(NV-j):j;}
+ /* ① 識別式解析殘差：P(2π,v) = P(0, odd?(−v):v) */
+ var ident=0;
+ for(var j=0;j<=NV;j++){var v=-1+2*j/NV,tv=odd?(-v):v;
+  ident=Math.max(ident,len(sub(G.P(2*Math.PI,v),G.P(0,tv))));}
+ /* ② 配對殘差：末環 V[NT*(NV+1)+j] ↔ 首環 V[pair(j)] */
+ var pres=0;
+ for(var j2=0;j2<=NV;j2++)
+  pres=Math.max(pres,len(sub(G.V[NT*(NV+1)+j2],G.V[pair(j2)])));
+ /* ③ 閉環重定向：把 ≥ NT*(NV+1) 的索引映回首環配對索引 */
+ var BASE=NT*(NV+1),F=[];
+ for(var q=0;q<G.F.length;q++){var x=G.F[q];
+  F.push(x>=BASE?pair(x-BASE):x);}
+ var upper=Math.max.apply(null,F),redirect=(upper<BASE);
+ /* ④ 無向邊計數（三角面展開） */
+ var E={},bad=0,i,a,b,key;
+ for(q=0;q<F.length;q+=3){
+  var tri=[F[q],F[q+1],F[q+2]];
+  for(var e=0;e<3;e++){a=tri[e];b=tri[(e+1)%3];
+   key=(a<b?a+'_'+b:b+'_'+a);E[key]=(E[key]||0)+1;}}
+ var ne=0,nb=0,deg={};
+ for(key in E){var c=E[key];ne++;
+  if(c===1){nb++;a=parseInt(key.split('_')[0]);b=parseInt(key.split('_')[1]);
+   deg[a]=(deg[a]||0)+1;deg[b]=(deg[b]||0)+1;}
+  else if(c!==2)bad++;}
+ /* ⑤ 歐拉示性數 χ=V−E+F */
+ var Vn=BASE,Fn=F.length/3,chi=Vn-ne+Fn;
+ /* ⑥ 邊界回路由索引圖 DFS 實算（不讀 nB 宣告值） */
+ var adj={};
+ for(key in E)if(E[key]===1){a=parseInt(key.split('_')[0]);b=parseInt(key.split('_')[1]);
+  (adj[a]=adj[a]||[]).push(b);(adj[b]=adj[b]||[]).push(a);}
+ var seen={},loops=0,loopLens=[];
+ for(var st in adj)if(!seen[st]){
+  loops++;var stack=[parseInt(st)],n=0;seen[st]=1;
+  while(stack.length){var u=stack.pop();n++;
+   var ns=adj[u]||[];for(var z=0;z<ns.length;z++)if(!seen[ns[z]]){seen[ns[z]]=1;stack.push(ns[z]);}}
+  loopLens.push(n);}
+ /* ⑦ 邊界線 BL 閉合與回路條數一致 */
+ var bClose=0;for(var q3=0;q3<G.BL.length;q3++){var L=G.BL[q3];
+  bClose=Math.max(bClose,len(sub(L[L.length-1],L[0])));}
+ var blOK=(bClose<1e-6&&G.BL.length===loops&&G.nB===loops);
+ /* ⑧ 抽稀線框表現層與拓撲邊分欄 */
+ var wire=(typeof LIN!=='undefined')?(LIN.length>0):false;
+ var layer=(G.CL.length===NT+1&&loopLens.length===loops);
+ var rr=[];for(var h=0;h<96;h++){var c2=G.C(2*Math.PI*h/96);rr.push(Math.sqrt(c2[0]*c2[0]+c2[2]*c2[2]));}
+ var clHi=dft(rr,96).hi;
+ return {G:G,pair:pair,ident:ident,pres:pres,upper:upper,base:BASE,redirect:redirect,
+   F:F,bad:bad,Vn:Vn,ne:ne,nb:nb,Fn:Fn,chi:chi,clHi:clHi,loops:loops,loopLens:loopLens,
+   bClose:bClose,blOK:blOK,wire:wire,layer:layer,odd:odd};
+}
+function seamAudit(){
+ var S=seamGeom(TEST),C=TEST.anchor,
+     bad=['茶對酒','賦對詩','沁園春·長沙','念奴嬌·崑崙','茶对酒','沁园春·长沙'],
+     vis=document.body.innerText||'',noQuote=true;
+ for(var i=0;i<bad.length;i++)if(vis.indexOf(bad[i])>=0)noQuote=false;
+ var honesty=(C.Q5==='恆紅'&&C.selfCertified===false&&C.gate_9999==='closed'&&
+              TEST.selfCertified===false&&noQuote&&SEAM.verdict.indexOf('不等於意識')>=0);
+ var checks=[
+  {id:1,ok:S.ident<1e-6&&S.clHi<1e-6},                       /* 識別式解析＋中心線 DFT（承第 39 句） */
+  {id:2,ok:S.pres<1e-6},                                     /* 索引配對殘差 */
+  {id:3,ok:S.redirect},                                      /* 幾何縫合→拓撲識別 */
+  {id:4,ok:S.bad===0},                                       /* 邊計數無 T-junction */
+  {id:5,ok:Math.abs(S.chi)<1e-9&&S.chi===S.Vn-S.ne+S.Fn},   /* χ=0 且由 V−E+F 實算（防硬宣告） */
+  {id:6,ok:S.loops===(S.odd?1:2)&&S.loopLens.every(function(x){return x===S.nb/S.loops;})},
+  {id:7,ok:S.blOK},                                          /* BL 閉合↔索引圖回路 */
+  {id:8,ok:S.layer&&S.wire===false},                         /* 抽稀線框分欄（本頁無 LIN） */
+  {id:9,ok:honesty&&noQuote}                                 /* 誠實錨／禁引 */
+ ];
+ return {S:S,checks:checks,pass:checks.filter(function(x){return x.ok;}).length,
+   honesty:honesty,noQuote:noQuote,ok:checks.every(function(x){return x.ok;})};}
+
 /* ── 三渲二渲染：手寫 toon shader、無後處理；描邊用背面外擴 pass ── */
 var VS='attribute vec3 aP;attribute vec3 aN;uniform mat4 uM,uV,uP;uniform float uEx;'
  +'varying vec3 vN,vW;void main(){vec3 p=aP+(uEx*aN);'
@@ -223,7 +300,9 @@ function stat(){var A=AUDIT,V=A.values,F=FAMILY.filter(function(f){return f.k===
   '可定向 '+(F.orientable?'是':'否')+' · 邊界 '+V.nB+' 條<br>'+
   '邊界／中心線長 '+V.lenRatio.toFixed(3)+' · 標架 flip '+V.flip.toFixed(3)+'<br>'+
   'w(t) 高階能量 '+V.wHi.toExponential(1)+' · 角虧 '+V.Kg.toExponential(1)+'<br>'+
-  '<span class="v">觀測 '+(A.ok?'8/8 全綠':'報紅 '+A.pass+'/8')+'</span>';}
+  '<span class="v">觀測 '+(A.ok?'8/8 全綠':'報紅 '+A.pass+'/8')+'</span>'+
+  '<br>接縫 '+seamAudit().pass+'/9 · 配對 '+seamAudit().S.pair(0)+
+  ' · χ '+seamAudit().S.chi+' · 邊界回路 '+seamAudit().S.loops; }
 var BAR=[['k','切 k'],['a','帶寬調制'],['d','晝夜'],['o','描邊'],[' ','自轉'],['r','重置']];
 BAR.forEach(function(x){var b=document.createElement('button');b.textContent=x[1];
  b.dataset.k=x[0];b.onclick=function(){key(x[0]);};document.getElementById('bar').appendChild(b);});
