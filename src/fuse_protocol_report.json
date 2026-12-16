@@ -1,0 +1,322 @@
+{
+  "version": "v9.22",
+  "engine": "src/fuse_protocol.py",
+  "directive": 45,
+  "plugin": "融合壺嘴 · 通道歸屬協議（四件可見性裝置＋一條插值橋）",
+  "answer": "融合壺嘴＝fuse 開關做「通道歸屬切換」：共享根環＋插值橋＋亮青 accS 三源＋暗虛線錨定；幾何一點沒動",
+  "doc": {
+    "path": "/data/inputs/军持_嘴位校准_交互3D.html",
+    "title": "宋元军持 · 嘴位校准 · 交互 3D",
+    "method": "fuse 開關只做通道歸屬切換，幾何一點沒動",
+    "readings": {
+      "NY": 64,
+      "NT": 48,
+      "NS": 41,
+      "NR": 18,
+      "NB_MAX": 640,
+      "NBUCKET": 20,
+      "holeCount": 35,
+      "guide": {
+        "total": 42,
+        "startIsRoot": 42,
+        "endIsBody": 42
+      },
+      "rootIsBody": "18/18",
+      "ident0": 0,
+      "interp": {
+        "max": 0.06520275843273876,
+        "mean": 0.024827176793478144,
+        "atNodes": 2
+      },
+      "addAccTrue": 0,
+      "fuseOn": {
+        "hiRing": 1280,
+        "rootRing": 18,
+        "nodes": 9,
+        "guideN": 42,
+        "uniq": 41,
+        "tailStart": 23
+      },
+      "fuseOff": {
+        "hiRing": 0,
+        "rootRing": 0,
+        "nodes": 0,
+        "guideN": 42,
+        "uniq": 41,
+        "tailStart": 23
+      },
+      "KMAX": 541.1531675094748,
+      "KHIGH": 3.8348155600834186,
+      "KALL": 29312,
+      "deadBranch": "add(a,b,acc,K) 的 if(acc&&fuse) 從未命中；accS 實來自 hi&&fuse 與 root 環"
+    }
+  },
+  "fourDevices": [
+    "共享根環 root（主體自己的頂點，極角排序）",
+    "亮青通道 accS：融合環＋口部末兩圈＋root 節點打點",
+    "暗虛線錨定 guide 42 條：root → 主體非洞點",
+    "fuse ON/OFF：提亮 ↔ 回落按深度／熱力桶分桶"
+  ],
+  "bridge": "離散根環 ↔ 連續參數（弧長 ringAt）",
+  "deadBranch": "軍持 add() 的 acc 分支是死分支（addAccTrue=0），如實登記不替原稿修、不複製",
+  "finding": "軍持「融合壺嘴」不是布爾運算而是通道歸屬協議；本器沒有主體自己的 root 節點（跨部件邊=0），可遷通道協議、不可遷共享主體頂點",
+  "paradigms": [
+    "粘接／識別：索引等價配對",
+    "嵌入／貼合：本器跨部件邊=0、無共享索引",
+    "共享根環放樣：s=0 落在 rootAt(a) 連續插值橋"
+  ],
+  "tools": [
+    "交界處顯式化為可觀測根環",
+    "參數化對齊",
+    "權重放樣 w=s^.8＋非均勻 svals",
+    "曲率熱力 kAxial＋20 桶＋KHIGH 分位",
+    "密度→圓極限 20→640",
+    "嘴位基準 rootC/TIPC/NRH/NTH 分欄",
+    "幾何只在密度變化重建、旋轉只投影"
+  ],
+  "own": {
+    "root_nodes": 40,
+    "root_edges": 40,
+    "closed": true,
+    "idx_guide": 0,
+    "ang_span": 5.019,
+    "ang_monotone": false,
+    "rad_cv": 1.4853,
+    "param": "弧長（非極角）",
+    "bridge_max": 0.065,
+    "bridge_on_lt": 10,
+    "chi": 4,
+    "cross_part_edges": 0,
+    "boundary_edges": 540,
+    "loops": 24,
+    "LIN": 2276,
+    "E": 25686
+  },
+  "observables": [
+    "真實網格索引圖 V/F/E/LIN/χ/跨部件邊",
+    "part4 根環 40/40 閉合＋弧長參數＋idxGuide=0",
+    "融合通道三源實算（根環/末段環/節點打點）與 fuse OFF 回落",
+    "插值橋離散↔連續偏差、s=0 殘差 0、軍持 rootAt 對照",
+    "guide 暗虛線錨定（非拓撲邊演示層）",
+    "軍持死分支如實登記（addAccTrue=0、1280/18/9/42）",
+    "密度 kmap 查表、曲率預算一次、20 桶",
+    "三範式＋七算具＋四裝置＋軍持讀數互證",
+    "誠實錨／禁引"
+  ],
+  "page": "fuse-protocol/index.html",
+  "page_in_bundle": false,
+  "own_geometry_untouched": true,
+  "TRI_LIN_untouched": true,
+  "loft_is_demo_layer": true,
+  "mode_CN": "fuseAudit 把 UI 當前的 FUSE 態當成 ON 態，證偽器第三點擊關掉按鈕後 ON 實為 OFF、觀測③假紅 ⇒ 審計強制先置 FUSE=true 測 ON、再置 false 測 OFF、最後還原（測兩態歸屬而非讀 UI 態）；改尺子不改判據、不放寬",
+  "mode_CO": "口徑分欄注入器改 TEST.param，但頁內 TEST 未帶 own/param ⇒ 注入打空仍全綠 ⇒ 補 own 讀數進頁並在觀測②實核 param===\"弧長（非極角）\" 且根環 40；改尺子不改判據、不放寬",
+  "mode_CP": "640×40 放樣軸向線全畫在細流上疊成左上實心楔形，且 stat 面板壓在壺身上 ⇒ 學軍持 uniq 抽樣（baseN/tailN 依密度抽截面環，gNB 與曲率預算不減）、線改暗細 .5/.8、面板移到左上避開繪製讀數框；只改表現層不改判據",
+  "mode_CQ": "弧長參數下根環極角不單調，放樣線族從根環到口部大幅扭轉交叉、640 條疊成實心扇形（遷移的視覺代價，如實登記不掩飾）⇒ 角度軸加 VSTEP 抽稀，曲率預算／gNB／判據仍 640 全算，只改視覺線族；不改幾何與判據",
+  "S7": {
+    "migrated": "第十七次",
+    "directive": "44→45",
+    "note": "8 插件 hash／seal／主倉與本器寫死讀數同步；不刪、不放寬"
+  },
+  "A": "81→85",
+  "J": "62/63→65/66",
+  "falsifier": "13/13",
+  "checks": [
+    {
+      "name": "融合通道造假：OFF 仍提亮",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "插值橋造假：s=0 不落根環",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "死分支偽造為命中",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "軍持 ON 讀數造假（1280→0）",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "root 非主體頂點冒充",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "guide 錨定造假（42→1）",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "口徑分欄冒充極角",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "曲率 kmap 查表冒充重算",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "真實網格計數注入",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "四裝置缺一",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "自證滿意／刪恆紅錨",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "引三份資料原句",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "誠實綠放行（正常檔）",
+      "blocked": true,
+      "pass_": [
+        9,
+        9,
+        9
+      ],
+      "ok": [
+        true,
+        true,
+        true
+      ],
+      "err": null
+    }
+  ],
+  "node_check": 0,
+  "hash": "517b64228ae2"
+}

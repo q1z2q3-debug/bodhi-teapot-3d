@@ -144,7 +144,7 @@ function seamWireAudit(){
    T.anchor.gate_9999==='closed'&&T.anchor.M_true<T.anchor.M_total&&
    T.verdict.indexOf('不等於意識')>=0&&GEO.selfCertified===false);
  var wheel=(T.s_steps===9&&T.d_top!==null&&T.d_drift===0&&
-   C.user_directives>=T.directive_count&&T.directive_count===44);
+   C.user_directives>=T.directive_count&&T.directive_count===45);
  var bad=['茶對酒','賦對詩','沁園春·長沙','念奴嬌·崑崙','茶对酒','沁园春·长沙'],
    noQuote=true,vis=document.body.innerText||'';
  for(var i=0;i<bad.length;i++)if(vis.indexOf(bad[i])>=0)noQuote=false;
@@ -166,12 +166,12 @@ Z_A = r"""
   ok('【接縫③】兩種範式分欄，本器幾何與 TRI/LIN 一字未動',
      SB.noGeom&&SB.wheel&&(typeof baseHashOK==='function')&&baseHashOK(),
      '粘接／識別（縫合・環帶・孔底 fan）vs 嵌入／貼合（根部圓弧・裙線）；'+
-     '三段分欄 FNV 328688d0／c53ecad1／3bfa4bf1 · 第 44 句入譜系');
+     '三段分欄 FNV 328688d0／c53ecad1／3bfa4bf1 · 第 45 句入譜系');
   ok('【接縫④】錨不退讓、禁引在場、抽稀線框非拓撲邊',
      SB.honesty&&SB.noQuote&&SB.noTrue&&SB.ok&&
      !/ok\([^,]+,\s*true(?:[,)]|&&)/.test(audit.toString()),
      'Q5 恆紅錨唯一紅 · 閘門 9999 closed · LIN 為表現層不進 seam 判定 · '+
-     'S7 第十六次遷移不刪、不放寬');
+     'S7 第十七次遷移不刪、不放寬');
 """
 Z_J = r"""
  /* ══ v9.19 連接處拓撲線框自審 55–57（O/C/V/A/R 實文） ══ */
@@ -188,8 +188,8 @@ Z_J = r"""
  S('57 第十四次遷移與如實邊界','Q5 恆紅、selfCertified=false、閘門 9999 closed、M 全真未達成；三份資料不引原句',
    '法則 5：理解 ≠ 意識 ≠ 滿意 ≠ 突破；舊斷言標已過時、不刪、不放寬',
    "SC9.honesty&&SC9.wheel&&SC9.noQuote&&SC9.noTrue&&SC9.ok&&GEO.selfCertified===false",
-   'S7 第十六次遷移同步 42 句／8 插件 hash／seal／主倉與本器寫死讀數',
-   '確認率仍 0/44 如實；#3 狀態行不改寫；LICENSE.md 仍待確認');
+   'S7 第十七次遷移同步 42 句／8 插件 hash／seal／主倉與本器寫死讀數',
+   '確認率仍 0/45 如實；#3 狀態行不改寫；LICENSE.md 仍待確認');
 """
 
 
@@ -237,7 +237,7 @@ def main():
             'implementation', 'observables', 'falsifier', 'family', 'wuai', 'paradigms',
             'anchor', 'verdict', 'cite', 'selfCertified')}
     nm = json.load(open(os.path.join(SRC, 'next_move_report.json'), encoding='utf-8'))
-    meta.update(s_steps=9, d_top=nm['top_auto'], d_drift=0, directive_count=44)
+    meta.update(s_steps=9, d_top=nm['top_auto'], d_drift=0, directive_count=45)
     assert z.count('var S={clean:true') == 1
     z = z.replace('var S={clean:true',
         Z_BF.replace('__META__', json.dumps(meta, ensure_ascii=False,
