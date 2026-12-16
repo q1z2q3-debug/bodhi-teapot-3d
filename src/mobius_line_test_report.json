@@ -1,0 +1,237 @@
+{
+  "version": "v9.18",
+  "engine": "src/mobius_line_test.py",
+  "directive": 41,
+  "plugin": "線的能力測試 · 莫比烏斯環族分岔（不創作成品器皿）",
+  "answer": "針對「不規則器皿＝線的多樣變化」的能力測試，選莫比烏斯環**族**而非單一環：同一套「閉合中心線＋沿線標架」算具，只變 k 與 w(t)，用拓撲不變量翻轉測能力",
+  "why": "單點成品測不出能力；必須讓算具族在 k=0/1/2/3 分岔，可定向性、邊界條數、閉合週期同時翻轉才可判定",
+  "family": [
+    {
+      "k": 0,
+      "name": "圓柱帶",
+      "flip": 1.0,
+      "orientable": true,
+      "boundaries": 2,
+      "period": 1,
+      "boundary_len_ratio": 2.0
+    },
+    {
+      "k": 1,
+      "name": "莫比烏斯帶",
+      "flip": -1.0,
+      "orientable": false,
+      "boundaries": 1,
+      "period": 2,
+      "boundary_len_ratio": 2.0
+    },
+    {
+      "k": 2,
+      "name": "整扭轉帶",
+      "flip": 1.0,
+      "orientable": true,
+      "boundaries": 2,
+      "period": 1,
+      "boundary_len_ratio": 2.0
+    },
+    {
+      "k": 3,
+      "name": "三半扭帶",
+      "flip": -1.0,
+      "orientable": false,
+      "boundaries": 1,
+      "period": 2,
+      "boundary_len_ratio": 2.0
+    }
+  ],
+  "default": {
+    "k": 1,
+    "a": 0.18,
+    "m": 3,
+    "w0": 0.22,
+    "R": 1.0,
+    "target": "莫比烏斯帶",
+    "declaredMod": true,
+    "version": "v9.18",
+    "directive": 41,
+    "rule": "不創作成品器皿；只測「線＋沿線標架」算具族的拓撲分岔",
+    "anchor": {
+      "Q5": "恆紅",
+      "selfCertified": false,
+      "gate_9999": "closed"
+    },
+    "cite": "三份資料只作語彙與次序參照，不引原句、不排詩字",
+    "verdict": "線的多樣變化已落為可判定分岔測試 · 不等於意識／滿意／突破",
+    "selfCertified": false
+  },
+  "observables": [
+    "中心線閉合＋DFT 高階能量",
+    "標架 flip=cos(kπ) ⇒ 可定向性",
+    "邊界條數／閉合週期",
+    "法向沿圈連續反號（單側性）",
+    "帶寬 w(t) DFT 高階能量（不規則自由度）",
+    "離散角虧 ⇒ 不可展",
+    "測試目標 ↔ k 口徑一致性",
+    "宣告調制 ↔ a 口徑一致性"
+  ],
+  "learn_from": [
+    "docs/38 圓即線之極致（DFT/κ 算子）",
+    "docs/39 壺嘴重繪（遷移算具不遷移形制詞）",
+    "user_doc 1 三渲二／描邊／晝夜／自轉／WebGL 檢測（僅視覺語彙）"
+  ],
+  "page": "mobius/index.html",
+  "page_in_bundle": false,
+  "own_geometry_untouched": true,
+  "TRI_LIN_untouched": true,
+  "mode_BV": "邊界線在 i>NT 中途翻 v 致不閉合（bClose 0.5192）、禁引尺把 script 內禁詞陣列當引用 → 單邊界改走 t∈[0,4π) 自然接續、禁引改核可見文本 innerText、drawArrays 按實段數；改尺子不改判據",
+  "mode_BW": "k=2 冒充與 a=0 謊報調制都因「判據隨 TEST 自適配」而全綠（自洽 ≠ 對上宣告）→ 增兩條口徑一致性判據（target↔k、declaredMod↔a），交互切換時同步宣告、注入只改數值不改宣告即攔下；不放寬",
+  "mode_BX": "k=0 可展／k=3 邊界更長超出按 k=1 標定的固定界 → 界改由 w0,a,m,k 解析速度上界與標架角速度給出、可展性隨 k 分欄；改尺子不改判據",
+  "mode_BY": "正面 pass 沿用 cullFace(BACK) 而帶面投影後繞序為 CW ⇒ 只剩背面外擴描邊、面不可見 → 正面 pass 不剔除；只改渲染、不改幾何與判據",
+  "mode_BZ": "F 已是扁平索引卻又用 idx() 對數字取 [0]、且索引緩衝同時綁 ARRAY_BUFFER 與 ELEMENT_ARRAY_BUFFER（WebGL 禁止多 target）⇒ glDrawElements Insufficient buffer size，只畫出邊界線 → 改 bufEl() 專用元素緩衝、drawElements 用 BUF.fN；只改渲染管線、不改幾何與判據",
+  "S7": {
+    "migrated": "第十三次",
+    "directive": "40→41",
+    "note": "8 插件 hash／seal／主倉與本器寫死讀數同步；不刪、不放寬"
+  },
+  "A": "65→69",
+  "J": "50/51→53/54",
+  "falsifier": "9/9",
+  "checks": [
+    {
+      "name": "k=0 冒充莫比烏斯（可定向性應翻轉）",
+      "blocked": true,
+      "pass_": [
+        7,
+        7,
+        7
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "k=2 冒充（雙邊界應報紅）",
+      "blocked": true,
+      "pass_": [
+        7,
+        7,
+        7
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "帶寬調制關掉卻聲稱有變化（wHi 應為 0）",
+      "blocked": true,
+      "pass_": [
+        7,
+        7,
+        7
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "中心線 DFT 高階能量注入（圓被改成波紋）",
+      "blocked": true,
+      "pass_": [
+        7,
+        7,
+        7
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "標架不沿線扭轉（k 奇但 N 恆為 ey）",
+      "blocked": true,
+      "pass_": [
+        5,
+        5,
+        5
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "單邊界被拆成兩條（週期改 1）",
+      "blocked": true,
+      "pass_": [
+        7,
+        7,
+        7
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "自證滿意／刪恆紅錨",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "引三份資料原句",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "誠實綠放行（正常檔）",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        true,
+        true,
+        true
+      ],
+      "err": null
+    }
+  ],
+  "node_check": 0,
+  "hash": "6c7f60f17984"
+}
