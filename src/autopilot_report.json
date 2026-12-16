@@ -14,7 +14,7 @@
   ],
   "steps_run": 9,
   "s0_input_clean": true,
-  "changelog_head": "v9.19",
+  "changelog_head": "v9.20",
   "s1_top": "#3 托碟三視幾何衝突（俯視近方、正/側扁長）",
   "s1_top_pr": "P4",
   "s1_no_auto": false,
@@ -65,7 +65,7 @@
     "D7"
   ],
   "shared_registry": "ruler_guard.py CRITERIA / next_move.py recommend",
-  "hash": "de3aace6ccbc",
+  "hash": "370d1d7ba68f",
   "s1_pool": [
     {
       "id": "#3",

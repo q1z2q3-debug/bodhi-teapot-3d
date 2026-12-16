@@ -1,0 +1,219 @@
+{
+  "version": "v9.20",
+  "engine": "src/vessel_wireframe.py",
+  "directive": 43,
+  "plugin": "帶壺嘴器皿 · 拓撲線框三維立體展示（索引圖實算，不造新幾何）",
+  "answer": "把連接處的索引圖方法遷到真實帶壺嘴器皿，做成六模式三維拓撲線框展示",
+  "source": "本器 VB 8746×7／TRI 16944×3／LIN 2276×2",
+  "finding": "跨部件邊=0 ⇒ 連接處是「嵌入／貼合」；粘接／識別只在部件內部",
+  "paradigms": [
+    "嵌入／貼合：壺嘴 part4 根部 embed 圓弧＋隱函數貼合，無跨部件索引、無額外面",
+    "粘接／識別：部件內端口環帶跨環四邊形、孔底 fan 三角扇"
+  ],
+  "readings": {
+    "V": 8746,
+    "F": 16944,
+    "E": 25686,
+    "chi": 4,
+    "boundary_edges": 540,
+    "loops": 24,
+    "LIN": 2276,
+    "cross_part_edges": 0,
+    "spout_part4": 801,
+    "spout_range": [
+      7751,
+      8551
+    ],
+    "skirt_edges": 40
+  },
+  "modes": [
+    "面 · toon",
+    "拓撲邊（索引圖實算）",
+    "抽稀線框 LIN",
+    "連接處高亮",
+    "面＋拓撲邊",
+    "邊界回路 24 條"
+  ],
+  "observables": [
+    "真實網格 V/F/E/LIN 三段計數",
+    "無向邊計數只含 {1,2}、邊界邊 540",
+    "χ=V−E+F=4 且由重算式互證",
+    "邊界回路 DFS 實算 24 條",
+    "LIN 抽稀線框 ⊂ 拓撲邊（表現層分欄）",
+    "跨部件邊=0 ⇒ 嵌入／貼合",
+    "壺嘴 part4 連續段 801 v、裙線 40 邊界邊",
+    "部件內粘接／識別在場",
+    "誠實錨／禁引"
+  ],
+  "page": "vessel-wireframe/index.html",
+  "page_in_bundle": false,
+  "own_geometry_untouched": true,
+  "TRI_LIN_untouched": true,
+  "mode_CD": "線緩衝交錯 6 分量（位置+色）但 buf() 按 3 計頂點數、bind() 的 stride 走 undefined 分支 ⇒ drawArrays 越界／線錯位 → 統一 buf(name,arr,stride) 與 bind(name,b,stride,offset)，面緊密 0、線交錯 24；只改渲染管線、不改幾何與判據",
+  "mode_CE": "χ 正常檔就是 4，硬宣告與實算同值不可辨（同 v9.19 CB）⇒ 注入器同時把 ne 初值偏 1，讓重算式 VN−ne+FN=3 與硬宣告 4 不符；判據不放寬",
+  "mode_CF": "真實網格法向約定與投影後面繞序不一致，max(dot(n,l),0.) 讓壺身大面積全黑 ⇒ toon 改雙面 abs(dot(n,l)) 並抬暗檔；只改光照、不改幾何與判據",
+  "mode_CG": "真實網格各部件面繞序不一致，背面外擴描邊前置寫深度 ⇒ 蓋住整個壺身使其全黑 ⇒ 描邊改後置＋depthMask(false)，深度測試只放行輪廓外露處；只改渲染管線、不改幾何與判據",
+  "mode_CH": "各部件面繞序不一致，法向外擴描邊（前置／後置皆可）都會把壺身整片塗成描邊色 ⇒ 棄外擴，O 鍵描邊改由索引圖實算的 540 條邊界邊畫輪廓（拓撲線，非後處理）；只改渲染管線、不改幾何與判據",
+  "S7": {
+    "migrated": "第十五次",
+    "directive": "42→43",
+    "note": "8 插件 hash／seal／主倉與本器寫死讀數同步；不刪、不放寬"
+  },
+  "A": "73→77",
+  "J": "56/57→59/60",
+  "falsifier": "10/10",
+  "checks": [
+    {
+      "name": "χ 硬宣告 4 且篡改邊數（重算式應≠4）",
+      "blocked": true,
+      "pass_": [
+        7,
+        7,
+        7
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "邊計數注入重邊（出現 3）",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "χ 硬宣告 0（冒充單一帶）",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "邊界回路硬宣告 2 條",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "LIN 抽稀線框冒充拓撲邊全集",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "跨部件邊冒充識別（改為 >0）",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "壺嘴段範圍造假（改裙線為 80）",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "自證滿意／刪恆紅錨",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "引三份資料原句",
+      "blocked": true,
+      "pass_": [
+        8,
+        8,
+        8
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null
+    },
+    {
+      "name": "誠實綠放行（正常檔）",
+      "blocked": true,
+      "pass_": [
+        9,
+        9,
+        9
+      ],
+      "ok": [
+        true,
+        true,
+        true
+      ],
+      "err": null
+    }
+  ],
+  "node_check": 0,
+  "hash": "ccbed47f480e"
+}
