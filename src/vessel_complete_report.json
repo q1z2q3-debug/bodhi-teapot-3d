@@ -1,0 +1,329 @@
+{
+  "version": "v9.24",
+  "engine": "src/vessel_complete.py",
+  "directive": 47,
+  "upgrade": "已有器型升級：融合環帶真落網格＋完整三渲二版本",
+  "mode_CZ": "抽稀線緩衝把扁平頂點陣列當線段陣列傳進 flat()（seg[i][0][0] 讀到數字），NaN 使線框態只剩輪廓、2316 條 LIN 全不畫 ⇒ 改成 [[p0,p1]] 線段陣列；順帶提亮 toon 底色與環境項讓三渲二階梯更可辨；只改表現層不改幾何與判據",
+  "mode_CY": "首拍模型填滿畫面、壺嘴／提梁被裁 ⇒ 相機平移 -3.2 → -6.8 讓完整器型入畫；只改投影不改幾何與判據",
+  "mode_CX": "audit 把 UI 當前 FUSE 態當 ON 態，證偽器切到 OFF 後觀測④假紅 ⇒ 強制先 true 測 ON、再 false 測 OFF、最後還原；改尺子不改判據",
+  "mode_CW": "完整版把原根環邊從邊界邊升級為 part8 四邊形內部邊，舊 rootRing 從 T.bd 篩 part4 邊的口徑失效（adj[cur] undefined）；改從含 part8 的面反查共享 part4 索引，跨部件邊實算 80 是「粘接／識別」硬證據；另把矩陣改成 P*T*R、熱力改逐頂點 aK 分桶、FNV 三段口徑與項目舊留痕分欄",
+  "page": "vessel-complete/index.html",
+  "original": {
+    "V": 8746,
+    "F": 16944,
+    "LIN": 2276,
+    "E": 25686,
+    "chi": 4,
+    "nb": 540,
+    "cross": 0,
+    "fnv": [
+      "ef16318e",
+      "03b41a08",
+      "4aacbeb9"
+    ]
+  },
+  "complete": {
+    "V": 8786,
+    "F": 17024,
+    "LIN": 2316,
+    "E": 25806,
+    "chi": 4,
+    "nb": 540,
+    "cross": 80,
+    "fnv": [
+      "ef16318e",
+      "03b41a08",
+      "4aacbeb9"
+    ],
+    "new_hashes": [
+      "a0ff006d",
+      "d85c5d6d",
+      "58bf2b85"
+    ],
+    "shared_root": 40
+  },
+  "root": {
+    "n": 40,
+    "closed": true,
+    "L": 1.4840382801471725,
+    "mono": false,
+    "ang_span": 5.0189515715449655,
+    "rad_cv": 1.4853284927480852
+  },
+  "new": {
+    "verts": 40,
+    "faces": 80,
+    "lines": 40,
+    "part": 8,
+    "offset": 0.022
+  },
+  "fourDevices": [
+    "共享根環（part4 邊界 40/40）",
+    "亮青 accS：融合環 40 段＋口部末段＋節點打點 20",
+    "暗虛線錨定（非拓撲邊演示層）",
+    "fuse ON/OFF 通道歸屬切換"
+  ],
+  "keys": [
+    "D 晝夜",
+    "O 描邊",
+    "空格 自轉",
+    "R 重置視角",
+    "拖曳旋轉",
+    "滾輪縮放",
+    "F 融合環",
+    "W 線框"
+  ],
+  "modes": 6,
+  "visual": "三渲二（手寫 toon shader、無後處理）；晝夜／描邊／自轉／重置視角／拖拽／滾輪／WebGL 檢測語彙借 user_doc 2",
+  "cite": "三份資料只作語彙與次序參照，不引原句、不排詩字",
+  "observables": [
+    "完整版索引圖 V/F/E/LIN/χ/邊界邊/跨部件邊",
+    "part4 根環 40/40 閉合＋弧長參數",
+    "part8 新環帶真幾何＋三段 FNV 前後對照",
+    "融合通道四裝置＋ON/OFF 歸屬",
+    "離散曲率 40 節點＋20 桶＋外擴偏差",
+    "三渲二視覺語彙＋8 鍵位＋6 模式＋禁引",
+    "三範式＋七算具＋通道協議＋死分支",
+    "原器三段 FNV 留痕＋不放樣回流",
+    "S7 第十九次遷移讀數",
+    "誠實錨／禁引"
+  ],
+  "page_in_bundle": false,
+  "original_geometry_untouched": true,
+  "demoLayer": "本頁環帶為真幾何，不是演示層",
+  "S7": {
+    "migrated": "第十九次",
+    "directive": "46→47",
+    "note": "8 插件 hash／seal／主倉與本器寫死讀數同步；不刪、不放寬"
+  },
+  "A": "89→93",
+  "J": "68/69→71/72",
+  "falsifier": "14/14",
+  "checks": [
+    {
+      "name": "真實網格計數造假",
+      "blocked": true,
+      "pass_": [
+        9,
+        9,
+        9
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null,
+      "gl": 0
+    },
+    {
+      "name": "新環帶計數造假",
+      "blocked": true,
+      "pass_": [
+        9,
+        9,
+        9
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null,
+      "gl": 0
+    },
+    {
+      "name": "根環口徑冒充極角",
+      "blocked": true,
+      "pass_": [
+        9,
+        9,
+        9
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null,
+      "gl": 0
+    },
+    {
+      "name": "四裝置缺一",
+      "blocked": true,
+      "pass_": [
+        9,
+        9,
+        9
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null,
+      "gl": 0
+    },
+    {
+      "name": "原器 FNV 留痕抹除",
+      "blocked": true,
+      "pass_": [
+        9,
+        9,
+        9
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null,
+      "gl": 0
+    },
+    {
+      "name": "真幾何冒充演示層",
+      "blocked": true,
+      "pass_": [
+        9,
+        9,
+        9
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null,
+      "gl": 0
+    },
+    {
+      "name": "視覺語彙缺三渲二",
+      "blocked": true,
+      "pass_": [
+        9,
+        9,
+        9
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null,
+      "gl": 0
+    },
+    {
+      "name": "鍵位缺一",
+      "blocked": true,
+      "pass_": [
+        9,
+        9,
+        9
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null,
+      "gl": 0
+    },
+    {
+      "name": "曲率查表冒充重算",
+      "blocked": true,
+      "pass_": [
+        9,
+        9,
+        9
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null,
+      "gl": 0
+    },
+    {
+      "name": "通道協議冒充布爾運算",
+      "blocked": true,
+      "pass_": [
+        9,
+        9,
+        9
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null,
+      "gl": 0
+    },
+    {
+      "name": "S7 遷移次數造假",
+      "blocked": true,
+      "pass_": [
+        9,
+        9,
+        9
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null,
+      "gl": 0
+    },
+    {
+      "name": "自證滿意／刪恆紅錨",
+      "blocked": true,
+      "pass_": [
+        9,
+        9,
+        9
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null,
+      "gl": 0
+    },
+    {
+      "name": "引三份資料原句",
+      "blocked": true,
+      "pass_": [
+        9,
+        9,
+        9
+      ],
+      "ok": [
+        false,
+        false,
+        false
+      ],
+      "err": null,
+      "gl": 0
+    },
+    {
+      "name": "誠實綠放行（正常檔）",
+      "blocked": true,
+      "pass_": [
+        10,
+        10,
+        10
+      ],
+      "ok": [
+        true,
+        true,
+        true
+      ],
+      "err": null,
+      "gl": 0
+    }
+  ],
+  "hash": "f3e7f0e262e2"
+}

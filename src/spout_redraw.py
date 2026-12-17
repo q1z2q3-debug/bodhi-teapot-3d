@@ -338,7 +338,7 @@ A_ADD = r"""
      RD.segments.spout.hash!==RD.segments.legacyHash&&
      !/ok\([^,]+,\s*true(?:[,)]|&&)/.test(audit.toString()),
      '前 '+RD.segments.pre.b+' v／壺嘴 801 v／托碟 194 v 三段分欄 · '+
-     'S7 第十七次遷移舊 FNV 留痕不刪 · Q5 恆紅錨唯一紅 · 閘門 9999 closed');
+     'S7 第十九次遷移舊 FNV 留痕不刪 · Q5 恆紅錨唯一紅 · 閘門 9999 closed');
 """
 
 J_ADD = r"""
@@ -357,7 +357,7 @@ J_ADD = r"""
    '法則 4：改尺子不改判據、舊斷言標已過時、不刪、不放寬；新尺三段分欄更嚴',
    "RC8.computed&&RC8.noGeom&&RC8.honesty&&RC8.ok&&GEO.selfCertified===false",
    'baseHashOK()＝前 7751 v／壺嘴 801 v／托碟 194 v 三段 FNV；8 插件 hash／seal／40 句同步',
-   '確認率仍 0/45 如實；#3 狀態行不改寫；LICENSE.md 仍待確認');
+   '確認率仍 0/46 如實；#3 狀態行不改寫；LICENSE.md 仍待確認');
 """
 
 
@@ -446,7 +446,7 @@ def main():
      ("CL.directive_count===39&&CL.version==='v9.16'",
       "CL.version==='v9.16'&&LOC.cognition.user_directives>=CL.directive_count"),
      ("M.d_drift===0&&M.directive_count===39", "M.d_drift===0&&M.directive_count>=39"),
-     ("C.user_directives===39", "C.user_directives===45"),
+     ("C.user_directives===39", "C.user_directives===47"),
     ]
     for idx, (a, b) in enumerate(MIG):
         c = s.count(a)

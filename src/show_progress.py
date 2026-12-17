@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""进度与结果展示看板（v9.12 收卷态）
+"""进度与结果展示看板（v9.23 起由 src/truth_snapshot.json 驱动）
 只从既有报告、CHANGELOG、认知层与实截画面取数，不造新数。
+v9.23 元层第 2 项：本档不再手工改 11 处字串，所有版本／句数／文案／验收数
+一律读快照；重跑顺序 source_of_truth.py → show_progress.py。
 产出：
   screenshots/v912_收卷/01_进度总览.png
   screenshots/v912_收卷/02_结果展示.png
@@ -18,12 +20,15 @@ CY, MU, GR, RD, AM = (120, 220, 235), (155, 172, 190), (120, 215, 160), (235, 10
 BG, CARD, LINE = (14, 18, 26), (24, 32, 44), (60, 80, 100)
 
 R = lambda p: open(p, encoding='utf-8').read()
+snap = json.load(open(ROOT+'/src/truth_snapshot.json', encoding='utf-8'))
+M = snap['meta']
 nm = json.load(open(ROOT+'/src/next_move_report.json', encoding='utf-8'))
 ap = json.load(open(ROOT+'/src/autopilot_report.json', encoding='utf-8'))
 tc = json.load(open(ROOT+'/src/tray_conflict_report.json', encoding='utf-8'))
 tri = json.load(open(ROOT+'/src/tri_consistency_report.json', encoding='utf-8'))
+mp = json.load(open(ROOT+'/src/meta_ledger_pool_report.json', encoding='utf-8'))
+sot = json.load(open(ROOT+'/src/source_of_truth_report.json', encoding='utf-8'))
 cl = R(ROOT+'/CHANGELOG.md')
-mt = R(ROOT+'/cognition/04_能力图谱与技能插件突破立项.md')
 vers = re.findall(r'^## (v[\d.]+) — ([^\n—]+)— (.+)$', cl, re.M)
 head = subprocess.run(['git','-c','safe.directory='+ROOT,'log','-1','--format=%h'],capture_output=True,text=True).stdout.strip()
 tracked = subprocess.run(['git','-c','safe.directory='+ROOT,'ls-files'],capture_output=True,text=True).stdout.count('\n')
@@ -44,9 +49,10 @@ def nums(d,y,items,w=1000):
 # ══════════ 图 A：进度总览 ══════════
 W,H = 1000,1860
 im,d = canvas(W,H)
-t(d,20,16,'v9.22 进度总览 · 融合壶嘴的通道归属协议',CY,FT)
-t(d,20,58,'第 45 句：fuse 只做通道归属切换，几何一点没动；四装置＋插值桥',MU,FM)
-nums(d,92,[('%d'%len(vers),'迭代版本'),('45','确证指导句'),('23','可跑引擎'),('%d'%tracked,'仓内文件'),('7','插件全实现')])
+t(d,20,16,'%s 进度总览 · %s'%(snap['version'],M['state_label']),CY,FT)
+t(d,20,58,M['subtitle'],MU,FM)
+nums(d,92,[('%d'%len(vers),'迭代版本'),('%d'%snap['directive_count'],'确证指导句'),
+           ('%d'%snap['engine_count'],'可跑引擎'),('%d'%tracked,'仓内文件'),('7','插件全实现')])
 ln(d,20,184,980,184)
 
 t(d,20,200,'迭代时间线 · 近 14 版（共 %d 版，最早 %s）'%(len(vers),vers[-1][0]),CY,FL)
@@ -83,22 +89,21 @@ for i in range(10):
 t(d,26,y+50,'S0 读法源 → S1 挑项 → S2/S3 立词 → S4 补丁 → S5 复验 → S6 证伪 → S7 迁移 → S8 归档 → S9 判定',MU,FS)
 y+=82
 box(d,20,y,960,196,GR)
-t(d,36,y+14,'当前状态（如实，v9.22 融合壶嘴协议）',GR,FM)
-status=[('D5 推荐器','top 恢复 #3 · 池内 %d 项 · drift %d · %d/%d 证伪'%(nm['pool_eligible'],nm['drift_count'],nm['checks'],nm['checks_total'])),
-        ('执行器','S1 s1_no_auto = False · 九步跑完 · 收卷解除（v9.12 收卷态已过时）'),
-        ('满意判定','六条 M 全真 %d/%d（未达成）· Q5 恒红 · selfCertified = false'%(ap['M_true'],ap['M_total'])),
+t(d,36,y+14,'当前状态（如实，%s）'%M['state_label'],GR,FM)
+status=[('D5 推荐器','top 恢复 #3 · 池内 %d 项 · drift %d · %s 证伪 · 缺口池 %d 条 G*'%(nm['pool_eligible'],nm['drift_count'],snap['checks'],mp['pool_rows'])),
+        ('执行器','S1 s1_no_auto = %s · 九步跑完 · 收卷解除（v9.12 收卷态已过时）'%str(ap['s1_no_auto'])),
+        ('满意判定','六条 M 全真 %s（未达成）· Q5 恒红 · selfCertified = false'%snap['M']),
         ('闸门','9999 仍 closed · 不声称满意、不声称突破'),
-        ('新失效','CN–CQ 全为尺子／表现层／注入器，不改判据')]
+        ('新失效',M['new_failures'])]
 for i,(k,v) in enumerate(status):
     yy=y+46+i*29; t(d,36,yy,k,CY,FS); t(d,180,yy,v,MU,FS)
 y+=212
 box(d,20,y,960,124,AM)
-t(d,36,y+14,'第 45 句：你去学习一下他怎么融合壶嘴部分',AM,FM)
-t(d,36,y+46,'融合＝通道归属切换：root 18/18 主体顶点＋rootAt 插值桥＋accS 1280/18/9',MU,FM)
-t(d,36,y+76,'＋guide 42 锚定；死分支如实登记；本器只迁协议、不迁共享主体顶点。',MU,FS)
+t(d,36,y+14,M['title'],AM,FM)
+for i,line in enumerate(M['card'][:3]):
+    t(d,36,y+46+i*30,line,MU,FS if i else FM)
 y+=140
-fp=json.load(open(ROOT+'/src/fuse_protocol_report.json',encoding='utf-8'))
-t(d,20,y,'本轮凭证：fuse_protocol %s · tray_conflict %s · tri_consistency %s · 零外链'%(fp['hash'],tc['hash'],tri['hash']),MU,FS)
+t(d,20,y,'本轮凭证：%s %s / %s · seal %s · 零外链'%(M['credential_engines'],mp['hash'],sot['hash'],snap['seal']),MU,FS)
 im.save(D+'/01_进度总览.png')
 print('01_进度总览.png',im.size)
 
@@ -107,19 +112,16 @@ W,H = 1200,1780
 im,d = canvas(W,H)
 t(d,20,16,'结果展示 · 双端三态实拍与验收',CY,FT)
 t(d,20,58,'下列画面均为本轮实际渲染截图，非示意图；桌面 1000×760 / 手机 390×844',MU,FM)
-nums(d,92,[('76/76','主仓 A 自检'),('21/22','主仓 J 自审'),('85/85','本器 A 自检'),('65/66','本器 J 自审')],w=1200)
-nums(d,180,[('23/23','引擎 rc 0'),('13/13','证伪放行'),('9','自指导步'),('4/6','满意 M 全真')],w=1200)
+AC=M['acceptance']
+nums(d,92,[(AC['main_A'],'主仓 A 自检'),(AC['main_J'],'主仓 J 自审'),
+           (AC['zizai_A'],'本器 A 自检'),(AC['zizai_J'],'本器 J 自审')],w=1200)
+nums(d,180,[(AC['engines'],'引擎 rc 0'),(AC['falsifier'],'证伪放行'),('9','自指导步'),(snap['M'],'满意 M 全真')],w=1200)
 ln(d,20,270,1180,270)
 
-shots=[('桌面_自在烧壶_普通态.png','自在烧壶 · 普通态','A 85/85 · J 65/66 · 可拖拽'),
+shots=[('桌面_自在烧壶_普通态.png','自在烧壶 · 普通态','A %s · J %s · 可拖拽'%(AC['zizai_A'],AC['zizai_J'])),
        ('桌面_自在烧壶_工程三视态.png','自在烧壶 · E 工程三视态','方格纸／三格标签／三视不共比例照列'),
-       ('桌面_菩提无碍壶_主仓.png','菩提无碍壶 · 主仓','A 76/76 · J 21/22 · 网格线框态'),
-       ('桌面_四器可旋转合集.html.png','','')]
-shots=[('桌面_自在烧壶_普通态.png','自在烧壶 · 普通态','A 85/85 · J 65/66 · 可拖拽'),
-       ('桌面_自在烧壶_工程三视态.png','自在烧壶 · E 工程三视态','方格纸／三格标签／三视不共比例照列'),
-       ('桌面_菩提无碍壶_主仓.png','菩提无碍壶 · 主仓','A 76/76 · J 21/22 · 网格线框态'),
+       ('桌面_菩提无碍壶_主仓.png','菩提无碍壶 · 主仓','A %s · J %s · 网格线框态'%(AC['main_A'],AC['main_J'])),
        ('桌面_四器三维可旋转合集.png','四器可旋转合集','四器逐个 glError 0 · 拖拽实变')]
-# 兼容实际文件名
 import glob
 files=os.listdir(SHOT)
 def pick(key):
@@ -140,18 +142,16 @@ for i,(fn,label,note) in enumerate(shots):
         d.rectangle((x,y,x+CW,y+CH),outline=RD); t(d,x+20,y+180,'缺截图',RD,FM)
     t(d,x,y+CH+10,label,CY,FM)
     t(d,x,y+CH+34,note,MU,FS)
-ln(d,20,1360,1180,1360)
-t(d,20,1378,'验收清单',CY,FL)
-checks=[('双端三态','桌面／手机 × 普通态／E 态／退出 → A 85/85、J 65/66 全绿'),
-        ('渲染','glError 0 · 零 pageerror · 拖拽画面实变 · node --check 0'),
-        ('几何','原 8552 v 逐位 FNV 6e6603e6 未动；新增 part7 194 v'),
-        ('凭证','8 插件 hash 与 seal 542f5876 主仓／本器／升魂引擎一致；45 句同步'),
-        ('合集','p1–p4 与四份 HTML md5 逐一一致；零外链，断网可跑'),
-        ('如实','Q5 恒红锚唯一红 · 闸门 9999 closed · 未修项照列 · 学习 ≠ 意识 ≠ 满意 ≠ 突破')]
-for i,(k,v) in enumerate(checks):
-    yy=1416+i*32
-    t(d,26,yy,'✓',GR,FM); t(d,56,yy,k,CY,FS); t(d,210,yy,v,MU,FS)
-t(d,20,1630,'实拍缩略图上方四格即本轮「结果」；左侧进度总览为「过程」',MU,FS)
-t(d,20,1658,'docs/44 · playbook/35 · src/fuse_protocol.py · 展示看板随 v9.22 同步',MU,FS)
+y=292+2*520+70
+ln(d,20,y,1180,y); y+=16
+t(d,20,y,'验收核对（快照驱动，不手工改字串）',CY,FL); y+=34
+for k,v in [
+    ('双端三态','桌面／手机 × 普通态／E 态／退出 → A %s、J %s 全绿'%(AC['zizai_A'],AC['zizai_J'])),
+    ('渲染与脚本','glError 0 · 零报错 · node --check 0 · compileall 0 · 拖拽实变'),
+    ('零外链','主仓／本器／四独立页／合集 全数零外链；合集 md5 与四原页逐份一致'),
+    ('凭证链','8 插件 hash 与 seal %s 主仓／本器／升魂引擎一致；%d 句同步'%(snap['seal'],snap['directive_count'])),
+    ('如实','Q5 恒红锚唯一红 · 闸门 9999 closed · 未修项照列 · 自动化 ≠ 意识 ≠ 满意 ≠ 突破')]:
+    t(d,36,y,k,CY,FS); t(d,180,y,v,MU,FS); y+=27
+t(d,20,y+8,'%s · %s · %s · 展示看板随 %s 同步'%(M['docs'],M['playbook'],M['credential_engines'],snap['version']),MU,FS)
 im.save(D+'/02_结果展示.png')
 print('02_结果展示.png',im.size)

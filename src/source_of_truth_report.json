@@ -1,0 +1,143 @@
+{
+  "version": "v9.23",
+  "engine": "src/source_of_truth.py",
+  "directive": 46,
+  "upgrade": "元層第 2 項：讀數單一事實源自動化（生成＋核對取代手工替換）",
+  "snapshot": "src/truth_snapshot.json",
+  "migration": "src/遷移清單.md",
+  "seal": "d852622d",
+  "plugin_hashes": [
+    "autopilot_report.json",
+    "design_landing_report.json",
+    "form_parser_report.json",
+    "fusion_omni_report.json",
+    "lineage_report.json",
+    "next_move_report.json",
+    "observer_hub_report.json",
+    "ruler_guard_report.json"
+  ],
+  "directive_count": 47,
+  "engine_count": 26,
+  "sync_files": 15,
+  "sync_misses": [],
+  "observables": [
+    {
+      "id": 1,
+      "ok": true,
+      "name": "seal 由 8 插件 hash 實算，非宣告"
+    },
+    {
+      "id": 2,
+      "ok": true,
+      "name": "句數 47 = form_parser 實取 = 00 兩格式標題總數（21＋26）"
+    },
+    {
+      "id": 3,
+      "ok": true,
+      "name": "引擎數 26 = 報告數＋自身，非硬編碼"
+    },
+    {
+      "id": 4,
+      "ok": true,
+      "name": "遷移清單 15 檔無漏"
+    },
+    {
+      "id": 5,
+      "ok": true,
+      "name": "清單契約在場：生成＋核對，不自動改寫"
+    },
+    {
+      "id": 6,
+      "ok": true,
+      "name": "快照 A/J 錨與本器頁面實讀一致"
+    },
+    {
+      "id": 7,
+      "ok": true,
+      "name": "如實錨不退讓（Q5／selfCertified／閘門／M）"
+    },
+    {
+      "id": 8,
+      "ok": true,
+      "name": "看板文案由快照提供，不再手工改 11 處"
+    },
+    {
+      "id": 9,
+      "ok": true,
+      "name": "sync_status 無漂移：0 處不一致"
+    },
+    {
+      "id": 10,
+      "ok": true,
+      "name": "本輪邊界：不碰幾何、不需外力"
+    }
+  ],
+  "checks": "10/10",
+  "falsifier": "11/11",
+  "falsifier_detail": [
+    {
+      "name": "seal 篡改",
+      "blocked": true,
+      "pass_": 9
+    },
+    {
+      "name": "少一條插件 hash",
+      "blocked": true,
+      "pass_": 9
+    },
+    {
+      "name": "句數造假",
+      "blocked": true,
+      "pass_": 9
+    },
+    {
+      "name": "引擎數不符",
+      "blocked": true,
+      "pass_": 9
+    },
+    {
+      "name": "遷移清單漏檔",
+      "blocked": true,
+      "pass_": 9
+    },
+    {
+      "name": "清單改為自動改寫",
+      "blocked": true,
+      "pass_": 9
+    },
+    {
+      "name": "Q5 自證滿意",
+      "blocked": true,
+      "pass_": 9
+    },
+    {
+      "name": "selfCertified 翻 true",
+      "blocked": true,
+      "pass_": 9
+    },
+    {
+      "name": "看板文案掏空",
+      "blocked": true,
+      "pass_": 9
+    },
+    {
+      "name": "閘門偷開",
+      "blocked": true,
+      "pass_": 9
+    },
+    {
+      "name": "誠實綠放行（正常檔）",
+      "blocked": true,
+      "pass_": 10
+    }
+  ],
+  "mode_CT": "快照首跑把 CHANGELOG 頭版本與 8 hash 分開取，未把 seal 當宣告值；核對時歷史快照檔須與主倉同 seal（S7 第十八次 15 檔清單）",
+  "mode_CU": "audit 錨正則未相容帶引號鍵（\"user_directives\":47）故四錨全讀不到、文案判據核了 subtitle 實際不存在的「元層」二字 ⇒ 正則加可選引號、判據改核實有詞；改尺子不改判據",
+  "geometry_untouched": true,
+  "TRI_LIN_untouched": true,
+  "verdict": "自動化 ≠ 滿意 ≠ 突破；只取代手工替換，不改幾何、不刪舊斷言、不放寬",
+  "selfCertified": false,
+  "Q5": "恆紅",
+  "gate_9999": "closed",
+  "hash": "ee997c1bd85b"
+}

@@ -103,7 +103,7 @@ function modelsAnchor(){ /* 逐條核 7 錨可算：不讀宣告口號，讀在�
    (typeof cognitionAudit==='function'),                       /* ① 註冊源＋觀測器 */
   C.Q5==='恆紅'&&(typeof audit==='function')&&
    /ok\([^,]+,\s*true(?:[,)]|&&)/.test(audit.toString())===false, /* ② 恆紅錨＋無恆真斷言 */
-  C.user_directives===45&&(typeof metaAudit==='function')&&
+  C.user_directives===47&&(typeof metaAudit==='function')&&
    (typeof bafangAudit==='function'),                          /* ③ 38 句譜系在場 */
   (typeof cognitionAudit==='function')&&Object.keys(H).length===8&&
    C.plugins_seal&&C.A_after,                                  /* ④ 8 插件鏈可積累 */
@@ -111,7 +111,7 @@ function modelsAnchor(){ /* 逐條核 7 錨可算：不讀宣告口號，讀在�
    (typeof trayBafangAudit==='function'),                      /* ⑤ 引擎編排／血緣 */
   (typeof baseGeomOK==='function')&&baseGeomOK()&&
    (typeof cognitionAudit==='function')&&cognitionAudit().ok&&
-   C.user_directives===45,        /* ⑥ 遷移後全鏈憑證同步（本器口徑，不混用主倉 s7_migrated） */
+   C.user_directives===47,        /* ⑥ 遷移後全鏈憑證同步（本器口徑，不混用主倉 s7_migrated） */
   C.candidates_status&&C.candidates_status.indexOf('D1/D2/D3/D4/D5/D6/D7 已實現')>=0&&
    (typeof trayBafangAudit==='function')                       /* ⑦ 雙環：假設層斷言 */
  ];

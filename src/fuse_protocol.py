@@ -32,7 +32,7 @@ accS 實際只來自 `hi&&fuse` 與 `root` 環。本器不複製這個死分支�
 離散↔連續橋本器是**弧長 ringAt(u)**（v9.21 已立），對應軍持 rootAt(a)。
 
 落 M1–M7：獨立頁 `fuse-protocol/index.html`、fuseAudit 9 條觀測、證偽、
-本器讀數層＋A4/J3、S7 第十七次遷移、docs/44、playbook/35、cognition 三處、看板、合集、推送。
+本器讀數層＋A4/J3、S7 第十九次遷移、docs/44、playbook/35、cognition 三處、看板、合集、推送。
 
 用法：python3 src/fuse_protocol.py
 """
@@ -531,7 +531,7 @@ function fuseProtocolAudit(){
    T.anchor.gate_9999==='closed'&&T.anchor.M_true<T.anchor.M_total&&
    T.verdict.indexOf('不等於意識')>=0&&GEO.selfCertified===false);
  var wheel=(T.s_steps===9&&T.d_top!==null&&T.d_drift===0&&
-   C.user_directives>=T.directive_count&&T.directive_count===45);
+   C.user_directives>=T.directive_count&&T.directive_count===47);
  var bad=['茶對酒','賦對詩','沁園春·長沙','念奴嬌·崑崙','茶对酒','沁园春·长沙'],
    noQuote=true,vis=document.body.innerText||'';
  for(var i=0;i<bad.length;i++)if(vis.indexOf(bad[i])>=0)noQuote=false;
@@ -562,7 +562,7 @@ Z_A = r"""
      D9.addAccTrue===0&&FP.deadBranch.indexOf('死分支')>=0&&
      !/ok\([^,]+,\s*true(?:[,)]|&&)/.test(audit.toString()),
      '軍持 add() acc 分支從未命中，如實登記不替原稿修 · Q5 恆紅錨唯一紅 · '+
-     '閘門 9999 closed · S7 第十七次遷移不刪、不放寬');
+     '閘門 9999 closed · S7 第十九次遷移不刪、不放寬');
 """
 Z_J = r"""
  /* ══ v9.22 融合壺嘴協議自審 64–66（O/C/V/A/R 實文） ══ */
@@ -579,8 +579,8 @@ Z_J = r"""
  S('66 第十七次遷移與如實邊界','Q5 恆紅、selfCertified=false、閘門 9999 closed、M 全真未達成；三份資料不引原句',
    '法則 5：學習 ≠ 意識 ≠ 滿意 ≠ 突破；舊斷言標已過時、不刪、不放寬',
    "F9.honesty&&F9.wheel&&F9.noQuote&&F9.noTrue&&F9.ok&&GEO.selfCertified===false",
-   'S7 第十七次遷移同步 45 句／8 插件 hash／seal／主倉與本器寫死讀數',
-   '確認率仍 0/45 如實；#3 狀態行不改寫；LICENSE.md 仍待確認');
+   'S7 第十九次遷移同步 45 句／8 插件 hash／seal／主倉與本器寫死讀數',
+   '確認率仍 0/46 如實；#3 狀態行不改寫；LICENSE.md 仍待確認');
 """
 
 
@@ -590,7 +590,7 @@ def inject_zizai(const):
             'bridge','deadBranch','guideLayer','kmap','paradigms','tools','own',
             'finding','anchor','verdict','cite','selfCertified')}
     meta.update(page='fuse-protocol/index.html', observables=9, falsifier='13/13',
-                s_steps=9, d_top=nm['top_auto'], d_drift=0, directive_count=45,
+                s_steps=9, d_top=nm['top_auto'], d_drift=0, directive_count=47,
                 answer='融合壺嘴＝fuse 開關做通道歸屬切換，幾何一點沒動')
     z = open(ZIZAI, encoding='utf-8').read()
     def strip(t, b, e):

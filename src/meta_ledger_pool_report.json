@@ -1,0 +1,155 @@
+{
+  "version": "v9.23",
+  "engine": "src/meta_ledger_pool.py",
+  "directive": 46,
+  "upgrade": "元層第 1 項：缺口池與推薦讀數解耦（append-only 獨立資訊層）",
+  "pool_file": "cognition/07_缺口池.md",
+  "pool_rows": 12,
+  "gap_ids": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6",
+    "G7",
+    "G8",
+    "G9",
+    "G10",
+    "G11",
+    "G12"
+  ],
+  "kinds": {
+    "可自主": 5,
+    "需外力": 3,
+    "需用戶決策": 1,
+    "需用戶定奪": 1,
+    "如實不修": 2
+  },
+  "needs_external": 5,
+  "ledger_rows_untouched": 94,
+  "ledger_unique": 86,
+  "mode_CR": "正則數原始編號行 94，D5 ledger_rows=86 是去重 idx；兩欄分列不混用",
+  "mode_CV": "手工注入的 v9.23 讀數層被舊引擎 strip(自己塊頭→var S=) 整段吃掉 ⇒ 改由本引擎冪等託管、且排在 fuse_protocol 之後成為最後一個寫本器動作；正是元層②必要性的實證",
+  "mode_CS": "越級塞 P0 因 P0 本在合法枚舉內而漏網 ⇒ 池內 pr 限 P1–P4、G1 固定 P2、契約明寫優先級寫死；加嚴不改判據",
+  "frozen_evidence": {
+    "sig": "18ccd276",
+    "count": 6,
+    "blocks": 39,
+    "open": 0
+  },
+  "decoupled": {
+    "next_move_top": "#3 托碟三視幾何衝突（俯視近方、正/側扁長）",
+    "drift": 0,
+    "checks": "5/5",
+    "ledger_rows": 94
+  },
+  "observables": [
+    {
+      "id": 1,
+      "ok": true,
+      "name": "12 條 G* 唯一、不摻台帳編號"
+    },
+    {
+      "id": 2,
+      "ok": true,
+      "name": "94 原始編號行／86 唯一 idx 分欄，台帳一字未動、池用 G*"
+    },
+    {
+      "id": 3,
+      "ok": true,
+      "name": "推薦器讀數層完全獨立不受池影響"
+    },
+    {
+      "id": 4,
+      "ok": true,
+      "name": "每條帶來源＋實取欄位＋P1–P4＋kind，且不越級塞 P0"
+    },
+    {
+      "id": 5,
+      "ok": true,
+      "name": "凍結證據實算：簽名 18ccd276 ≥6 次、open=0、drift=0"
+    },
+    {
+      "id": 6,
+      "ok": true,
+      "name": "外力項 5 條且只陳列不代決"
+    },
+    {
+      "id": 7,
+      "ok": true,
+      "name": "可自主／如實不修分欄，不混用"
+    },
+    {
+      "id": 8,
+      "ok": true,
+      "name": "解耦契約 6 條在場＋優先級寫死"
+    },
+    {
+      "id": 9,
+      "ok": true,
+      "name": "如實邊界在場（法則 5）"
+    }
+  ],
+  "checks": "9/9",
+  "falsifier": "10/10",
+  "falsifier_detail": [
+    {
+      "name": "摻入 waived 冒充可自主",
+      "blocked": true,
+      "pass_": 7
+    },
+    {
+      "name": "偽造已實現",
+      "blocked": true,
+      "pass_": 8
+    },
+    {
+      "name": "改台帳編號行（池內塞 | 87 |）",
+      "blocked": true,
+      "pass_": 8
+    },
+    {
+      "name": "外力項標可自主",
+      "blocked": true,
+      "pass_": 7
+    },
+    {
+      "name": "來源欄位打空",
+      "blocked": true,
+      "pass_": 8
+    },
+    {
+      "name": "池重複 id",
+      "blocked": true,
+      "pass_": 7
+    },
+    {
+      "name": "G* 換成台帳編號",
+      "blocked": true,
+      "pass_": 7
+    },
+    {
+      "name": "優先級越級塞 P0",
+      "blocked": true,
+      "pass_": 8
+    },
+    {
+      "name": "解耦契約被刪",
+      "blocked": true,
+      "pass_": 8
+    },
+    {
+      "name": "誠實綠放行（正常檔）",
+      "blocked": true,
+      "pass_": 9
+    }
+  ],
+  "geometry_untouched": true,
+  "TRI_LIN_untouched": true,
+  "verdict": "解耦 ≠ 已吸收 ≠ 滿意 ≠ 突破；缺口池只提供新資訊量，不代決外力項",
+  "selfCertified": false,
+  "Q5": "恆紅",
+  "gate_9999": "closed",
+  "hash": "19817e9a38ee"
+}

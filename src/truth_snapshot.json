@@ -1,0 +1,59 @@
+{
+  "version": "v9.24",
+  "date": "2026-12-16",
+  "head_title": "第 47 句：升級已有器型 · 完整版本",
+  "directive_count": 47,
+  "title_formats": {
+    "circled": 21,
+    "numbered": 26,
+    "total": 47
+  },
+  "seal": "d852622d",
+  "plugin_hashes": {
+    "ruler_guard_report.json": "ec88d788a416",
+    "observer_hub_report.json": "9f617a077770",
+    "next_move_report.json": "136c13071040",
+    "lineage_report.json": "dfcc22a871f1",
+    "fusion_omni_report.json": "8c92e74145b5",
+    "form_parser_report.json": "97a9840bb72f",
+    "autopilot_report.json": "938c86980faa",
+    "design_landing_report.json": "ba7a0d8caea9"
+  },
+  "engine_count": 26,
+  "ledger_rows": 86,
+  "top_auto": "#3 托碟三視幾何衝突（俯視近方、正/側扁長）",
+  "pool_eligible": 1,
+  "drift": 0,
+  "checks": "5/5",
+  "s1_top": "#3 托碟三視幾何衝突（俯視近方、正/側扁長）",
+  "s1_no_auto": false,
+  "M": "4/6",
+  "M_all_true": false,
+  "confirm": "0/47",
+  "Q5": "恆紅",
+  "selfCertified": false,
+  "gate_9999": "closed",
+  "meta": {
+    "sentence_no": 47,
+    "title": "第 47 句：升級已有器型 · 完整版本",
+    "subtitle": "融合環帶落網格、完整版器型；單一事實源同步，不碰幾何（原器）",
+    "card": [
+      "完整版 part8 融合環帶 40 v／80 f／40 線，跨部件邊 0→80（共享 40 個根環索引）",
+      "WebGL 手寫三渲二、8 鍵位、6 模式、融合四裝置；原器三段 FNV 一字未動",
+      "四把壞尺子 CW–CZ：根環邊升內部邊／audit 讀 UI 態／相機被裁／抽稀線 NaN"
+    ],
+    "new_failures": "CW–CZ 全為尺子／表現層／口徑，不改判據",
+    "state_label": "完整版器型（融合環帶落網格）",
+    "credential_engines": "vessel_complete / source_of_truth",
+    "acceptance": {
+      "main_A": "76/76",
+      "main_J": "21/22",
+      "zizai_A": "93/93",
+      "zizai_J": "71/72",
+      "falsifier": "14/14",
+      "engines": "26/26"
+    },
+    "docs": "docs/46",
+    "playbook": "playbook/37"
+  }
+}
